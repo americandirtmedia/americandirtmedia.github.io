@@ -1,0 +1,37 @@
+{
+  "id": "/",
+  "name": "American Dirt \u2014 2027 Sprint Car Race Finder",
+  "short_name": "American Dirt",
+  "description": "Filter 529+ 2027 U.S. sprint car dates across World of Outlaws, High Limit Racing, USAC National, and 500 Sprint Car Tour. Works offline at the track.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b0f17",
+  "theme_color": "#0b0f17",
+  "categories": [
+    "sports",
+    "entertainment",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
