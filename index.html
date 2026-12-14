@@ -3,10 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="dark">
 <title>American Dirt | 2027 U.S. Sprint Car Interactive Race Finder</title>
 <meta name="description" content="Built by American Dirt: Filter 2027 U.S. sprint car races across World of Outlaws, High Limit Racing, USAC National, 500 Sprint Car Tour, and major Crown Jewels, then build your custom 2027 Facebook card.">
 <!-- Open Graph tags for crisp Facebook link previews -->
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://americandirtmedia.github.io/">
 <meta property="og:title" content="American Dirt — 2027 U.S. Sprint Car Interactive Race Finder">
 <meta property="og:description" content="Search 529+ 2027 U.S. sprint car dates by state, month, series, or Crown Jewels—then generate your own 2027 Road-Trip Card for Facebook!">
 <style>
@@ -226,3 +228,1029 @@
   }
   .card {
     background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--c-410w);
+    border-radius: 10px;
+    padding: 13px 13px 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 9px;
+    transition: transform 0.12s, border-color 0.12s;
+  }
+  .card:hover { border-color: #465a80; transform: translateY(-1px); }
+  .card.selected {
+    border-color: var(--c-green);
+    background: linear-gradient(160deg, #132126 0%, #131926 100%);
+  }
+  .card.d-410nw { border-left-color: var(--c-410nw); }
+  .card.d-360 { border-left-color: var(--c-360); }
+  .card.d-pave { border-left-color: var(--c-pave); }
+  .card.d-mixed { border-left-color: var(--gold); }
+
+  .card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .date-pill {
+    font-size: 12px;
+    font-weight: 800;
+    color: #fff;
+    background: var(--surface-2);
+    border: 1px solid var(--border);
+    padding: 3px 8px;
+    border-radius: 6px;
+    white-space: nowrap;
+  }
+  .badge-group {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: 4px;
+  }
+  .badge {
+    font-size: 10.5px;
+    font-weight: 700;
+    padding: 2px 7px;
+    border-radius: 999px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  .b-crown { background: rgba(245, 183, 0, 0.18); color: var(--gold); border: 1px solid rgba(245, 183, 0, 0.4); }
+  .b-410w { background: rgba(59, 130, 246, 0.16); color: #93c5fd; }
+  .b-410nw { background: rgba(239, 68, 68, 0.16); color: #fca5a5; }
+  .b-360 { background: rgba(6, 182, 212, 0.16); color: #67e8f9; }
+  .b-pave { background: rgba(249, 115, 22, 0.18); color: #fdba74; }
+
+  .event-title {
+    font-size: 15.5px;
+    font-weight: 800;
+    color: #fff;
+    line-height: 1.25;
+  }
+  .track-line {
+    font-size: 13px;
+    color: #cbd5e1;
+    margin-top: 2px;
+  }
+  .series-line {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+  .purse-tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    color: #fde68a;
+    background: rgba(245, 183, 0, 0.1);
+    border: 1px solid rgba(245, 183, 0, 0.25);
+    padding: 3px 8px;
+    border-radius: 6px;
+  }
+  .card-foot {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding-top: 6px;
+    border-top: 1px solid rgba(255,255,255,0.06);
+  }
+  .nights-txt {
+    font-size: 11.5px;
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .go-btn {
+    appearance: none;
+    border: 1px solid var(--border);
+    background: var(--surface-2);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+  }
+  .go-btn:hover { border-color: var(--c-green); }
+  .go-btn.going {
+    background: var(--c-green);
+    border-color: var(--c-green);
+    color: #06281e;
+  }
+
+  .brand-footer {
+    margin-top: 22px;
+    text-align: center;
+    font-size: 12.5px;
+    color: var(--muted);
+    padding: 14px;
+    border-top: 1px solid var(--border);
+  }
+  .brand-footer a {
+    color: #60a5fa;
+    font-weight: 700;
+    text-decoration: none;
+  }
+
+  /* Sticky Bottom Facebook Share Dock */
+  .dock {
+    position: fixed;
+    left: 0; right: 0; bottom: 0;
+    background: rgba(11, 15, 23, 0.96);
+    backdrop-filter: blur(8px);
+    border-top: 1px solid var(--border);
+    padding: 10px 14px;
+    z-index: 900;
+  }
+  .dock-inner {
+    max-width: 1040px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+  }
+  .dock-status {
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .dock-sub {
+    display: block;
+    font-size: 11.5px;
+    font-weight: 500;
+    color: var(--muted);
+  }
+  .dock-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .btn-primary, .btn-secondary {
+    appearance: none;
+    border: none;
+    border-radius: 8px;
+    padding: 9px 14px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+  }
+  .btn-primary {
+    background: var(--gold);
+    color: #111827;
+  }
+  .btn-primary:hover { filter: brightness(1.08); }
+  .btn-secondary {
+    background: var(--accent);
+    color: #fff;
+  }
+  .btn-secondary:hover { filter: brightness(1.08); }
+  .btn-clear {
+    appearance: none;
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    border-radius: 8px;
+    padding: 8px 11px;
+    font-size: 12.5px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+
+  /* Modal */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.82);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    z-index: 1000;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    max-width: 480px;
+    width: 100%;
+    max-height: 92vh;
+    overflow-y: auto;
+    padding: 16px;
+    text-align: center;
+  }
+  .modal h2 { font-size: 18px; margin-bottom: 6px; }
+  .modal p { font-size: 13px; color: var(--muted); margin-bottom: 12px; }
+  .modal img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    margin-bottom: 12px;
+    display: block;
+  }
+  .modal-btns {
+    display: flex;
+    gap: 8px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+  }
+  .modal-fb-wrap {
+    padding-top: 10px;
+    border-top: 1px solid var(--border);
+  }
+  .modal-fb-wrap .fb-btn {
+    width: 100%;
+    padding: 10px 14px;
+    font-size: 13.5px;
+  }
+  .empty {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 36px 16px;
+    color: var(--muted);
+    border: 1px dashed var(--border);
+    border-radius: 12px;
+  }
+
+  @media (max-width: 820px) {
+    .search-grid { grid-template-columns: 1fr 1fr; }
+    .search-grid input[type="search"] { grid-column: 1 / -1; }
+    .kpi-row { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 520px) {
+    .dock-inner { flex-direction: column; align-items: stretch; text-align: center; }
+    .dock-actions { justify-content: center; }
+    .btn-primary, .btn-secondary { flex: 1; }
+    .header-top { flex-direction: column; align-items: flex-start; }
+  }
+</style>
+</head>
+<body>
+<div class="top-stripe"></div>
+
+<div class="wrap">
+  <header>
+    <div class="header-top">
+      <span class="eyebrow">American Dirt • 2027 Interactive Race Finder</span>
+      <a class="fb-btn fb-follow-link" href="https://www.facebook.com/share/1F9pFDEdsZ/" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94Z"/></svg>
+        Follow American Dirt on Facebook
+      </a>
+    </div>
+    <h1>2027 U.S. Sprint Car Road-Trip Planner</h1>
+    <p class="subtitle">
+      Presented by <strong>American Dirt</strong>. Filter every 2027 U.S. World of Outlaws, High Limit Racing, USAC National, and 500 Sprint Car Tour stop—plus major regional Speedweeks and Crown Jewels. Check off your races, then download your custom <strong>4:5 Facebook card</strong> or copy your list for the comments!
+    </p>
+    <div class="kpi-row">
+      <div class="kpi"><div class="kpi-label">Matching Stops</div><div class="kpi-val" id="k-stops">0</div></div>
+      <div class="kpi"><div class="kpi-label">Race Nights</div><div class="kpi-val" id="k-nights">0</div></div>
+      <div class="kpi"><div class="kpi-label">States Shown</div><div class="kpi-val gold" id="k-states">0</div></div>
+      <div class="kpi"><div class="kpi-label">My 2027 Picks</div><div class="kpi-val green" id="k-picks">0</div></div>
+    </div>
+  </header>
+
+  <section class="controls" aria-label="Filter races">
+    <div class="search-grid">
+      <input type="search" id="q" placeholder="Search track, city, event, or series (e.g., Eldora, Knoxville, Kings Royal)...">
+      <select id="f-month" aria-label="Filter by month">
+        <option value="">All Months</option>
+        <option value="1">January</option><option value="2">February</option>
+        <option value="3">March</option><option value="4">April</option>
+        <option value="5">May</option><option value="6">June</option>
+        <option value="7">July</option><option value="8">August</option>
+        <option value="9">September</option><option value="10">October</option>
+        <option value="11">November</option>
+      </select>
+      <select id="f-state" aria-label="Filter by state"><option value="">All States</option></select>
+      <select id="f-series" aria-label="Filter by series">
+        <option value="">All Series</option>
+        <option value="World of Outlaws">World of Outlaws</option>
+        <option value="High Limit Racing">High Limit Racing</option>
+        <option value="USAC National">USAC National</option>
+        <option value="500 Sprint Car Tour">500 Sprint Car Tour</option>
+        <option value="POWRi">POWRi (410/360/305/WAR)</option>
+        <option value="Speedweek">PA / Western PA / OH Speedweeks</option>
+        <option value="Regional">Other Regional & Specials</option>
+      </select>
+      <select id="f-disc" aria-label="Filter by class">
+        <option value="">All Classes</option>
+        <option value="410 Winged">410 Winged Dirt</option>
+        <option value="410 Non-Wing">410 Non-Wing Dirt</option>
+        <option value="360 / 305">360 / 305 Dirt</option>
+        <option value="Pavement">Pavement Sprint Cars</option>
+      </select>
+    </div>
+    <div class="chip-row">
+      <button type="button" class="chip" id="btn-crown">Crown Jewels & $20k+ Only</button>
+      <button type="button" class="chip" id="btn-mine">Show My Picks Only (0)</button>
+      <button type="button" class="chip ghost" id="btn-reset">Reset Filters</button>
+    </div>
+  </section>
+
+  <details class="notice">
+    <summary>2027 Schedule Notes & Industry Updates (Data Cutoff: Dec 13, 2026)</summary>
+    <p>
+      <strong>ASCS* Notice:</strong> World Racing Group placed the ASCS National Tour on hiatus for 2027 (Dec 9, 2026); venue-hosted events like DIRTcar Nationals 360s (Feb 4–6) and the 37th 360 Knoxville Nationals (Aug 5–7) remain on track calendars awaiting updated sanctioning.
+      <strong>All Star Circuit of Champions:</strong> Contracted to an 8-race Ohio Sprint Speedweek for 2027 (2 track dates locked; 6 TBA).
+      <strong>Scope:</strong> Includes all 2027 U.S. World of Outlaws (excludes 2 July Ontario stops), High Limit Racing, USAC National, 500 Sprint Car Tour, and headline regional specials; follow <strong>American Dirt</strong> on Facebook for winter schedule drops and updates.
+    </p>
+  </details>
+
+  <div class="results-meta">
+    <span id="results-label">Loading 2027 schedule...</span>
+    <span>Tip: Tap <strong>+ I'm Going</strong> on any race to build your shareable Facebook card</span>
+  </div>
+
+  <main class="grid" id="grid"></main>
+
+  <footer class="brand-footer">
+    Built by <strong>American Dirt</strong> • More 2027 sprint car coverage, track updates & videos on <a class="fb-follow-link" href="https://www.facebook.com/share/1F9pFDEdsZ/" target="_blank" rel="noopener noreferrer">Facebook</a>
+  </footer>
+</div>
+
+<div class="dock">
+  <div class="dock-inner">
+    <div class="dock-status" id="dock-status">
+      Build Your 2027 Facebook Graphic
+      <span class="dock-sub">Pick races above—or tap the yellow button now to generate a Crown Jewels cover card</span>
+    </div>
+    <div class="dock-actions">
+      <button type="button" class="btn-primary" id="btn-card">Make 4:5 FB Card (PNG)</button>
+      <button type="button" class="btn-secondary" id="btn-copy">Copy for FB Comment</button>
+      <button type="button" class="btn-clear" id="btn-clear" style="display:none;">Clear</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="modal">
+  <div class="modal">
+    <h2 id="modal-title">Your 4:5 Facebook Graphic is Ready!</h2>
+    <p id="modal-desc">Sized at 1080×1350 px for crisp Facebook feeds & comments. Tap Download—or press and hold the image on mobile to save.</p>
+    <img id="preview-img" alt="American Dirt 2027 Sprint Car Facebook Graphic Preview">
+    <div class="modal-btns">
+      <a id="dl-link" class="btn-primary" download="american-dirt-2027-sprint-cars.png" style="text-decoration:none;display:inline-block;">Download PNG</a>
+      <button type="button" class="btn-clear" id="btn-close">Close</button>
+    </div>
+    <div class="modal-fb-wrap">
+      <a class="fb-btn fb-follow-link" href="https://www.facebook.com/share/1F9pFDEdsZ/" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94Z"/></svg>
+        Follow American Dirt on Facebook
+      </a>
+    </div>
+  </div>
+</div>
+
+<script>
+(function() {
+  const BRAND = {
+    name: "AMERICAN DIRT",
+    fbUrl: "https://www.facebook.com/share/1F9pFDEdsZ/",
+    siteUrl: "https://americandirtmedia.github.io/"
+  };
+
+  document.querySelectorAll(".fb-follow-link").forEach(a => { a.href = BRAND.fbUrl; });
+
+  function getLiveSiteUrl() {
+    if (window.location && /^https?:/i.test(window.location.protocol)) {
+      return window.location.origin + window.location.pathname.replace(/index\.html$/i, "");
+    }
+    if (BRAND.siteUrl && BRAND.siteUrl.trim()) return BRAND.siteUrl.trim();
+    return "";
+  }
+
+  function getCleanDomain() {
+    const u = getLiveSiteUrl();
+    if (!u) return "";
+    return u.replace(/^https?:\/\//i, "").replace(/\/+$/, "");
+  }
+
+  // Format: [monthNum, dateLabel, nights, eventName, track, city, state, series, discipline, surface, note, isCrown]
+  const RACES = [
+    // JANUARY
+    [1,"Jan 1–2",2,"First Blood","Arrowhead Speedway","Colcord","OK","OCRS (Regional)","360 / 305","Dirt","Season kickoff doubleheader",0],
+    [1,"Jan 16",1,"Southern Shootout Opener","New Smyrna Speedway","FL Track","FL","Southern Sprint Car Shootout","Pavement","Pavement","30-lap pavement opener",0],
+    [1,"Jan 29–30",2,"King of the 360's","Hendry County Motorsports Park","Clewiston","FL","Top Gun 360 Sprints","360 / 305","Dirt","$10,000-to-win Saturday",0],
+
+    // FEBRUARY
+    [2,"Feb 4–6",3,"56th DIRTcar Nationals (360s)","Volusia Speedway Park","Barberville","FL","360 Winged (ASCS* pending)","360 / 305","Dirt","Reutimann Memorial / Big Gator",1],
+    [2,"Feb 10–13",4,"56th DIRTcar Nationals","Volusia Speedway Park","Barberville","FL","World of Outlaws","410 Winged","Dirt","WoO Season Opener / Big Gator",1],
+    [2,"Feb 16–20",5,"Winter Dirt Games XVIII","Ocala Speedway","Ocala","FL","USAC National","410 Non-Wing","Dirt","$6k–$10k/night • $24k pt fund",1],
+    [2,"Feb 26–27",2,"Gulf Coast Winter Nationals","Southern Raceway","Milton","FL","POWRi 410 Outlaw","410 Winged","Dirt","$5k Fri / $10k-to-win Sat",0],
+
+    // MARCH
+    [3,"Mar 7–8",2,"Bike Week Jamboree","Volusia Speedway Park","Barberville","FL","World of Outlaws","410 Winged","Dirt","Sunday–Monday Bike Week",0],
+    [3,"Mar 12",1,"Crossroads Classic","Texarkana 67 Speedway","Texarkana","AR","World of Outlaws","410 Winged","Dirt","Spring stop in Arkansas",0],
+    [3,"Mar 13",1,"Crawfish Cup (WoO Debut)","Boothill Speedway","Greenwood","LA","World of Outlaws","410 Winged","Dirt","First WoO LA visit since 2021",0],
+    [3,"Mar 18–20",3,"Blackjack Bash Season Opener","Las Vegas Motor Speedway","Las Vegas","NV","High Limit Racing","410 Winged","Dirt","NASCAR Crossover Weekend",1],
+    [3,"Mar 19",1,"WoO Track Debut","RPM Speedway","Crandall","TX","World of Outlaws","410 Winged","Dirt","Debut Texas oval",0],
+    [3,"Mar 20",1,"Texas Swing","Kennedale Speedway Park","Kennedale","TX","World of Outlaws","410 Winged","Dirt","Saturday night in Texas",0],
+    [3,"Mar 20",1,"Pot of Gold 4","Pittsburgh's PA Motor Speedway","Imperial","PA","FAST on Dirt (Regional)","410 Winged","Dirt","$5,000-to-win [SCR]",0],
+    [3,"Mar 25–27",3,"Travel + Leisure Cactus Classic","Central Arizona Raceway","Casa Grande","AZ","High Limit Racing","410 Winged","Dirt","3-night Arizona showcase",0],
+
+    // APRIL
+    [4,"Apr 2",1,"Creekadega 40","Creek County Speedway","Sapulpa","OK","World of Outlaws","410 Winged","Dirt","Friday Oklahoma bullring",0],
+    [4,"Apr 2–3",2,"Vado Doubleheader","Vado Speedway Park","Vado","NM","High Limit Racing","410 Winged","Dirt","Expanded 2-night NM weekend",0],
+    [4,"Apr 2",1,"USAC Midwest Opener","Red Hill Raceway","Sumner","IL","USAC National","410 Non-Wing","Dirt","Spring Illinois opener",0],
+    [4,"Apr 2–3",2,"Inaugural 305 SprintSaver Nationals","Lucas Oil Speedway","Wheatland","MO","POWRi 305 SprintSaver","360 / 305","Dirt","$10,000-to-win Saturday",0],
+    [4,"Apr 3",1,"Tallgrass Tussle","81 Speedway","Park City","KS","World of Outlaws","410 Winged","Dirt","Only 2027 Kansas WoO date",0],
+    [4,"Apr 3",1,"Chuck Amati Classic","Paragon Speedway","Paragon","IN","USAC National","410 Non-Wing","Dirt","Indiana opener",0],
+    [4,"Apr 3",1,"Ron Faison 305 Spring Nationals","Bridgeport Motorsports Park","Swedesboro","NJ","Regional 305 Sprints","360 / 305","Dirt","50-lap 305 feature",0],
+    [4,"Apr 9–10",2,"Federated Auto Parts Spring Classic","I-55 Raceway Park","Pevely","MO","World of Outlaws","410 Winged","Dirt","High-banked MO doubleheader",0],
+    [4,"Apr 9–10",2,"4th Justin Owen Memorial","Lawrenceburg Speedway","Lawrenceburg","IN","USAC National","410 Non-Wing","Dirt","Expanded to 2 nights",0],
+    [4,"Apr 15",1,"Shelby County Showdown","Shelby County Speedway","Harlan","IA","High Limit Racing","410 Winged","Dirt","Midweek Series event",0],
+    [4,"Apr 16",1,"WoO at Jacksonville","Jacksonville Speedway","Jacksonville","IL","World of Outlaws","410 Winged","Dirt","Friday night bullring",0],
+    [4,"Apr 16",1,"High Limit Debut","US-36 Raceway","Osborn","MO","High Limit Racing / POWRi 410","410 Winged","Dirt","POWRi show-up points",0],
+    [4,"Apr 17",1,"WoO at Haubstadt","Tri-State Speedway","Haubstadt","IN","World of Outlaws","410 Winged","Dirt","Southern Indiana action",0],
+    [4,"Apr 17",1,"4th Annual Diamond Classic","Lucas Oil Speedway","Wheatland","MO","High Limit Racing / POWRi 410","410 Winged","Dirt","POWRi show-up points",0],
+    [4,"Apr 17",1,"74th Annual Season Opener","Knoxville Raceway","Knoxville","IA","Knoxville Championship Series","410 Winged / 360 / 305","Dirt","$6,000-to-win weekly 410s",0],
+    [4,"Apr 20",1,"Spring Jackpot","Eagle Raceway","Eagle","NE","High Limit Racing","410 Winged","Dirt","Midweek Series Tuesday",0],
+    [4,"Apr 22",1,"High Limit Return","34 Raceway","West Burlington","IA","High Limit Racing","410 Winged","Dirt","Midweek Series Thursday",0],
+    [4,"Apr 23–24",2,"Premier Chevy Dealers Clash","Knoxville Raceway","Knoxville","IA","World of Outlaws","410 Winged","Dirt","Spring 2-night WoO visit",0],
+    [4,"Apr 24",1,"27th Glen Niebel Classic","Anderson Speedway","Anderson","IN","500 Sprint Car Tour","Pavement","Pavement","Tour opener / Little 500 tune-up",0],
+    [4,"Apr 29/30",1,"High Limit Midweek TBD","Venue TBD","TBD","TBA","High Limit Racing","410 Winged","Dirt","1 scheduled date TBD",0],
+    [4,"Apr 30",1,"WoO Return to Deer Creek","Deer Creek Speedway","Spring Valley","MN","World of Outlaws","410 Winged","Dirt","First visit in a decade",0],
+    [4,"Apr 30",1,"USAC Spring Date TBA","Venue TBA","TBA","TBA","USAC National","410 Non-Wing","Dirt","Venue TBA",0],
+
+    // MAY
+    [5,"May 1",1,"WoO at Ogilvie","Ogilvie Raceway","Ogilvie","MN","World of Outlaws","410 Winged","Dirt","Minnesota doubleheader finale",0],
+    [5,"May 1",1,"Stockyard Stampede","Texas Motor Speedway","Fort Worth","TX","High Limit Racing","410 Winged","Dirt","NASCAR Crossover Weekend",0],
+    [5,"May 1",1,"USAC Return to Florence","Florence Speedway","Union","KY","USAC National","410 Non-Wing","Dirt","First visit in 38 years",0],
+    [5,"May 1",1,"IRA Season Opener","Wilmot Raceway","Wilmot","WI","IRA Outlaw Sprints (Regional)","410 Winged","Dirt","Birthplace of the IRA",0],
+    [5,"May 4/5",1,"High Limit Midweek TBD","Venue TBD","TBD","TBA","High Limit Racing","410 Winged","Dirt","1 scheduled date TBD",0],
+    [5,"May 7",1,"WoO at Attica","Attica Raceway Park","Attica","OH","World of Outlaws","410 Winged","Dirt","Friday night in Ohio",0],
+    [5,"May 7",1,"Kansas City Clash","Lakeside Speedway","Kansas City","KS","High Limit Racing / POWRi 410","410 Winged","Dirt","NASCAR Crossover • POWRi pts",0],
+    [5,"May 7",1,"20th Larry Rice Classic","Bloomington Speedway","Bloomington","IN","USAC National","410 Non-Wing","Dirt","Southern Indiana weekend",0],
+    [5,"May 8",1,"Hartford Hustle","Sharon Speedway","Hartford","OH","World of Outlaws","410 Winged","Dirt","Saturday in Eastern Ohio",0],
+    [5,"May 8",1,"High Limit Return","Lake Ozark Speedway","Eldon","MO","High Limit Racing / POWRi 410","410 Winged","Dirt","POWRi show-up points",0],
+    [5,"May 8",1,"14th Spring Showdown","Tri-State Speedway","Haubstadt","IN","USAC National","410 Non-Wing","Dirt","Classic bullring showdown",0],
+    [5,"May 11",1,"Duel at Davenport","Davenport Speedway","Davenport","IA","High Limit Racing","410 Winged","Dirt","Midweek Series Tuesday",0],
+    [5,"May 12",1,"Gettysburg Clash","Lincoln Speedway","Abbottstown","PA","World of Outlaws","410 Winged","Dirt","$12,000-to-win [SCR] vs PA Posse",0],
+    [5,"May 14–15",2,"HVAC Distributors Morgan Cup","Williams Grove Speedway","Mechanicsburg","PA","World of Outlaws","410 Winged","Dirt","Outlaws vs. PA Posse",0],
+    [5,"May 14–15",2,"Rayce Rudeen Foundation Race","Kokomo Speedway","Kokomo","IN","High Limit Racing","410 Winged","Dirt","$26,000-to-win Saturday",1],
+    [5,"May 15",1,"Comeback Classic","Mansfield Speedway","Mansfield","OH","FAST on Dirt (Regional)","410 Winged","Dirt","$5,000-to-win season opener",0],
+    [5,"May 21–22",2,"#LetsRaceTwo","Eldora Speedway","Rossburg","OH","World of Outlaws & USAC National","410 Winged / 410 Non-Wing","Dirt","Doubleheader: Winged + Non-Wing",1],
+    [5,"May 21",1,"Merle Johnson Memorial","Jackson Motorplex","Jackson","MN","IRA & MSTS 410 (Regional)","410 Winged","Dirt","$10,000-to-win",0],
+    [5,"May 25",1,"High Limit Midweek","Grandview Speedway","Bechtelsville","PA","High Limit Racing","410 Winged","Dirt","$20,000-to-win [SCR]",1],
+    [5,"May 26",1,"57th Tony Hulman Classic","Terre Haute Action Track","Terre Haute","IN","USAC National","410 Non-Wing","Dirt","USAC's longest-running tradition",0],
+    [5,"May 27",1,"Twas The Night Before Carb Day","Circle City Raceway","Indianapolis","IN","USAC National","410 Non-Wing","Dirt","Indy 500 week new tradition",0],
+    [5,"May 28–30",3,"Bob Weikert Memorial","Port Royal Speedway","Port Royal","PA","High Limit Racing","410 Winged","Dirt","$100,000-to-win Sun finale",1],
+    [5,"May 29",1,"Stars & Stripes Salute","Knoxville Raceway","Knoxville","IA","World of Outlaws","410 Winged","Dirt","With 360s & 410 Non-Wing",0],
+    [5,"May 29",1,"79th Annual Little 500","Anderson Speedway","Anderson","IN","500 Sprint Car Tour","Pavement","Pavement","33 cars, 500 laps (Qual May 26–28)",1],
+    [5,"May 30",1,"NW Tire Stars & Stripes Salute","Huset's Speedway","Brandon","SD","World of Outlaws","410 Winged","Dirt","$20,000-to-win Sunday",1],
+
+    // JUNE
+    [6,"Jun 2",1,"Western PA Speedweek Night 1","Michael's Mercer Raceway","PA Track","PA","Western PA Speedweek","410 Winged","Dirt","5-night regional swing opener",0],
+    [6,"Jun 3",1,"Western PA Speedweek Night 2","Pittsburgh's PA Motor Speedway","Imperial","PA","Western PA Speedweek","410 Winged","Dirt","Thursday on the half-mile",0],
+    [6,"Jun 4",1,"Western PA Speedweek Night 3","Lernerville Speedway","Sarver","PA","Western PA Speedweek","410 Winged","Dirt","Jean Lynch Classic",0],
+    [6,"Jun 4",1,"WoO Track Debut","Outagamie Speedway","Seymour","WI","World of Outlaws","410 Winged","Dirt","New Wisconsin venue",0],
+    [6,"Jun 4",1,"Battle at the 'Burg","Lawrenceburg Speedway","Lawrenceburg","IN","High Limit Racing","410 Winged","Dirt","Friday Indiana showcase",0],
+    [6,"Jun 4–5",2,"Corn Belt Clash","Knoxville Raceway","Knoxville","IA","USAC National","410 Non-Wing","Dirt","Non-wing on the half-mile",0],
+    [6,"Jun 5",1,"Western PA Speedweek Night 4","Sharon Speedway","Hartford","OH","Western PA Speedweek","410 Winged","Dirt","Floyd Trevis Memorial",0],
+    [6,"Jun 5",1,"WoO at Plymouth","Plymouth Dirt Track","Plymouth","WI","World of Outlaws","410 Winged","Dirt","Wisconsin tripleheader",0],
+    [6,"Jun 5",1,"Mace Thomas Classic","Butler Motor Speedway","Quincy","MI","High Limit Racing","410 Winged","Dirt","One night only in Michigan",0],
+    [6,"Jun 6",1,"Western PA Speedweek Finale","Tri-City Raceway Park","PA Track","PA","Western PA Speedweek","410 Winged","Dirt","Night #5 Finale",0],
+    [6,"Jun 6",1,"WoO at Angell Park","Angell Park Speedway","Sun Prairie","WI","World of Outlaws","410 Winged","Dirt","Sunday Wisconsin finale",0],
+    [6,"Jun 8",1,"Eagle Nationals","Eagle Raceway","Eagle","NE","High Limit Racing","410 Winged","Dirt","$55,555-to-win Midweek jewel",1],
+    [6,"Jun 10",1,"High Limit MN Debut","I-94 emr Speedway","Fergus Falls","MN","High Limit Racing","410 Winged","Dirt","First-ever MN High Limit race",0],
+    [6,"Jun 11",1,"WoO at River Cities","River Cities Speedway","Grand Forks","ND","World of Outlaws","410 Winged","Dirt","Northern Tour Night 1",0],
+    [6,"Jun 11",1,"High Limit Track Debut","Granite City Motor Park","Sauk Rapids","MN","High Limit Racing","410 Winged","Dirt","Minnesota doubleheader",0],
+    [6,"Jun 12",1,"High Limit Track Debut","Mississippi Thunder Speedway","Fountain City","WI","High Limit Racing","410 Winged","Dirt","Upper Midwest finale",0],
+    [6,"Jun 12",1,"Ohio Sprint Speedweek","Sharon Speedway","Hartford","OH","All Star Speedweek","410 Winged","Dirt","1 of 8 OSS tracks (6 dates TBA)",0],
+    [6,"Jun 13",1,"WoO at Nodak","Nodak Speedway","Minot","ND","World of Outlaws","410 Winged","Dirt","Sunday in North Dakota",0],
+    [6,"Jun 16",1,"20th Eastern Storm Night 1","Lernerville Speedway","Sarver","PA","USAC National","410 Non-Wing","Dirt","$7.5k [SCR] • 1st since 2011",1],
+    [6,"Jun 17",1,"20th Eastern Storm: Hockett Classic","Grandview Speedway","Bechtelsville","PA","USAC National","410 Non-Wing","Dirt","$7.5k [SCR] • $24k pt fund",1],
+    [6,"Jun 17",1,"Ohio Sprint Speedweek","Mansfield Speedway","Mansfield","OH","All Star Speedweek","410 Winged","Dirt","Thursday night Speedweek",0],
+    [6,"Jun 17",1,"500 Sprint Car Tour at IRP","Lucas Oil IRP","Brownsburg","IN","500 Sprint Car Tour","Pavement","Pavement","Moves to summer Thursday date",0],
+    [6,"Jun 18–19",2,"Premier Chevy Dealers Clash","Knoxville Raceway","Knoxville","IA","World of Outlaws","410 Winged","Dirt","Summer Nationals tune-up",0],
+    [6,"Jun 18",1,"20th Eastern Storm Night 3","Williams Grove Speedway","Mechanicsburg","PA","USAC National","410 Non-Wing","Dirt","$7.5k [SCR]",1],
+    [6,"Jun 19",1,"20th Eastern Storm Night 4","Port Royal Speedway","Port Royal","PA","USAC National","410 Non-Wing","Dirt","$7.5k [SCR] + 410 Winged",1],
+    [6,"Jun 19",1,"Jack Hewitt Challenge","Eldora Speedway","Rossburg","OH","Regional 410 Non-Wing","410 Non-Wing","Dirt","Non-wing Saturday at Eldora",0],
+    [6,"Jun 20",1,"20th Eastern Storm Finale","Action Track USA","Kutztown","PA","USAC National","410 Non-Wing","Dirt","$7.5k [SCR] • $24k pt fund",1],
+    [6,"Jun 23–26",4,"Huset's Hustle & High Bank Nationals","Huset's Speedway","Brandon","SD","World of Outlaws","410 Winged","Dirt","2027 purse TBA (2026: $150k/$300k)",1],
+    [6,"Jun 29",1,"PA 410 Sprint Car Speedweek","Grandview Speedway","Bechtelsville","PA","PA Speedweek","410 Winged","Dirt","$10,000-to-win [SCR]",0],
+    [6,"Jun 30",1,"PA 410 Sprint Car Speedweek","Port Royal Speedway","Port Royal","PA","PA Speedweek","410 Winged","Dirt","Confirmed PA Speedweek stop",0],
+
+    // JULY
+    [7,"Jul 2–3",2,"13th WoO Independence Spectacular","Cedar Lake Speedway","New Richmond","WI","World of Outlaws","410 Winged","Dirt","Holiday weekend + fireworks",0],
+    [7,"Jul 2–3",2,"Freedom 251","Mansfield Speedway","Mansfield","OH","High Limit Racing","410 Winged","Dirt","$51k-to-win Sat ($251k wknd)",1],
+    [7,"Jul 3–4",2,"13th Bill Gardner Sprintacular","Lincoln Park Speedway","Putnamville","IN","USAC National","410 Non-Wing","Dirt","4th of July weekend classic",0],
+    [7,"Jul 4",1,"PA 410 Sprint Car Speedweek","Selinsgrove Speedway","Selinsgrove","PA","PA Speedweek","410 Winged","Dirt","Plus USAC East Coast 360s",0],
+    [7,"Jul 9–10",2,"WoO at Wilmot","Wilmot Raceway","Wilmot","WI","World of Outlaws","410 Winged","Dirt","2-night Wisconsin stand",0],
+    [7,"Jul 10",1,"High Limit WV Debut","West Virginia Motor Speedway","Mineral Wells","WV","High Limit Racing","410 Winged","Dirt","First-ever WV High Limit race",0],
+    [7,"Jul 12",1,"High Limit Midweek","Fremont Speedway","Fremont","OH","High Limit Racing","410 Winged","Dirt","Monday kickoff to Kings Royal wk",0],
+    [7,"Jul 13",1,"Ohio Logistics Brad Doty Classic","Attica Raceway Park","Attica","OH","World of Outlaws","410 Winged","Dirt","Historic Tuesday showcase",0],
+    [7,"Jul 14–15",2,"Double Down Duel$ & Joker's Jackpot","Eldora Speedway","Rossburg","OH","High Limit Racing","410 Winged","Dirt","$100,000-to-win Thu finale",1],
+    [7,"Jul 16–17",2,"The Knight Before & 44th Kings Royal","Eldora Speedway","Rossburg","OH","World of Outlaws","410 Winged","Dirt","$1M+ week ($200k-to-win [SCR])",1],
+    [7,"Jul 16",1,"Michigan Double Night 1","Kalamazoo Speedway","Kalamazoo","MI","500 Sprint Car Tour","Pavement","Pavement","Fast pavement bullring",0],
+    [7,"Jul 17",1,"Michigan Double Night 2","Owosso Speedway","Ovid","MI","500 Sprint Car Tour","Pavement","Pavement","Michigan Double finale",0],
+    [7,"Jul 20",1,"Don Martin Memorial Silver Cup XXXVI","Lernerville Speedway","Sarver","PA","High Limit Racing","410 Winged","Dirt","$25,000-to-win Midweek classic",1],
+    [7,"Jul 22",1,"High Limit Track Debut","Selinsgrove Speedway","Selinsgrove","PA","High Limit Racing","410 Winged","Dirt","Midweek Series Thursday",0],
+    [7,"Jul 22",1,"40th Indiana Sprint Week Opener","The Dirt Track at IMS","Speedway","IN","USAC National","410 Non-Wing","Dirt","ISW Night 1 of 9",1],
+    [7,"Jul 23–24",2,"High Limit Summer Doubleheader","Port Royal Speedway","Port Royal","PA","High Limit Racing","410 Winged","Dirt","2 nights at The Speed Palace",0],
+    [7,"Jul 23",1,"40th Indiana Sprint Week Night 2","Lincoln Park Speedway","Putnamville","IN","USAC National","410 Non-Wing","Dirt","ISW Night 2 of 9",1],
+    [7,"Jul 24–25",2,"Empire State Challenge","Weedsport Speedway","Weedsport","NY","World of Outlaws","410 Winged","Dirt","$12,000-to-win • 2-day show",0],
+    [7,"Jul 24",1,"40th Indiana Sprint Week Night 3","Kokomo Speedway","Kokomo","IN","USAC National","410 Non-Wing","Dirt","ISW Night 3 of 9",1],
+    [7,"Jul 25",1,"40th Indiana Sprint Week Night 4","Lawrenceburg Speedway","Lawrenceburg","IN","USAC National","410 Non-Wing","Dirt","ISW Night 4 of 9",1],
+    [7,"Jul 26",1,"40th ISW: Steve McQueen Classic","Circle City Raceway","Indianapolis","IN","USAC National","410 Non-Wing","Dirt","ISW Night 5 of 9",1],
+    [7,"Jul 27",1,"High Limit Return","Bridgeport Motorsports Park","Swedesboro","NJ","High Limit Racing","410 Winged","Dirt","Midweek Series Tuesday",0],
+    [7,"Jul 28",1,"40th Indiana Sprint Week Night 6","Paragon Speedway","Paragon","IN","USAC National","410 Non-Wing","Dirt","ISW Night 6 of 9",1],
+    [7,"Jul 29",1,"Bricker's Bash","BAPS Motor Speedway","York Haven","PA","World of Outlaws","410 Winged","Dirt","$12,000-to-win [SCR]",0],
+    [7,"Jul 29",1,"40th ISW: 17th Don Smith Classic","Terre Haute Action Track","Terre Haute","IN","USAC National","410 Non-Wing","Dirt","ISW Night 7 of 9",1],
+    [7,"Jul 30–31",2,"C&D Rigging Summer Nationals","Williams Grove Speedway","Mechanicsburg","PA","World of Outlaws","410 Winged","Dirt","PA Posse mid-summer clash",0],
+    [7,"Jul 30",1,"40th ISW: 36th Sheldon Kinser Mem.","Bloomington Speedway","Bloomington","IN","USAC National","410 Non-Wing","Dirt","ISW Night 8 of 9",1],
+    [7,"Jul 31",1,"40th Indiana Sprint Week Finale","Tri-State Speedway","Haubstadt","IN","USAC National","410 Non-Wing","Dirt","ISW Championship Night",1],
+    [7,"Jul 31",1,"Jerry Richert Memorial","Cedar Lake Speedway","New Richmond","WI","IRA Outlaw Sprints (Regional)","410 Winged","Dirt","With UMSS Winged Sprints",0],
+    [7,"Jul 31",1,"410 Border Battle","Knoxville Raceway","Knoxville","IA","Knoxville Championship Series","410 Winged","Dirt","$10,000-to-win [SCR]",0],
+    [7,"Jul 31",1,"3rd Tom Bigelow Showdown","Winchester Speedway","Winchester","IN","500 Sprint Car Tour","Pavement","Pavement","43 laps under new lights",0],
+
+    // AUGUST
+    [8,"Aug 1",1,"Huset's Border Battle","Huset's Speedway","Brandon","SD","Regional 410 Outlaw","410 Winged","Dirt","$10,000-to-win Sunday",0],
+    [8,"Aug 5–7",3,"37th Annual 360 Knoxville Nationals","Knoxville Raceway","Knoxville","IA","360 Winged (ASCS* pending)","360 / 305","Dirt","2027 purse TBA (2026: $20k)",1],
+    [8,"Aug 6–7",2,"Ironman 55 Weekend","I-55 Raceway Park","Pevely","MO","World of Outlaws","410 Winged","Dirt","55-lap bullring marathon Sat",0],
+    [8,"Aug 8",1,"Avanti Capitani Classic","Knoxville Raceway","Knoxville","IA","Open 410 (Regional)","410 Winged","Dirt","Knoxville Nationals kickoff",0],
+    [8,"Aug 9",1,"Front Row Challenge","Southern Iowa Speedway","IA Track","IA","Open 410 (Regional)","410 Winged","Dirt","Classic Monday night show [SCR]",0],
+    [8,"Aug 11–14",4,"66th Annual Knoxville Nationals","Knoxville Raceway","Knoxville","IA","World of Outlaws","410 Winged","Dirt","2027 purse TBA (2026: $200k/$1.18M)",1],
+    [8,"Aug 15",1,"500 Sprint Car Tour at Toledo","Toledo Speedway","Toledo","OH","500 Sprint Car Tour","Pavement","Pavement","5th straight year at Toledo",0],
+    [8,"Aug 18",1,"West Coast Swing Opener","Santa Maria Speedway","Santa Maria","CA","High Limit Racing","410 Winged","Dirt","12-race West Coast kickoff",0],
+    [8,"Aug 19",1,"Thursday Night Thunderbowl","Thunderbowl Raceway","Tulare","CA","High Limit Racing","410 Winged","Dirt","One night only in Tulare",0],
+    [8,"Aug 20–21",2,"49th FENDT Jackson Nationals","Jackson Motorplex","Jackson","MN","World of Outlaws","410 Winged","Dirt","Tweeter Mem. Fri / Finale Sat",0],
+    [8,"Aug 20",1,"Gold Rush Classic","Placerville Speedway","Placerville","CA","High Limit Racing","410 Winged","Dirt","High-banked CA bullring",0],
+    [8,"Aug 20",1,"Great American Short Track Classic","Belle-Clair Fairgrounds","Belleville","IL","USAC National","410 Non-Wing","Dirt","USAC National Sprint debut",0],
+    [8,"Aug 21–22",2,"Calistoga Doubleheader","Calistoga Speedway","Calistoga","CA","High Limit Racing","410 Winged","Dirt","Historic half-mile return",0],
+    [8,"Aug 21",1,"USAC at Red Hill","Red Hill Raceway","Sumner","IL","USAC National","410 Non-Wing","Dirt","Illinois doubleheader finale",0],
+    [8,"Aug 26–28",3,"73rd Gold Cup Race of Champions","Silver Dollar Speedway","Chico","CA","High Limit Racing","410 Winged","Dirt","$100,073-to-win Sat finale",1],
+    [8,"Aug 26–28",3,"Sprint Car Smackdown XVI","Kokomo Speedway","Kokomo","IN","USAC National","410 Non-Wing","Dirt","3-night non-wing crown jewel",1],
+    [8,"Aug 27",1,"Northern Swing","River Cities Speedway","Grand Forks","ND","World of Outlaws","410 Winged","Dirt","Friday night in ND",0],
+    [8,"Aug 28",1,"WoO at West Fargo","Fix It Forward Speedway","West Fargo","ND","World of Outlaws","410 Winged","Dirt","Saturday in ND",0],
+    [8,"Aug 30",1,"Showdown on the River","Douglas County Dirt Track","Roseburg","OR","High Limit Racing","410 Winged","Dirt","Midweek Oregon stop",0],
+
+    // SEPTEMBER
+    [9,"Sep 2–4",3,"Skagit Nationals","Skagit Speedway","Alger","WA","High Limit Racing","410 Winged","Dirt","$126,000-to-win Sat finale",1],
+    [9,"Sep 2–5",4,"IMCA RaceSaver Nationals","Eagle Raceway","Eagle","NE","IMCA RaceSaver (Regional)","360 / 305","Dirt","100+ 305 cars (2026: $14k win)",1],
+    [9,"Sep 3–5",3,"L.G. Everist Huset's Shootout","Huset's Speedway","Brandon","SD","World of Outlaws","410 Winged","Dirt","Labor Day 3-night stand",0],
+    [9,"Sep 4",1,"Bentley Warren Classic","Oswego Speedway","Oswego","NY","500 Sprint Car Tour","Pavement","Pavement","40 laps • Historic NY debut",1],
+    [9,"Sep 4",1,"Three Rivers Throwdown","Pittsburgh's PA Motor Speedway","Imperial","PA","FAST on Dirt (Regional)","410 Winged","Dirt","$10,000-to-win Saturday",0],
+    [9,"Sep 9–11",3,"Tuscarora 50","Port Royal Speedway","Port Royal","PA","High Limit Racing","410 Winged","Dirt","$60,000-to-win Sat finale",1],
+    [9,"Sep 10–11",2,"WoO September TBA Weekend","Venue TBA","TBA","TBA","World of Outlaws","410 Winged","Dirt","Possible West Coast swing",0],
+    [9,"Sep 11",1,"500 Sprint Car Tour at Berlin","Berlin Raceway","Marne","MI","500 Sprint Car Tour","Pavement","Pavement","Penultimate championship round",0],
+    [9,"Sep 17–18",2,"Commonwealth Clash","Lernerville Speedway","Sarver","PA","High Limit Racing","410 Winged","Dirt","Expanded back to 2-day show",0],
+    [9,"Sep 17",1,"24th Jim Hurtubise Classic","Terre Haute Action Track","Terre Haute","IN","USAC National","410 Non-Wing","Dirt","Friday night on the half-mile",0],
+    [9,"Sep 17–18",2,"WoO September TBA Weekend","Venue TBA","TBA","TBA","World of Outlaws","410 Winged","Dirt","2 nights TBA ahead of Tulare",0],
+    [9,"Sep 18",1,"20th Haubstadt Hustler","Tri-State Speedway","Haubstadt","IN","USAC National","410 Non-Wing","Dirt","Classic Saturday special",0],
+    [9,"Sep 18",1,"12th Tony Elliott Classic","Anderson Speedway","Anderson","IN","500 Sprint Car Tour","Pavement","Pavement","Season Championship Finale",0],
+    [9,"Sep 22",1,"Midweek Mayhem","Kokomo Speedway","Kokomo","IN","High Limit Racing","410 Winged","Dirt","Wednesday warm-up to 4-Crown",0],
+    [9,"Sep 23–25",3,"45th Annual 4-Crown Nationals","Eldora Speedway","Rossburg","OH","High Limit Racing & USAC National","410 Winged / 410 Non-Wing / 360 / 305","Dirt","Thu USAC+GLSS • Fri HL • Sat HL+USAC ($15k [SCR])",1],
+    [9,"Sep 24–25",2,"Dennis Roth Classic","Thunderbowl Raceway","Tulare","CA","World of Outlaws","410 Winged","Dirt","$83,000-to-win Sat finale",1],
+
+    // OCTOBER
+    [10,"Oct 1–2",2,"65th J&S Classics National Open","Williams Grove Speedway","Mechanicsburg","PA","World of Outlaws","410 Winged","Dirt","$75,000-to-win Sat finale",1],
+    [10,"Oct 1",1,"High Limit at Lake Ozark","Lake Ozark Speedway","Eldon","MO","High Limit Racing / POWRi 410","410 Winged","Dirt","POWRi show-up points",0],
+    [10,"Oct 2",1,"Heartland of America Showdown","Lakeside Speedway","Kansas City","KS","High Limit Racing / POWRi 410","410 Winged","Dirt","NASCAR Crossover • POWRi pts",0],
+    [10,"Oct 7–9",3,"17th Hockett / McMillin Memorial","Lucas Oil Speedway","Wheatland","MO","High Limit Racing / POWRi 410 / POWRi WAR","410 Winged / 410 Non-Wing","Dirt","$25,000-to-win Sat finale",1],
+    [10,"Oct 8",1,"Buckeye Brawl","Mansfield Speedway","Mansfield","OH","World of Outlaws","410 Winged","Dirt","Friday night in Ohio",0],
+    [10,"Oct 8",1,"Ashlea Albertson Memorial","Circle City Raceway","Indianapolis","IN","USAC National","410 Non-Wing","Dirt","Fall Indiana doubleheader",0],
+    [10,"Oct 9",1,"WoO at Sharon","Sharon Speedway","Hartford","OH","World of Outlaws","410 Winged","Dirt","Saturday Ohio finale",0],
+    [10,"Oct 9",1,"Greg Staab Memorial Fall Nationals","Lawrenceburg Speedway","Lawrenceburg","IN","USAC National","410 Non-Wing","Dirt","Midwest USAC closer",0],
+    [10,"Oct 15",1,"WoO at Lincoln Park","Lincoln Park Speedway","Putnamville","IN","World of Outlaws","410 Winged","Dirt","Friday bullring stop",0],
+    [10,"Oct 15–16",2,"All-In Championship Weekend","Texas Motor Speedway","Fort Worth","TX","High Limit Racing","410 Winged","Dirt","High Limit Season Finale",1],
+    [10,"Oct 16",1,"WoO at Belle-Clair","Belle-Clair Fairgrounds","Belleville","IL","World of Outlaws","410 Winged","Dirt","Saturday Illinois bullring",0],
+    [10,"Oct 22–23",2,"Jason Johnson Classic & 40th STN","Texarkana 67 Speedway","Texarkana","AR","World of Outlaws","410 Winged","Dirt","Fri JJC / Sat Short Track Nats",1],
+    [10,"Oct 28–30",3,"60th Western World Championships","Central Arizona Raceway","Casa Grande","AZ","USAC National","410 Non-Wing","Dirt","USAC National Season Finale",1],
+
+    // NOVEMBER
+    [11,"Nov 3–6",4,"20th World of Outlaws World Finals","The Dirt Track at Charlotte","Concord","NC","World of Outlaws","410 Winged","Dirt","WoO Championship Finale",1],
+    [11,"Nov 4–6",3,"5th Annual Open Wheel Showdown","The Bullring at LVMS","Las Vegas","NV","Open Wheel Showdown (Regional)","Pavement","Pavement","$50,000-to-win • $250k+ purse",1],
+    [11,"Nov 5–6",2,"POWRi Nationals","Lucas Oil Speedway","Wheatland","MO","POWRi 410 / 360 / 305","410 Winged / 360 / 305","Dirt","$5k Fri / $7k-to-win Sat (410)",0],
+    [11,"Nov 13",1,"Southern Shootout Season Finale","Citrus County Speedway","FL Track","FL","Southern Sprint Car Shootout","Pavement","Pavement","40-lap pavement closer",0],
+    [11,"Nov 19",1,"Emil & Dale Reutimann Memorial","Volusia Speedway Park","Barberville","FL","Top Gun 360 Sprints","360 / 305","Dirt","November Florida 360 special",0]
+  ];
+
+  let picks = new Set();
+  try {
+    const saved = JSON.parse(localStorage.getItem("sprint2027_picks") || "[]");
+    if (Array.isArray(saved)) saved.forEach(i => { if (RACES[i]) picks.add(i); });
+  } catch(e) {}
+
+  let onlyCrown = false;
+  let onlyMine = false;
+
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s).replace(/[&<>"']/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+
+  // Populate States dropdown
+  const states = [...new Set(RACES.map(r => r[6]).filter(s => s && s !== "TBA"))].sort();
+  states.forEach(st => {
+    const opt = document.createElement("option");
+    opt.value = st; opt.textContent = st;
+    $("f-state").appendChild(opt);
+  });
+
+  function savePicks() {
+    try { localStorage.setItem("sprint2027_picks", JSON.stringify([...picks])); } catch(e) {}
+  }
+
+  function discClass(d) {
+    if (d.includes("/")) return "d-mixed";
+    if (d === "410 Non-Wing") return "d-410nw";
+    if (d === "360 / 305") return "d-360";
+    if (d === "Pavement") return "d-pave";
+    return "d-410w";
+  }
+
+  function discBadgeClass(d) {
+    if (d.includes("Pavement")) return "b-pave";
+    if (d === "410 Non-Wing") return "b-410nw";
+    if (d === "360 / 305") return "b-360";
+    return "b-410w";
+  }
+
+  function matchesSeries(raceSeries, filterVal) {
+    if (!filterVal) return true;
+    if (filterVal === "Regional") {
+      return !/World of Outlaws|High Limit|USAC National|500 Sprint Car Tour|POWRi|Speedweek/i.test(raceSeries);
+    }
+    return raceSeries.toLowerCase().includes(filterVal.toLowerCase());
+  }
+
+  function getFiltered() {
+    const q = $("q").value.trim().toLowerCase();
+    const mo = $("f-month").value;
+    const st = $("f-state").value;
+    const sr = $("f-series").value;
+    const dc = $("f-disc").value;
+
+    return RACES.map((r, idx) => ({ r, idx })).filter(({ r, idx }) => {
+      if (onlyCrown && !r[11]) return false;
+      if (onlyMine && !picks.has(idx)) return false;
+      if (mo && String(r[0]) !== mo) return false;
+      if (st && r[6] !== st) return false;
+      if (!matchesSeries(r[7], sr)) return false;
+      if (dc && !r[8].includes(dc)) return false;
+      if (q) {
+        const hay = `${r[1]} ${r[3]} ${r[4]} ${r[5]} ${r[6]} ${r[7]} ${r[8]} ${r[10]}`.toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }
+
+  function updateDock() {
+    const pickedArr = [...picks].sort((a,b) => a - b).map(i => RACES[i]);
+    const totalNights = pickedArr.reduce((s, r) => s + r[2], 0);
+    const pickedStates = new Set(pickedArr.map(r => r[6]).filter(s => s !== "TBA")).size;
+
+    $("k-picks").textContent = pickedArr.length;
+    $("btn-mine").textContent = `Show My Picks Only (${pickedArr.length})`;
+    $("btn-clear").style.display = pickedArr.length ? "inline-block" : "none";
+
+    if (pickedArr.length === 0) {
+      $("dock-status").innerHTML = `Build Your 2027 Facebook Graphic<span class="dock-sub">Check off races above—or tap the yellow button to generate a Crown Jewels cover card</span>`;
+      $("btn-card").textContent = "Make Crown Jewels Card (PNG)";
+    } else {
+      $("dock-status").innerHTML = `${pickedArr.length} Event${pickedArr.length>1?'s':''} Selected (${totalNights} Nights • ${pickedStates} State${pickedStates!==1?'s':''})<span class="dock-sub">Ready to export as a 4:5 Facebook image or paste into comments</span>`;
+      $("btn-card").textContent = "Make My 4:5 FB Card (PNG)";
+    }
+  }
+
+  function render() {
+    const items = getFiltered();
+    const totalNights = items.reduce((s, x) => s + x.r[2], 0);
+    const shownStates = new Set(items.map(x => x.r[6]).filter(s => s !== "TBA")).size;
+
+    $("k-stops").textContent = items.length;
+    $("k-nights").textContent = totalNights;
+    $("k-states").textContent = shownStates;
+    $("results-label").textContent = `Showing ${items.length} stops (${totalNights} race nights)`;
+
+    const grid = $("grid");
+    if (!items.length) {
+      grid.innerHTML = `<div class="empty">No 2027 races match those filters. Try clearing one of your filters above!</div>`;
+      updateDock();
+      return;
+    }
+
+    grid.innerHTML = items.map(({ r, idx }) => {
+      const isGoing = picks.has(idx);
+      const loc = r[6] === "TBA" ? "Location TBA" : (r[5].includes("Track") ? r[6] : `${r[5]}, ${r[6]}`);
+      return `
+        <article class="card ${discClass(r[8])} ${isGoing ? 'selected' : ''}">
+          <div>
+            <div class="card-top">
+              <span class="date-pill">${esc(r[1])}</span>
+              <div class="badge-group">
+                ${r[11] ? '<span class="badge b-crown">Crown Jewel</span>' : ''}
+                <span class="badge ${discBadgeClass(r[8])}">${esc(r[8])}</span>
+              </div>
+            </div>
+            <div class="event-title" style="margin-top:8px;">${esc(r[3])}</div>
+            <div class="track-line">${esc(r[4])} • ${esc(loc)}</div>
+            <div class="series-line">${esc(r[7])}</div>
+          </div>
+          <div>
+            ${r[10] ? `<div style="margin-bottom:8px;"><span class="purse-tag">${esc(r[10])}</span></div>` : ''}
+            <div class="card-foot">
+              <span class="nights-txt">${r[2]} Night${r[2]>1?'s':''} • ${esc(r[9])}</span>
+              <button type="button" class="go-btn ${isGoing ? 'going' : ''}" data-idx="${idx}">
+                ${isGoing ? '✓ Going' : "+ I'm Going"}
+              </button>
+            </div>
+          </div>
+        </article>
+      `;
+    }).join("");
+
+    updateDock();
+  }
+
+  // Event delegation for "+ I'm Going"
+  $("grid").addEventListener("click", (e) => {
+    const btn = e.target.closest(".go-btn");
+    if (!btn) return;
+    const idx = Number(btn.dataset.idx);
+    if (picks.has(idx)) picks.delete(idx); else picks.add(idx);
+    savePicks();
+    render();
+  });
+
+  ["q","f-month","f-state","f-series","f-disc"].forEach(id => {
+    $(id).addEventListener("input", render);
+    $(id).addEventListener("change", render);
+  });
+
+  $("btn-crown").addEventListener("click", () => {
+    onlyCrown = !onlyCrown;
+    $("btn-crown").classList.toggle("active-gold", onlyCrown);
+    render();
+  });
+
+  $("btn-mine").addEventListener("click", () => {
+    onlyMine = !onlyMine;
+    $("btn-mine").classList.toggle("active-green", onlyMine);
+    render();
+  });
+
+  $("btn-reset").addEventListener("click", () => {
+    $("q").value = ""; $("f-month").value = ""; $("f-state").value = "";
+    $("f-series").value = ""; $("f-disc").value = "";
+    onlyCrown = false; onlyMine = false;
+    $("btn-crown").classList.remove("active-gold");
+    $("btn-mine").classList.remove("active-green");
+    render();
+  });
+
+  $("btn-clear").addEventListener("click", () => {
+    picks.clear();
+    onlyMine = false;
+    $("btn-mine").classList.remove("active-green");
+    savePicks();
+    render();
+  });
+
+  // Branded Copy for Facebook Comment
+  $("btn-copy").addEventListener("click", async () => {
+    const arr = [...picks].sort((a,b) => a - b).map(i => RACES[i]);
+    const liveUrl = getLiveSiteUrl();
+    const brandTag = liveUrl
+      ? `Built with the American Dirt 2027 Sprint Car Race Finder: ${liveUrl}`
+      : `Built with the American Dirt 2027 Sprint Car Race Finder — follow American Dirt: ${BRAND.fbUrl}`;
+
+    let text = "";
+    if (!arr.length) {
+      text = `2027 U.S. Sprint Car Crown Jewels on my radar:\n• May 28–30: Bob Weikert Memorial ($100k) — Port Royal, PA\n• Jul 14–17: Kings Royal Week ($1M+ wk) — Eldora, OH\n• Aug 11–14: 66th Knoxville Nationals — Knoxville, IA\n• Sep 2–4: Skagit Nationals ($126k) — Alger, WA\n• Oct 1–2: 65th National Open ($75k) — Williams Grove, PA\n• Nov 3–6: World Finals — Charlotte, NC\n\nWhich 2027 races are YOU hitting?\n${brandTag}`;
+    } else {
+      const nights = arr.reduce((s,r)=>s+r[2],0);
+      const stCount = new Set(arr.map(r=>r[6]).filter(s=>s!=="TBA")).size;
+      const lines = arr.map(r => `• ${r[1]}: ${r[3]} — ${r[4]} (${r[6]})`);
+      text = `My 2027 U.S. Sprint Car Schedule (${arr.length} stops | ${nights} nights | ${stCount} states):\n${lines.join("\n")}\n\nWho else is heading to any of these in 2027?\n${brandTag}`;
+    }
+    try {
+      await navigator.clipboard.writeText(text);
+      const old = $("btn-copy").textContent;
+      $("btn-copy").textContent = "Copied! Paste on FB";
+      setTimeout(() => $("btn-copy").textContent = old, 2200);
+    } catch(e) {
+      window.prompt("Copy your 2027 list below and paste it into Facebook:", text);
+    }
+  });
+
+  // Draw crisp 1080x1350 (4:5 Portrait) Branded PNG for Facebook
+  function fitText(ctx, text, maxWidth) {
+    if (ctx.measureText(text).width <= maxWidth) return text;
+    let t = text;
+    while (t.length > 3 && ctx.measureText(t + "...").width > maxWidth) t = t.slice(0, -1);
+    return t + "...";
+  }
+
+  function roundRect(ctx, x, y, w, h, r) {
+    ctx.beginPath();
+    ctx.moveTo(x+r, y);
+    ctx.arcTo(x+w, y, x+w, y+h, r);
+    ctx.arcTo(x+w, y+h, x, y+h, r);
+    ctx.arcTo(x, y+h, x, y, r);
+    ctx.arcTo(x, y, x+w, y, r);
+    ctx.closePath();
+  }
+
+  function generateFacebookCard() {
+    const picked = [...picks].sort((a,b) => a - b).map(i => RACES[i]);
+    const isPersonal = picked.length > 0;
+    const list = isPersonal ? picked : [
+      [5,"May 28–30",3,"Bob Weikert Memorial","Port Royal Speedway","Port Royal","PA","High Limit","410 Winged","Dirt","$100,000-to-win"],
+      [5,"May 29",1,"79th Annual Little 500","Anderson Speedway","Anderson","IN","500 Sprint Tour","Pavement","Pavement","500-Lap Pavement Classic"],
+      [6,"Jun 23–26",4,"Huset's High Bank Nationals","Huset's Speedway","Brandon","SD","World of Outlaws","410 Winged","Dirt","4-Night Crown Jewel"],
+      [7,"Jul 14–17",4,"Kings Royal Week & Joker's Jackpot","Eldora Speedway","Rossburg","OH","High Limit & WoO","410 Winged","Dirt","$1M+ Purse Week"],
+      [7,"Jul 22–31",9,"40th Annual Indiana Sprint Week","9 Indiana Dirt Tracks","Statewide","IN","USAC National","410 Non-Wing","Dirt","9 Races in 10 Nights"],
+      [8,"Aug 11–14",4,"66th Annual Knoxville Nationals","Knoxville Raceway","Knoxville","IA","World of Outlaws","410 Winged","Dirt","Sprint Car Capital"],
+      [8,"Aug 26–28",3,"73rd Gold Cup Race of Champions","Silver Dollar Speedway","Chico","CA","High Limit","410 Winged","Dirt","$100,073-to-win"],
+      [9,"Sep 2–4",3,"Skagit Nationals","Skagit Speedway","Alger","WA","High Limit","410 Winged","Dirt","$126,000-to-win"],
+      [10,"Oct 1–2",2,"65th J&S Classics National Open","Williams Grove Speedway","Mechanicsburg","PA","World of Outlaws","410 Winged","Dirt","$75,000-to-win"]
+    ];
+
+    const W = 1080, H = 1350;
+    const cv = document.createElement("canvas");
+    cv.width = W; cv.height = H;
+    const ctx = cv.getContext("2d");
+
+    // Background gradient
+    const bg = ctx.createLinearGradient(0, 0, W, H);
+    bg.addColorStop(0, "#0b101b");
+    bg.addColorStop(1, "#151e31");
+    ctx.fillStyle = bg;
+    ctx.fillRect(0, 0, W, H);
+
+    // Top racing accent bar
+    const bar = ctx.createLinearGradient(0, 0, W, 0);
+    bar.addColorStop(0, "#3b82f6");
+    bar.addColorStop(0.35, "#f5b700");
+    bar.addColorStop(0.7, "#ef4444");
+    bar.addColorStop(1, "#f97316");
+    ctx.fillStyle = bar;
+    ctx.fillRect(0, 0, W, 14);
+
+    // Header badge (left)
+    roundRect(ctx, 56, 44, 420, 40, 20);
+    ctx.fillStyle = "rgba(245, 183, 0, 0.16)";
+    ctx.fill();
+    ctx.strokeStyle = "#f5b700";
+    ctx.lineWidth = 2;
+    ctx.stroke();
+    ctx.fillStyle = "#f5b700";
+    ctx.font = "800 17px system-ui, -apple-system, sans-serif";
+    ctx.fillText(
+      isPersonal ? `${BRAND.name} • MY 2027 ROAD-TRIP` : `${BRAND.name} • 2027 RACE GUIDE`,
+      80, 70
+    );
+
+    // Brand Watermark Stamp (top-right)
+    ctx.textAlign = "right";
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "900 26px system-ui, -apple-system, sans-serif";
+    ctx.fillText(BRAND.name, W - 56, 68);
+    ctx.fillStyle = "#93c5fd";
+    ctx.font = "700 14px system-ui, -apple-system, sans-serif";
+    ctx.fillText("FOLLOW ON FACEBOOK", W - 56, 88);
+    ctx.textAlign = "left";
+
+    // Main title
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "800 48px system-ui, -apple-system, sans-serif";
+    ctx.fillText(isPersonal ? "2027 Sprint Car Lineup" : "2027 Crown Jewels Guide", 56, 148);
+
+    // Stats strip
+    const totalNights = list.reduce((s, r) => s + r[2], 0);
+    const uniqueStates = new Set(list.map(r => r[6]).filter(s => s !== "TBA")).size;
+    const kpis = isPersonal
+      ? [[String(list.length), "EVENTS PICKED"], [String(totalNights), "RACE NIGHTS"], [String(uniqueStates), "U.S. STATES"]]
+      : [["529", "KNOWN U.S. NIGHTS"], ["35", "U.S. STATES"], ["$126K", "TOP CONFIRMED WIN"]];
+
+    kpis.forEach((k, i) => {
+      const kx = 56 + i * 330;
+      roundRect(ctx, kx, 174, 308, 86, 12);
+      ctx.fillStyle = "rgba(255,255,255,0.05)";
+      ctx.fill();
+      ctx.strokeStyle = "#28344d";
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.fillStyle = i === 1 ? "#f5b700" : (i === 2 ? "#34d399" : "#60a5fa");
+      ctx.font = "800 36px system-ui, -apple-system, sans-serif";
+      ctx.fillText(k[0], kx + 20, 219);
+      ctx.fillStyle = "#98a6c0";
+      ctx.font = "700 15px system-ui, -apple-system, sans-serif";
+      ctx.fillText(k[1], kx + 20, 245);
+    });
+
+    // Draw up to 9 race rows
+    const maxRows = 9;
+    const visible = list.slice(0, maxRows);
+    let y = 284;
+    const rowH = 94;
+
+    visible.forEach((r) => {
+      roundRect(ctx, 56, y, W - 112, rowH - 10, 12);
+      ctx.fillStyle = "#121a2a";
+      ctx.fill();
+      ctx.strokeStyle = "#26334d";
+      ctx.lineWidth = 2;
+      ctx.stroke();
+
+      // Left color stripe
+      let stripe = "#3b82f6";
+      if (r[8].includes("Pavement")) stripe = "#f97316";
+      else if (r[8] === "410 Non-Wing") stripe = "#ef4444";
+      else if (r[8] === "360 / 305") stripe = "#06b6d4";
+      else if (r[8].includes("/")) stripe = "#f5b700";
+      ctx.fillStyle = stripe;
+      ctx.fillRect(56, y + 10, 8, rowH - 30);
+
+      // Date box
+      roundRect(ctx, 80, y + 14, 160, 56, 8);
+      ctx.fillStyle = "#1c263b";
+      ctx.fill();
+      ctx.fillStyle = "#f5b700";
+      ctx.font = "800 22px system-ui, -apple-system, sans-serif";
+      ctx.fillText(fitText(ctx, r[1], 140), 94, y + 49);
+
+      // Event & Track
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "800 25px system-ui, -apple-system, sans-serif";
+      ctx.fillText(fitText(ctx, r[3], 520), 260, y + 39);
+
+      const locTxt = r[6] === "TBA" ? "Location TBA" : `${r[4]} • ${r[6]}`;
+      ctx.fillStyle = "#98a6c0";
+      ctx.font = "600 19px system-ui, -apple-system, sans-serif";
+      ctx.fillText(fitText(ctx, locTxt, 520), 260, y + 68);
+
+      // Right highlight badge
+      const badgeTxt = r[10] || r[7];
+      ctx.fillStyle = "#fde68a";
+      ctx.font = "700 18px system-ui, -apple-system, sans-serif";
+      ctx.textAlign = "right";
+      ctx.fillText(fitText(ctx, badgeTxt, 210), W - 78, y + 50);
+      ctx.textAlign = "left";
+
+      y += rowH;
+    });
+
+    if (list.length > maxRows) {
+      ctx.fillStyle = "#34d399";
+      ctx.font = "800 22px system-ui, -apple-system, sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText(`+ ${list.length - maxRows} MORE 2027 RACES ON MY LIST!`, W / 2, y + 26);
+      ctx.textAlign = "left";
+    }
+
+    // Branded Bottom CTA Footer
+    const footerY = H - 154;
+    roundRect(ctx, 56, footerY, W - 112, 114, 14);
+    ctx.fillStyle = "rgba(24, 119, 242, 0.14)";
+    ctx.fill();
+    ctx.strokeStyle = "rgba(245, 183, 0, 0.55)";
+    ctx.lineWidth = 2;
+    ctx.stroke();
+
+    const domain = getCleanDomain();
+    ctx.textAlign = "center";
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "800 25px system-ui, -apple-system, sans-serif";
+    ctx.fillText(
+      isPersonal ? "Drop YOUR 2027 Sprint Car list in the comments!" : "Filter & build YOUR 2027 race plan — link in comments!",
+      W / 2, footerY + 38
+    );
+
+    ctx.fillStyle = "#f5b700";
+    ctx.font = "900 22px system-ui, -apple-system, sans-serif";
+    ctx.fillText(
+      domain ? `${BRAND.name}  •  ${domain}` : `FOLLOW ${BRAND.name} ON FACEBOOK`,
+      W / 2, footerY + 72
+    );
+
+    ctx.fillStyle = "#93c5fd";
+    ctx.font = "600 17px system-ui, -apple-system, sans-serif";
+    ctx.fillText("World of Outlaws • High Limit Racing • USAC National • 500 Sprint Car Tour • Crown Jewels", W / 2, footerY + 100);
+    ctx.textAlign = "left";
+
+    const dataUrl = cv.toDataURL("image/png");
+    $("preview-img").src = dataUrl;
+    $("dl-link").href = dataUrl;
+    $("dl-link").download = isPersonal ? "american-dirt-my-2027-schedule.png" : "american-dirt-2027-crown-jewels.png";
+    $("modal-title").textContent = isPersonal ? "Your American Dirt 2027 Card is Ready!" : "American Dirt Crown Jewels Card Ready!";
+    $("modal").classList.add("open");
+  }
+
+  $("btn-card").addEventListener("click", generateFacebookCard);
+  $("btn-close").addEventListener("click", () => $("modal").classList.remove("open"));
+  $("modal").addEventListener("click", (e) => { if (e.target === $("modal")) $("modal").classList.remove("open"); });
+
+  render();
+})();
+</script>
+</body>
+</html>
