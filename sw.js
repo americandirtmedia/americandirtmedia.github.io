@@ -1,10 +1,11 @@
-const CACHE_NAME = 'american-dirt-2027-v2';
+const CACHE_NAME = 'american-dirt-2027-v3';
 const CORE_ASSETS = [
   './',
   './index.html',
   './manifest.json',
   './icon-192.png',
-  './icon-512.png'
+  './icon-512.png',
+  './og-banner-1200x630.png'
 ];
 
 self.addEventListener('install', (event) => {

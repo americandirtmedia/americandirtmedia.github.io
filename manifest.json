@@ -1,8 +1,8 @@
 {
   "id": "/",
-  "name": "American Dirt \u2014 2027 Sprint Car Race Finder",
+  "name": "American Dirt \u2014 2027 U.S. Sprint Car Race Finder",
   "short_name": "American Dirt",
-  "description": "Filter 529+ 2027 U.S. sprint car dates across World of Outlaws, High Limit Racing, USAC National, and 500 Sprint Car Tour. Works offline at the track.",
+  "description": "All 529 confirmed 2027 U.S. sprint car race nights across 35 states. Filter by distance, streaming, or Crown Jewels, export to Calendar, and build 4:5 & 9:16 Facebook cards. Works offline at the track.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
