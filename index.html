@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="dark light">
 <title>American Dirt | 2027 Sprint Cars</title>
-<meta name="description" content="All 529 confirmed 2027 U.S. sprint car nights grouped cleanly across 134 tracks & 35 states. Calendar view, interactive map, track directory, weekend swing builder, trip budget, live weather, daylight mode & Facebook cards. Works offline.">
+<meta name="description" content="All 529 confirmed 2027 U.S. sprint car nights grouped cleanly into 420 events across 134 tracks & 35 states. List & Calendar views, interactive track map, GPS mileage, $10k+ purse filter, weather radar, pit notes, road-trip routes & Facebook cards. Works offline.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://americandirtmedia.github.io/">
 <meta property="og:title" content="American Dirt — 2027 U.S. Sprint Car Race Finder & Track Map">
-<meta property="og:description" content="All 529 confirmed 2027 U.S. sprint car nights across 134 tracks! Calendar grid, interactive map, track directory, weekend swing builder, live weather & road-trip budget—works offline.">
+<meta property="og:description" content="All 529 confirmed 2027 U.S. sprint car nights across 134 tracks! List & Calendar views, interactive U.S. map, GPS distance, $10k+ purse filter & road-trip builder—works offline.">
 <meta property="og:image" content="https://americandirtmedia.github.io/og-banner-1200x630.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -17,26 +17,23 @@
 <meta name="twitter:title" content="American Dirt — 2027 U.S. Sprint Car Race Finder">
 <meta name="twitter:description" content="529 confirmed 2027 U.S. sprint car nights across 134 tracks. Works offline at the track.">
 <meta name="twitter:image" content="https://americandirtmedia.github.io/og-banner-1200x630.png">
-<meta name="theme-color" id="meta-theme-color" content="#080c14">
+<meta name="theme-color" content="#0b0f17" id="meta-theme">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="American Dirt">
-<link rel="manifest" href="manifest.json?v=9">
+<link rel="manifest" href="manifest.json?v=8">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
 <style>
   :root {
-    --bg: #080c14;
-    --surface: #111827;
-    --surface-hover: #141d2e;
-    --surface-2: #1a2438;
-    --surface-3: #22304a;
-    --header-bg: rgba(11, 16, 28, 0.94);
-    --nav-bg: rgba(8, 12, 20, 0.84);
-    --border: #26344f;
-    --border-hi: #3c527a;
+    --bg: #0b0f17;
+    --header-bg: #0f1624;
+    --nav-bg: #0c121e;
+    --surface: #131926;
+    --surface-2: #1c263b;
+    --border: #26334d;
     --text: #f3f6fc;
     --text-2: #cbd5e1;
     --muted: #94a3b8;
@@ -44,110 +41,78 @@
     --fb: #1877f2;
     --crimson: #dc2626;
     --gold: #f5b700;
-    --gold-text: #f5b700;
-    --gold-dim: rgba(245, 183, 0, 0.14);
-    --purse-text: #fde68a;
+    --purse: #fde68a;
     --green: #10b981;
-    --green-text: #6ee7b7;
-    --amber: #f59e0b;
     --c-410w: #3b82f6;
     --c-410nw: #ef4444;
     --c-360: #06b6d4;
     --c-pave: #f97316;
-    --selected-bg: linear-gradient(135deg, #102424 0%, #111827 100%);
-    --hero-bg: linear-gradient(145deg, #162036 0%, #101726 100%);
-    --cd-bg: linear-gradient(105deg, rgba(220, 38, 38, 0.16) 0%, #111827 52%, rgba(245, 183, 0, 0.12) 100%);
-    --radius: 13px;
+    --card-sel-bg: linear-gradient(135deg, #122325 0%, #131926 100%);
+    --safe-top-fallback: 0px;
   }
-
-  /* High-Contrast Outdoor Sunlight / Daylight Mode */
-  html[data-theme="light"] {
+  [data-theme="light"] {
     --bg: #f1f5f9;
+    --header-bg: #ffffff;
+    --nav-bg: #f8fafc;
     --surface: #ffffff;
-    --surface-hover: #f8fafc;
     --surface-2: #e2e8f0;
-    --surface-3: #cbd5e1;
-    --header-bg: rgba(255, 255, 255, 0.96);
-    --nav-bg: rgba(248, 250, 252, 0.95);
     --border: #cbd5e1;
-    --border-hi: #64748b;
     --text: #0f172a;
     --text-2: #334155;
-    --muted: #475569;
-    --gold: #eab308;
-    --gold-text: #a16207;
-    --gold-dim: rgba(234, 179, 8, 0.18);
-    --purse-text: #b45309;
-    --green: #059669;
-    --green-text: #047857;
-    --selected-bg: linear-gradient(135deg, #ecfdf5 0%, #ffffff 100%);
-    --hero-bg: linear-gradient(145deg, #ffffff 0%, #f1f5f9 100%);
-    --cd-bg: linear-gradient(105deg, rgba(220, 38, 38, 0.1) 0%, #ffffff 55%, rgba(234, 179, 8, 0.12) 100%);
+    --muted: #64748b;
+    --gold: #d97706;
+    --purse: #b45309;
+    --card-sel-bg: linear-gradient(135deg, #ecfdf5 0%, #ffffff 100%);
   }
 
   * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
   html, body { min-height: 100%; background: var(--bg); color: var(--text); }
   body {
-    font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-    line-height: 1.42;
-    padding-bottom: 36px;
-    background-image: radial-gradient(circle at 18% -10%, rgba(220, 38, 38, 0.09), transparent 42%),
-                      radial-gradient(circle at 86% 0%, rgba(245, 183, 0, 0.07), transparent 36%);
-  }
-  html[data-theme="light"] body { background-image: none; }
-
-  /* Mobile Bottom Nav Spacing */
-  @media (max-width: 719px) {
-    body { padding-bottom: calc(82px + env(safe-area-inset-bottom, 0px)); }
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.4;
+    padding-bottom: calc(28px + env(safe-area-inset-bottom, 0px));
   }
 
-  /* Slim Glassmorphic Sticky Header */
+  /* Android 15+ Edge-to-Edge Safe Sticky Header (Brand + Permanent 3-Tab Bar) */
   .topbar {
     position: sticky;
     top: 0;
     z-index: 800;
     background: var(--header-bg);
-    backdrop-filter: blur(12px);
-    -webkit-backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--border);
+    padding-top: max(env(safe-area-inset-top, 0px), var(--safe-top-fallback));
   }
   .top-stripe {
     height: 3px;
-    background: linear-gradient(90deg, var(--crimson) 0%, var(--gold) 36%, var(--accent) 72%, var(--c-pave) 100%);
+    background: linear-gradient(90deg, var(--crimson) 0%, #f5b700 36%, var(--accent) 72%, var(--c-pave) 100%);
   }
   .topbar-inner {
-    max-width: 1080px;
+    max-width: 1040px;
     margin: 0 auto;
-    height: 54px;
-    padding: 0 12px;
+    min-height: 52px;
+    padding: 6px 12px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 8px;
   }
-  .brand-mini {
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    min-width: 0;
-    cursor: pointer;
-  }
+  .brand-mini { display: flex; align-items: center; gap: 9px; min-width: 0; }
   .brand-mini img {
     width: 34px;
     height: 34px;
     border-radius: 50%;
-    border: 1.5px solid var(--gold);
+    border: 1.5px solid #f5b700;
     object-fit: cover;
     flex-shrink: 0;
   }
-  .brand-name { font-size: 15.5px; font-weight: 900; letter-spacing: -0.02em; white-space: nowrap; }
+  .brand-name { font-size: 16px; font-weight: 900; letter-spacing: -0.01em; white-space: nowrap; color: var(--text); }
   .brand-yr {
-    font-size: 10.5px;
+    font-size: 11px;
     font-weight: 800;
-    color: var(--gold-text);
-    background: var(--gold-dim);
-    border: 1px solid rgba(245, 183, 0, 0.42);
-    padding: 1.5px 7px;
+    color: var(--gold);
+    background: rgba(245, 183, 0, 0.14);
+    border: 1px solid rgba(245, 183, 0, 0.38);
+    padding: 1px 7px;
     border-radius: 999px;
   }
   .topbar-right { display: flex; align-items: center; gap: 6px; }
@@ -160,16 +125,14 @@
     font-family: inherit;
     font-size: 12px;
     font-weight: 800;
-    padding: 7px 10px;
+    padding: 7px 11px;
     border-radius: 999px;
     border: none;
     cursor: pointer;
     text-decoration: none;
     white-space: nowrap;
-    transition: transform 0.12s;
   }
-  .pill-btn:active { transform: scale(0.95); }
-  .pill-gold { background: var(--gold); color: #111827; }
+  .pill-gold { background: #f5b700; color: #111827; }
   .pill-fb { background: var(--fb); color: #fff; }
   .pill-icon {
     background: var(--surface);
@@ -183,26 +146,18 @@
   }
   .pill-btn svg { width: 14px; height: 14px; fill: currentColor; }
 
-  /* Persistent Fixed Bottom Navigation Dock (All Screen Sizes) */
-  .bottom-dock {
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 950;
+  /* Permanent 3-Tab Top Bar (Always visible — never clipped by Android bottom bars) */
+  .top-nav {
     border-top: 1px solid var(--border);
-    background: var(--header-bg);
-    backdrop-filter: blur(16px);
-    -webkit-backdrop-filter: blur(16px);
-    padding: 8px 12px calc(10px + env(safe-area-inset-bottom, 0px));
-    box-shadow: 0 -8px 28px rgba(0, 0, 0, 0.38);
+    background: var(--nav-bg);
+    padding: 6px 10px;
   }
-  .bottom-dock-inner {
-    max-width: 680px;
+  .top-nav-inner {
+    max-width: 1040px;
     margin: 0 auto;
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 8px;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 6px;
   }
   .nav-tab {
     appearance: none;
@@ -210,8 +165,8 @@
     border: 1px solid var(--border);
     color: var(--text-2);
     font-family: inherit;
-    padding: 8px 6px;
-    border-radius: 12px;
+    padding: 8px 8px;
+    border-radius: 10px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -220,78 +175,51 @@
     white-space: nowrap;
     font-size: 13px;
     font-weight: 800;
-    position: relative;
-    transition: background 0.14s, border-color 0.14s, color 0.14s, transform 0.12s;
   }
-  .nav-tab:hover { border-color: var(--border-hi); color: var(--text); transform: translateY(-1px); }
   .nav-tab.active {
     color: #111827;
-    background: var(--gold);
-    border-color: var(--gold);
-    box-shadow: 0 3px 14px rgba(245, 183, 0, 0.3);
+    background: #f5b700;
+    border-color: #f5b700;
   }
-  .nav-tab .nav-ico { font-size: 16px; line-height: 1; }
   .nav-badge {
     background: var(--green);
-    color: #fff;
-    font-size: 10px;
+    color: #052e16;
+    font-size: 10.5px;
     font-weight: 900;
-    min-width: 18px;
-    height: 18px;
-    line-height: 18px;
+    min-width: 19px;
+    height: 19px;
+    line-height: 19px;
     padding: 0 5px;
     border-radius: 999px;
     display: none;
     text-align: center;
   }
   .nav-badge.show { display: inline-block; }
-  .nav-tab.active .nav-badge { background: #111827; color: var(--gold); }
+  .nav-tab.active .nav-badge { background: #111827; color: #f5b700; }
 
-  @media (max-width: 639px) {
-    .bottom-dock { padding: 6px 8px calc(8px + env(safe-area-inset-bottom, 0px)); }
-    .bottom-dock-inner { gap: 6px; }
-    .nav-tab {
-      flex-direction: column;
-      gap: 2px;
-      padding: 6px 4px;
-      font-size: 11px;
-    }
-    .nav-badge {
-      position: absolute;
-      top: 3px;
-      right: 10px;
-      min-width: 16px;
-      height: 16px;
-      line-height: 16px;
-      font-size: 9.5px;
-    }
-  }
-
-  /* Main Container (padded above fixed bottom dock) */
-  .container { max-width: 1080px; margin: 0 auto; padding: 12px 12px 92px; }
+  /* Main Container */
+  .container { max-width: 1040px; margin: 0 auto; padding: 10px 12px 18px; }
   .tab-pane { display: none; }
-  .tab-pane.active { display: block; animation: fadeIn 0.16s ease-out; }
-  @keyframes fadeIn { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: translateY(0); } }
+  .tab-pane.active { display: block; }
 
-  /* Alerts, Offline, Shared & Conflict Banners */
-  .offline-pill, .shared-banner, .conflict-banner {
+  .offline-pill, .shared-banner {
     display: none;
-    border-radius: 11px;
-    padding: 9px 12px;
+    border-radius: 10px;
+    padding: 8px 12px;
     margin-bottom: 10px;
     font-size: 12.5px;
     font-weight: 700;
   }
   .offline-pill {
     background: rgba(16, 185, 129, 0.15);
-    border: 1px solid rgba(16, 185, 129, 0.45);
-    color: var(--green-text);
+    border: 1px solid rgba(16, 185, 129, 0.4);
+    color: var(--green);
     text-align: center;
   }
   .offline-pill.show { display: block; }
   .shared-banner {
     background: rgba(59, 130, 246, 0.16);
-    border: 1px solid rgba(59, 130, 246, 0.45);
+    border: 1px solid rgba(59, 130, 246, 0.5);
     color: var(--text);
     align-items: center;
     justify-content: space-between;
@@ -299,117 +227,110 @@
     gap: 8px;
   }
   .shared-banner.show { display: flex; }
-  .conflict-banner {
-    background: rgba(245, 158, 11, 0.16);
-    border: 1px solid rgba(245, 158, 11, 0.52);
-    color: var(--purse-text);
-    align-items: center;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-  .conflict-banner.show { display: flex; }
 
-  .alert-banner {
-    border-radius: 11px;
-    padding: 9px 12px;
-    margin-bottom: 10px;
-    font-size: 12.5px;
-    font-weight: 700;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    background: rgba(220, 38, 38, 0.15);
-    border: 1px solid rgba(220, 38, 38, 0.48);
-    color: var(--text);
-  }
-  .alert-banner.info { background: rgba(59, 130, 246, 0.15); border-color: rgba(59, 130, 246, 0.45); }
-  .alert-banner.warn { background: rgba(245, 158, 11, 0.16); border-color: rgba(245, 158, 11, 0.5); }
-
-  /* Sticky Tonight / This Weekend Hero Strip */
-  .wknd-hero {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    background: var(--cd-bg);
-    border: 1px solid rgba(245, 183, 0, 0.35);
+  /* Dismissible Quick Setup Onboarding Card */
+  .setup-card {
+    display: none;
+    background: var(--surface);
+    border: 1px solid rgba(245, 183, 0, 0.45);
     border-radius: 12px;
-    padding: 9px 12px;
+    padding: 11px 12px;
     margin-bottom: 9px;
-    cursor: pointer;
-    transition: border-color 0.14s;
   }
-  .wknd-hero:hover { border-color: var(--gold); }
-  .wknd-pill {
+  .setup-card.open { display: block; }
+  .setup-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  .setup-head strong { font-size: 13px; color: var(--text); }
+  .setup-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px;
+  }
+  .setup-zip {
+    width: 145px !important;
+    padding: 7px 10px !important;
+    font-size: 12.5px !important;
+  }
+  .setup-pill {
+    appearance: none;
+    background: var(--surface-2);
+    color: var(--text-2);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    padding: 6px 10px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  .setup-pill.on {
+    background: rgba(245, 183, 0, 0.2);
+    border-color: #f5b700;
+    color: var(--gold);
+  }
+
+  /* Slim Opening Weekend / Next Up Alert */
+  .wknd-strip {
+    background: rgba(220, 38, 38, 0.1);
+    border: 1px solid rgba(220, 38, 38, 0.38);
+    border-radius: 10px;
+    padding: 7px 11px;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 12px;
+  }
+  .wknd-strip:hover { border-color: #f5b700; }
+  .wknd-badge {
     font-size: 9.5px;
     font-weight: 900;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
+    letter-spacing: 0.05em;
     background: var(--crimson);
     color: #fff;
     padding: 2px 7px;
     border-radius: 5px;
     flex-shrink: 0;
   }
-  .wknd-txt { font-size: 12.5px; font-weight: 700; color: var(--text); min-width: 0; flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-  .wknd-cta { font-size: 11.5px; font-weight: 800; color: var(--gold-text); flex-shrink: 0; }
-
-  /* First-Run Quick Setup Card */
-  .onboard-card {
-    display: none;
-    background: var(--surface);
-    border: 1px solid rgba(245, 183, 0, 0.5);
-    border-radius: 13px;
-    padding: 12px 13px;
-    margin-bottom: 10px;
+  .wknd-txt {
+    color: var(--text);
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
-  .onboard-card.show { display: block; }
-  .onboard-hdr { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
-  .onboard-hdr strong { font-size: 13.5px; color: var(--text); }
-  .onboard-row { display: flex; flex-wrap: wrap; gap: 7px; align-items: center; }
+  .wknd-cta { color: var(--gold); font-weight: 800; white-space: nowrap; flex-shrink: 0; }
 
   /* Search + Filter Row */
-  .search-row { display: flex; gap: 8px; margin-bottom: 8px; }
-  .search-wrap { position: relative; flex: 1; min-width: 0; }
+  .search-row { display: flex; gap: 7px; margin-bottom: 8px; }
   .search-input {
-    width: 100%;
+    flex: 1;
+    min-width: 0;
     background: var(--surface);
     color: var(--text);
     border: 1px solid var(--border);
     border-radius: 11px;
-    padding: 11px 36px 11px 13px;
+    padding: 10px 13px;
     font-size: 14px;
     font-family: inherit;
     outline: none;
   }
-  .search-input:focus { border-color: var(--gold); }
-  .search-clear {
-    position: absolute;
-    right: 8px;
-    top: 50%;
-    transform: translateY(-50%);
-    background: var(--surface-2);
-    border: none;
-    color: var(--muted);
-    width: 24px;
-    height: 24px;
-    border-radius: 50%;
-    font-size: 12px;
-    font-weight: 800;
-    cursor: pointer;
-    display: none;
-  }
-  .search-clear.show { display: inline-flex; align-items: center; justify-content: center; }
-
+  .search-input:focus { border-color: #f5b700; }
   .filter-trigger {
     appearance: none;
     background: var(--surface);
     color: var(--text);
     border: 1px solid var(--border);
     border-radius: 11px;
-    padding: 0 14px;
+    padding: 0 13px;
     font-family: inherit;
     font-size: 13px;
     font-weight: 800;
@@ -420,18 +341,18 @@
     white-space: nowrap;
   }
   .filter-trigger.has-filters {
-    border-color: var(--gold);
-    color: var(--gold-text);
-    background: var(--gold-dim);
+    border-color: #f5b700;
+    color: var(--gold);
+    background: rgba(245, 183, 0, 0.12);
   }
 
-  /* Quick Filter Chips + Month Strip */
+  /* Horizontal Quick Chips & Month Strip */
   .scroll-row {
     display: flex;
     gap: 6px;
     overflow-x: auto;
-    padding-bottom: 4px;
-    margin-bottom: 7px;
+    padding-bottom: 3px;
+    margin-bottom: 6px;
     scrollbar-width: none;
   }
   .scroll-row::-webkit-scrollbar { display: none; }
@@ -442,17 +363,16 @@
     color: var(--text-2);
     border: 1px solid var(--border);
     border-radius: 999px;
-    padding: 6px 12px;
+    padding: 6px 11px;
     font-family: inherit;
-    font-size: 12.5px;
+    font-size: 12px;
     font-weight: 700;
     cursor: pointer;
     white-space: nowrap;
   }
-  .qchip:hover { border-color: var(--border-hi); }
-  .qchip.active-gold { background: var(--gold-dim); border-color: var(--gold); color: var(--gold-text); }
-  .qchip.active-green { background: rgba(16, 185, 129, 0.16); border-color: var(--green); color: var(--green-text); }
-  .qchip.active-blue { background: rgba(59, 130, 246, 0.18); border-color: #60a5fa; color: var(--accent); }
+  .qchip.active-gold { background: rgba(245, 183, 0, 0.18); border-color: #f5b700; color: var(--gold); }
+  .qchip.active-green { background: rgba(16, 185, 129, 0.18); border-color: var(--green); color: var(--green); }
+  .qchip.active-blue { background: rgba(59, 130, 246, 0.2); border-color: #60a5fa; color: #60a5fa; }
 
   .mpill {
     appearance: none;
@@ -461,7 +381,7 @@
     color: var(--muted);
     border: 1px solid transparent;
     border-radius: 8px;
-    padding: 5px 10px;
+    padding: 4px 9px;
     font-family: inherit;
     font-size: 12px;
     font-weight: 800;
@@ -469,23 +389,25 @@
   }
   .mpill.active {
     background: var(--surface-2);
-    color: var(--gold-text);
+    color: var(--gold);
     border-color: rgba(245, 183, 0, 0.45);
   }
 
+  /* Inline Near-Me Location Bar */
   .near-bar {
     display: none;
     background: var(--surface);
     border: 1px solid rgba(16, 185, 129, 0.45);
     border-radius: 11px;
-    padding: 9px 10px;
-    margin-bottom: 9px;
+    padding: 8px 10px;
+    margin-bottom: 8px;
     gap: 7px;
     align-items: center;
     flex-wrap: wrap;
   }
   .near-bar.open { display: flex; }
 
+  /* Results Count + List | Calendar View Switcher */
   .count-line {
     display: flex;
     justify-content: space-between;
@@ -494,9 +416,8 @@
     color: var(--muted);
     margin: 2px 2px 8px;
     gap: 8px;
-    flex-wrap: wrap;
   }
-  .view-toggle {
+  .view-switch {
     display: inline-flex;
     background: var(--surface);
     border: 1px solid var(--border);
@@ -504,10 +425,10 @@
     padding: 2px;
     gap: 2px;
   }
-  .vbtn {
+  .vsw-btn {
     appearance: none;
-    border: none;
     background: transparent;
+    border: none;
     color: var(--muted);
     font-family: inherit;
     font-size: 11.5px;
@@ -516,144 +437,88 @@
     border-radius: 6px;
     cursor: pointer;
   }
-  .vbtn.active { background: var(--gold); color: #111827; }
-
-  /* Month Calendar Grid View */
-  .cal-wrap {
-    display: none;
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    padding: 12px;
-    margin-bottom: 12px;
-  }
-  .cal-wrap.show { display: block; }
-  .cal-head {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 10px;
-  }
-  .cal-head h3 { font-size: 15px; font-weight: 900; color: var(--text); }
-  .cal-dow {
-    display: grid;
-    grid-template-columns: repeat(7, 1fr);
-    gap: 4px;
-    text-align: center;
-    font-size: 10.5px;
-    font-weight: 800;
-    color: var(--muted);
-    margin-bottom: 5px;
-    text-transform: uppercase;
-  }
-  .cal-grid {
-    display: grid;
-    grid-template-columns: repeat(7, 1fr);
-    gap: 4px;
-  }
-  .cal-cell {
-    min-height: 54px;
-    background: var(--bg);
-    border: 1px solid var(--border);
-    border-radius: 9px;
-    padding: 5px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-    cursor: default;
-  }
-  .cal-cell.blank { opacity: 0.25; background: transparent; border-style: dashed; }
-  .cal-cell.has-races { cursor: pointer; }
-  .cal-cell.has-races:hover { border-color: var(--gold); }
-  .cal-cell.selected-day { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold); background: var(--gold-dim); }
-  .cal-cell.has-pick { border-color: var(--green); }
-  .cal-num { font-size: 12px; font-weight: 800; color: var(--text-2); }
-  .cal-dots { display: flex; flex-wrap: wrap; gap: 3px; align-items: center; margin-top: 3px; }
-  .cal-dot { width: 7px; height: 7px; border-radius: 50%; }
-  .cal-cnt { font-size: 10px; font-weight: 800; color: var(--gold-text); margin-left: auto; }
+  .vsw-btn.active { background: #f5b700; color: #111827; }
 
   /* Month Section Headers */
-  .month-group { margin-bottom: 16px; }
+  .month-group { margin-bottom: 14px; }
   .month-hdr {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 6px 4px;
-    margin-bottom: 8px;
+    padding: 5px 4px;
+    margin-bottom: 7px;
     border-bottom: 1px solid var(--border);
-    font-size: 12px;
+    font-size: 11.5px;
     font-weight: 900;
     letter-spacing: 0.08em;
     text-transform: uppercase;
-    color: var(--gold-text);
+    color: var(--gold);
   }
   .month-hdr span:last-child { color: var(--muted); font-weight: 700; letter-spacing: 0.02em; text-transform: none; }
 
-  /* Event Cards & Track Cards */
+  /* Scannable 2-Column Tablet / 1-Column Phone Event Cards */
   .race-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
     gap: 9px;
   }
   .rcard {
     background: var(--surface);
     border: 1px solid var(--border);
     border-left: 4px solid var(--c-410w);
-    border-radius: var(--radius);
-    padding: 12px;
+    border-radius: 12px;
+    padding: 11px 12px;
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 10px;
     cursor: pointer;
-    transition: border-color 0.14s, background 0.14s;
+    transition: border-color 0.12s, background 0.12s;
   }
-  .rcard:hover { border-color: var(--border-hi); background: var(--surface-hover); }
-  .rcard.selected { border-color: var(--green); background: var(--selected-bg); }
+  .rcard:hover { border-color: #4b618c; }
+  .rcard.selected { border-color: var(--green); background: var(--card-sel-bg); }
   .rcard.partial { border-color: rgba(16, 185, 129, 0.55); }
-  .rcard.conflict { border-color: var(--amber); }
   .rcard.d-410nw { border-left-color: var(--c-410nw); }
   .rcard.d-360 { border-left-color: var(--c-360); }
   .rcard.d-pave { border-left-color: var(--c-pave); }
-  .rcard.d-mixed { border-left-color: var(--gold); }
+  .rcard.d-mixed { border-left-color: #f5b700; }
 
   .rcard-body { min-width: 0; flex: 1; }
+  /* Crisp single-line badge row (zero awkward wrapping) */
   .rcard-top {
     display: flex;
     align-items: center;
-    flex-wrap: wrap;
-    gap: 5px;
+    flex-wrap: nowrap;
+    overflow: hidden;
+    gap: 4px;
     margin-bottom: 4px;
   }
-  .rdate { font-size: 12px; font-weight: 800; color: var(--gold-text); font-variant-numeric: tabular-nums; }
+  .rdate { font-size: 11.5px; font-weight: 800; color: var(--gold); white-space: nowrap; flex-shrink: 0; }
   .rtag {
-    font-size: 9.5px;
+    font-size: 9px;
     font-weight: 800;
-    padding: 1.5px 6px;
+    padding: 1.5px 5.5px;
     border-radius: 999px;
     text-transform: uppercase;
+    white-space: nowrap;
+    flex-shrink: 0;
     letter-spacing: 0.02em;
   }
   .t-nights { background: rgba(59, 130, 246, 0.18); color: #60a5fa; }
-  html[data-theme="light"] .t-nights { color: #1d4ed8; }
-  .t-crown { background: var(--gold-dim); color: var(--gold-text); }
-  .t-money { background: rgba(16, 185, 129, 0.18); color: var(--green-text); }
+  .t-crown { background: rgba(245, 183, 0, 0.18); color: var(--gold); }
+  .t-purse { background: rgba(16, 185, 129, 0.18); color: var(--green); }
   .t-dv { background: rgba(239, 68, 68, 0.18); color: #f87171; }
-  html[data-theme="light"] .t-dv { color: #b91c1c; }
-  .t-flo { background: rgba(249, 115, 22, 0.18); color: #fb923c; }
-  html[data-theme="light"] .t-flo { color: #c2410c; }
-  .t-s2f { background: rgba(168, 85, 247, 0.18); color: #c084fc; }
-  html[data-theme="light"] .t-s2f { color: #7e22ce; }
-  .t-gls { background: rgba(16, 185, 129, 0.18); color: var(--green-text); }
-  .t-dist { background: rgba(16, 185, 129, 0.16); color: var(--green-text); }
-  .t-note { background: var(--gold-dim); color: var(--gold-text); }
-  .t-fav { background: var(--gold-dim); color: var(--gold-text); }
-  .t-warn { background: rgba(245, 158, 11, 0.24); color: var(--purse-text); }
+  .t-flo { background: rgba(249, 115, 22, 0.2); color: #fb923c; }
+  .t-s2f { background: rgba(168, 85, 247, 0.2); color: #c084fc; }
+  .t-gls { background: rgba(16, 185, 129, 0.18); color: var(--green); }
+  .t-dist { background: rgba(16, 185, 129, 0.15); color: var(--green); }
+  .t-note { background: rgba(245, 183, 0, 0.15); color: var(--gold); }
+  .t-fav { background: rgba(245, 183, 0, 0.18); color: var(--gold); }
 
-  .rtitle { font-size: 15px; font-weight: 800; color: var(--text); line-height: 1.24; }
-  .rtrack { font-size: 12.5px; color: var(--text-2); margin-top: 2px; }
+  .rtitle { font-size: 14.5px; font-weight: 800; color: var(--text); line-height: 1.24; }
+  .rtrack { font-size: 12px; color: var(--text-2); margin-top: 2px; }
   .rmeta { font-size: 11.5px; color: var(--muted); margin-top: 2px; }
-  .rpurse { color: var(--purse-text); font-weight: 700; }
+  .rpurse { color: var(--purse); font-weight: 700; }
 
   .go-btn {
     appearance: none;
@@ -662,39 +527,83 @@
     background: var(--surface-2);
     color: var(--text);
     font-family: inherit;
-    font-size: 12.5px;
+    font-size: 12px;
     font-weight: 800;
-    padding: 9px 11px;
+    padding: 8px 10px;
     border-radius: 10px;
     cursor: pointer;
-    min-width: 78px;
+    min-width: 74px;
     text-align: center;
   }
-  .go-btn:active { transform: scale(0.95); }
-  .go-btn.going { background: var(--green); border-color: var(--green); color: #fff; }
-  .go-btn.partial { background: rgba(16, 185, 129, 0.2); border-color: var(--green); color: var(--green-text); }
+  .go-btn.going { background: var(--green); border-color: var(--green); color: #052e16; }
+  .go-btn.partial { background: rgba(16, 185, 129, 0.2); border-color: var(--green); color: var(--green); }
 
-  .star-btn {
-    appearance: none;
-    flex-shrink: 0;
-    width: 38px;
-    height: 38px;
-    border-radius: 10px;
+  /* Interactive Calendar View */
+  .cal-wrap { display: none; }
+  .cal-wrap.open { display: block; }
+  .cal-card {
+    background: var(--surface);
     border: 1px solid var(--border);
-    background: var(--surface-2);
-    color: var(--muted);
-    font-size: 18px;
-    cursor: pointer;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
+    border-radius: 14px;
+    padding: 12px;
+    margin-bottom: 12px;
   }
-  .star-btn.starred { border-color: var(--gold); background: var(--gold-dim); color: var(--gold-text); }
+  .cal-hdr {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+  .cal-hdr h3 { font-size: 15.5px; font-weight: 900; color: var(--text); }
+  .cal-dow, .cal-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+  }
+  .cal-dow span {
+    text-align: center;
+    font-size: 10.5px;
+    font-weight: 800;
+    color: var(--muted);
+    padding-bottom: 4px;
+  }
+  .cal-day {
+    min-height: 52px;
+    border-radius: 9px;
+    border: 1px solid var(--border);
+    background: var(--bg);
+    padding: 4px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    color: var(--text);
+    font-family: inherit;
+  }
+  .cal-day.empty-day { border-color: transparent; background: transparent; cursor: default; }
+  .cal-day.has-races { border-color: rgba(59, 130, 246, 0.55); }
+  .cal-day.has-crown { border-color: rgba(245, 183, 0, 0.7); }
+  .cal-day.has-pick { border-color: var(--green); background: rgba(16, 185, 129, 0.14); }
+  .cal-day.active-day { outline: 2px solid #f5b700; outline-offset: -1px; }
+  .cal-dnum { font-size: 12px; font-weight: 800; }
+  .cal-dots { display: flex; gap: 3px; align-items: center; flex-wrap: wrap; justify-content: center; }
+  .cal-cnt {
+    font-size: 9.5px;
+    font-weight: 900;
+    padding: 1px 5px;
+    border-radius: 999px;
+    background: rgba(59, 130, 246, 0.22);
+    color: #60a5fa;
+  }
+  .cal-cnt.crown { background: rgba(245, 183, 0, 0.25); color: var(--gold); }
+  .cal-cnt.pick { background: var(--green); color: #052e16; }
 
   .load-more-wrap { text-align: center; margin-top: 14px; display: flex; justify-content: center; gap: 8px; }
 
+  /* Subtle Footer */
   .subtle-footer {
-    margin-top: 24px;
+    margin-top: 22px;
     padding-top: 14px;
     border-top: 1px solid var(--border);
     text-align: center;
@@ -708,7 +617,7 @@
   .subtle-footer button, .subtle-footer a {
     background: none;
     border: none;
-    color: var(--gold-text);
+    color: var(--gold);
     font-family: inherit;
     font-size: 12px;
     font-weight: 700;
@@ -717,61 +626,45 @@
   }
 
   /* Map Tab */
-  .map-bar {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 7px;
-    margin-bottom: 8px;
-  }
-  .map-box {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 14px;
-    overflow: hidden;
-  }
+  .map-bar { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 7px; margin-bottom: 8px; }
+  .map-box { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
   .map-legend {
     display: flex;
     flex-wrap: wrap;
     gap: 9px;
     padding: 8px 12px;
-    background: var(--surface-2);
+    background: var(--nav-bg);
     border-bottom: 1px solid var(--border);
     font-size: 11px;
     font-weight: 700;
     color: var(--text-2);
   }
   .leg-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; margin-right: 4px; vertical-align: middle; }
-  #leaflet-map { width: 100%; height: 520px; min-height: 360px; background: #090d14; z-index: 1; }
-  @media (min-height: 760px) {
-    #leaflet-map, .offline-map-wrap { height: calc(100vh - 250px); min-height: 430px; }
+  #leaflet-map, .offline-map-wrap {
+    width: 100%;
+    height: calc(100vh - 245px);
+    min-height: 360px;
+    background: #090d14;
+    z-index: 1;
   }
-  .offline-map-wrap { display: none; position: relative; width: 100%; height: 520px; min-height: 360px; background: #090d14; }
+  .offline-map-wrap { display: none; position: relative; }
   .offline-map-wrap canvas { width: 100%; height: 100%; display: block; touch-action: none; }
   .map-zoom-ctrls { position: absolute; top: 10px; right: 10px; display: flex; flex-direction: column; gap: 6px; }
   .map-zoom-ctrls button {
-    width: 36px; height: 36px; border-radius: 8px; border: 1px solid var(--border);
-    background: rgba(17, 24, 39, 0.92); color: #fff; font-weight: 900; font-size: 16px; cursor: pointer;
+    width: 36px; height: 36px; border-radius: 8px;
+    border: 1px solid var(--border); background: rgba(19, 25, 38, 0.92);
+    color: #fff; font-weight: 900; font-size: 16px; cursor: pointer;
   }
-  .leaflet-popup-content-wrapper {
-    background: #111827 !important; color: #f3f6fc !important;
-    border: 1px solid #334155 !important; border-radius: 10px !important;
-  }
-  .leaflet-popup-tip { background: #111827 !important; }
+  .leaflet-popup-content-wrapper { background: #131926 !important; color: #f3f6fc !important; border: 1px solid #334155 !important; border-radius: 10px !important; }
+  .leaflet-popup-tip { background: #131926 !important; }
   .popup-btn {
-    margin-top: 8px; width: 100%; background: var(--gold); color: #111827;
+    margin-top: 8px; width: 100%; background: #f5b700; color: #111827;
     border: none; border-radius: 7px; padding: 7px 10px; font-weight: 800; font-size: 12px; cursor: pointer;
   }
 
-  /* Tracks Directory Tab */
-  .tracks-toolbar { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 9px; }
-  .tracks-toolbar .search-wrap { flex: 1 1 200px; }
-  .tracks-toolbar select { width: auto; min-width: 118px; background: var(--surface); }
-
   /* My Trip Tab */
   .cd-card {
-    background: var(--cd-bg);
+    background: linear-gradient(105deg, rgba(220, 38, 38, 0.14) 0%, var(--surface) 52%, rgba(245, 183, 0, 0.12) 100%);
     border: 1px solid rgba(220, 38, 38, 0.42);
     border-radius: 13px;
     padding: 12px 14px;
@@ -785,31 +678,26 @@
   }
   .cd-badge {
     font-size: 9.5px; font-weight: 900; letter-spacing: 0.06em;
-    background: var(--crimson); color: #fff; padding: 2px 7px; border-radius: 5px; display: inline-block; margin-bottom: 4px;
+    background: var(--crimson); color: #fff; padding: 2px 7px; border-radius: 5px;
+    display: inline-block; margin-bottom: 4px;
   }
   .cd-clock { display: flex; gap: 6px; }
   .cd-unit {
     background: var(--bg); border: 1px solid var(--border); border-radius: 8px;
     padding: 5px 8px; min-width: 48px; text-align: center;
   }
-  .cd-num { display: block; font-size: 17px; font-weight: 900; color: var(--gold-text); font-variant-numeric: tabular-nums; line-height: 1.1; }
+  .cd-num { display: block; font-size: 17px; font-weight: 900; color: var(--gold); font-variant-numeric: tabular-nums; line-height: 1.1; }
   .cd-lbl { font-size: 9px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
 
   .trip-hero {
-    background: var(--hero-bg);
+    background: var(--surface);
     border: 1px solid var(--border);
     border-radius: 14px;
     padding: 15px;
     margin-bottom: 12px;
   }
-  .trip-hero h2 { font-size: 18px; margin-bottom: 3px; }
-  .trip-hero p { font-size: 12.5px; color: var(--muted); margin-bottom: 11px; }
-
-  .trip-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 7px; margin-bottom: 12px; }
-  .tstat { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 8px 6px; text-align: center; }
-  .tstat strong { display: block; font-size: 16px; font-weight: 900; color: var(--gold-text); font-variant-numeric: tabular-nums; }
-  .tstat span { font-size: 10px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
-
+  .trip-hero h2 { font-size: 18px; margin-bottom: 3px; color: var(--text); }
+  .trip-hero p { font-size: 12.5px; color: var(--muted); margin-bottom: 12px; }
   .trip-actions { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
   .big-action {
     appearance: none;
@@ -820,82 +708,18 @@
     padding: 11px 12px;
     border-radius: 11px;
     border: 1px solid var(--border);
-    background: var(--surface);
+    background: var(--bg);
     color: var(--text);
     font-family: inherit;
     text-align: left;
     cursor: pointer;
   }
-  .big-action:hover { border-color: var(--border-hi); }
   .big-action strong { font-size: 13.5px; }
   .big-action span { font-size: 11px; color: var(--muted); }
-  .big-action.gold { background: var(--gold); border-color: var(--gold); color: #111827; }
+  .big-action.gold { background: #f5b700; border-color: #f5b700; color: #111827; }
   .big-action.gold span { color: #374151; font-weight: 600; }
   .big-action.fb { background: var(--fb); border-color: var(--fb); color: #fff; }
   .big-action.fb span { color: #dbeafe; }
-
-  /* Panel Cards (Budget Estimator & Packing Checklist) */
-  .panel-card {
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: 13px;
-    padding: 13px;
-    margin-top: 14px;
-  }
-  .panel-card-hdr { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; }
-  .panel-card-hdr h3 { font-size: 14px; font-weight: 800; color: var(--text); }
-  .budget-inputs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin-bottom: 10px; }
-  @media (min-width: 640px) { .budget-inputs { grid-template-columns: repeat(4, 1fr); } }
-  .budget-inputs label { display: block; font-size: 10.5px; font-weight: 800; color: var(--muted); text-transform: uppercase; margin-bottom: 3px; }
-  .budget-inputs input { padding: 7px 9px; font-size: 13px; }
-  .budget-totals { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
-  .btot { background: var(--bg); border: 1px solid var(--border); border-radius: 9px; padding: 7px 6px; text-align: center; }
-  .btot strong { display: block; font-size: 14.5px; font-weight: 900; color: var(--text); font-variant-numeric: tabular-nums; }
-  .btot.grand { border-color: var(--gold); background: var(--gold-dim); }
-  .btot.grand strong { color: var(--gold-text); }
-  .btot span { font-size: 9.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
-
-  .chk-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 7px; margin-bottom: 10px; }
-  .chk-item {
-    display: flex; align-items: center; gap: 8px;
-    background: var(--bg); border: 1px solid var(--border); border-radius: 9px;
-    padding: 8px 10px; font-size: 12.5px; font-weight: 600; cursor: pointer; user-select: none; color: var(--text);
-  }
-  .chk-item.done { border-color: rgba(16, 185, 129, 0.5); color: var(--muted); text-decoration: line-through; }
-  .chk-item input { width: 16px; height: 16px; accent-color: var(--green); flex-shrink: 0; }
-
-  /* Detail Sheet Weather & Track Quick-Facts */
-  .wx-strip {
-    background: rgba(59, 130, 246, 0.1);
-    border: 1px solid rgba(59, 130, 246, 0.35);
-    border-radius: 11px;
-    padding: 10px 12px;
-    margin: 10px 0;
-    font-size: 12px;
-    display: none;
-  }
-  .wx-strip.show { display: block; }
-  .wx-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 6px; }
-  .wx-days { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
-  .wx-day { background: var(--bg); border: 1px solid var(--border); border-radius: 8px; padding: 6px 7px; text-align: center; }
-  .wx-day strong { display: block; font-size: 12px; color: var(--text); }
-  .wx-day span { font-size: 10.5px; color: var(--muted); }
-
-  .facts-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 6px;
-    margin: 10px 0;
-  }
-  @media (min-width: 520px) { .facts-grid { grid-template-columns: repeat(4, 1fr); } }
-  .fact-box {
-    background: var(--bg);
-    border: 1px solid var(--border);
-    border-radius: 9px;
-    padding: 7px 8px;
-  }
-  .fact-box span { display: block; font-size: 9.5px; font-weight: 800; color: var(--muted); text-transform: uppercase; }
-  .fact-box strong { display: block; font-size: 12px; font-weight: 800; color: var(--text); margin-top: 1px; }
 
   /* Buttons & Inputs */
   .btn {
@@ -906,21 +730,20 @@
     gap: 6px;
     border: none;
     border-radius: 9px;
-    padding: 10px 14px;
+    padding: 9px 14px;
     font-family: inherit;
     font-size: 13px;
     font-weight: 800;
     cursor: pointer;
     text-decoration: none;
   }
-  .btn:active { transform: scale(0.97); }
-  .btn-gold { background: var(--gold); color: #111827; }
+  .btn-gold { background: #f5b700; color: #111827; }
   .btn-fb { background: var(--fb); color: #fff; }
   .btn-blue { background: var(--accent); color: #fff; }
   .btn-ghost { background: var(--bg); color: var(--text-2); border: 1px solid var(--border); }
-  .btn-green { background: rgba(16, 185, 129, 0.18); color: var(--green-text); border: 1px solid rgba(16, 185, 129, 0.5); }
+  .btn-green { background: rgba(16, 185, 129, 0.18); color: var(--green); border: 1px solid rgba(16, 185, 129, 0.5); }
 
-  input[type="text"], input[type="number"], select, textarea {
+  input[type="text"], select, textarea {
     width: 100%;
     background: var(--bg);
     color: var(--text);
@@ -931,9 +754,9 @@
     font-family: inherit;
     outline: none;
   }
-  input:focus, select:focus, textarea:focus { border-color: var(--gold); }
+  input:focus, select:focus, textarea:focus { border-color: #f5b700; }
 
-  /* Bottom-Sheet / Dialog Modals */
+  /* Clean Bottom-Sheet / Dialog Modals */
   .sheet-backdrop {
     position: fixed;
     inset: 0;
@@ -950,14 +773,14 @@
     border-bottom: none;
     border-radius: 18px 18px 0 0;
     width: 100%;
-    max-width: 600px;
-    max-height: 89vh;
+    max-width: 580px;
+    max-height: 88vh;
     overflow-y: auto;
-    padding: 16px 16px 24px;
+    padding: 16px 16px calc(22px + env(safe-area-inset-bottom, 0px));
   }
   @media (min-width: 680px) {
     .sheet-backdrop { align-items: center; padding: 16px; }
-    .sheet { border-bottom: 1px solid var(--border); border-radius: 16px; }
+    .sheet { border-bottom: 1px solid var(--border); border-radius: 16px; padding-bottom: 18px; }
   }
   .sheet-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; margin-bottom: 12px; }
   .sheet-head h2 { font-size: 18px; line-height: 1.2; color: var(--text); }
@@ -969,7 +792,10 @@
 
   .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-bottom: 12px; }
   .form-grid .full { grid-column: 1 / -1; }
-  .form-grid label { display: block; font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 4px; }
+  .form-grid label {
+    display: block; font-size: 11px; font-weight: 800; text-transform: uppercase;
+    letter-spacing: 0.04em; color: var(--muted); margin-bottom: 4px;
+  }
 
   .quick-grid-4 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; margin: 11px 0; }
   .qa-tile {
@@ -978,10 +804,13 @@
     text-decoration: none; font-family: inherit; font-size: 12.5px; font-weight: 800;
     padding: 10px 8px; border-radius: 10px; cursor: pointer;
   }
-  .qa-tile:hover { border-color: var(--gold); color: var(--gold-text); }
-  .qa-tile.starred { border-color: var(--gold); color: var(--gold-text); background: var(--gold-dim); }
+  .qa-tile:hover { border-color: #f5b700; color: var(--gold); }
+  .qa-tile.starred { border-color: #f5b700; color: var(--gold); background: rgba(245, 183, 0, 0.14); }
 
-  .section-lbl { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.06em; color: var(--gold-text); margin: 14px 0 7px; }
+  .section-lbl {
+    font-size: 11px; font-weight: 800; text-transform: uppercase;
+    letter-spacing: 0.06em; color: var(--gold); margin: 14px 0 7px;
+  }
   .note-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 7px; }
   .note-tag {
     appearance: none; background: var(--bg); border: 1px solid var(--border); color: var(--text-2);
@@ -998,90 +827,67 @@
   .menu-item {
     width: 100%; text-align: left; background: var(--bg); border: 1px solid var(--border);
     border-radius: 11px; padding: 12px 13px; color: var(--text); font-family: inherit;
-    cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 10px; text-decoration: none;
+    cursor: pointer; display: flex; align-items: center; justify-content: space-between;
+    gap: 10px; text-decoration: none;
   }
-  .menu-item:hover { border-color: var(--gold); }
+  .menu-item:hover { border-color: #f5b700; }
   .menu-item strong { display: block; font-size: 14px; }
   .menu-item span { font-size: 12px; color: var(--muted); }
 
-  .ratio-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 10px; }
-  .ratio-toggle { display: inline-flex; background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 4px; gap: 4px; }
+  .ratio-toggle {
+    display: inline-flex; background: var(--bg); border: 1px solid var(--border);
+    border-radius: 10px; padding: 4px; gap: 4px; margin-bottom: 10px;
+  }
   .ratio-btn {
     appearance: none; border: none; background: transparent; color: var(--muted);
-    font-family: inherit; font-size: 11.5px; font-weight: 800; padding: 6px 10px; border-radius: 7px; cursor: pointer;
+    font-family: inherit; font-size: 12px; font-weight: 800; padding: 7px 12px; border-radius: 7px; cursor: pointer;
   }
-  .ratio-btn.active { background: var(--gold); color: #111827; }
+  .ratio-btn.active { background: #f5b700; color: #111827; }
   .preview-img {
-    width: 100%; max-height: 50vh; object-fit: contain; background: #06090f;
+    width: 100%; max-height: 52vh; object-fit: contain; background: #070a10;
     border-radius: 10px; border: 1px solid var(--border); margin-bottom: 12px; display: block;
   }
 
   .rt-summary { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-bottom: 12px; }
   .rt-kpi { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 9px 8px; text-align: center; }
-  .rt-kpi strong { display: block; font-size: 17px; color: var(--gold-text); }
+  .rt-kpi strong { display: block; font-size: 17px; color: var(--gold); }
   .rt-kpi span { font-size: 10px; color: var(--muted); text-transform: uppercase; font-weight: 700; }
   .rt-stop { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 9px 11px; display: flex; align-items: center; gap: 10px; }
-  .rt-stop input { width: 18px; height: 18px; accent-color: var(--gold); flex-shrink: 0; }
-  .rt-leg { font-size: 11.5px; color: var(--green-text); font-weight: 700; padding-left: 28px; margin: -2px 0 2px; }
+  .rt-stop input { width: 18px; height: 18px; accent-color: #f5b700; flex-shrink: 0; }
+  .rt-leg { font-size: 11.5px; color: var(--green); font-weight: 700; padding-left: 28px; margin: -2px 0 2px; }
 
   .empty {
     grid-column: 1 / -1; text-align: center; padding: 32px 16px; color: var(--muted);
     border: 1px dashed var(--border); border-radius: 12px; font-size: 13.5px;
   }
-
-  /* Toast with Inline One-Tap Undo */
   .toast {
-    position: fixed;
-    top: 66px;
-    left: 50%;
-    transform: translateX(-50%);
-    background: #10b981;
-    color: #052e16;
-    font-weight: 800;
-    font-size: 13px;
-    padding: 8px 14px;
-    border-radius: 999px;
-    box-shadow: 0 10px 26px rgba(0, 0, 0, 0.45);
-    z-index: 1300;
-    display: none;
-    align-items: center;
-    gap: 10px;
-    max-width: 92vw;
+    position: fixed; top: calc(114px + env(safe-area-inset-top, 0px)); left: 50%; transform: translateX(-50%);
+    background: var(--green); color: #052e16; font-weight: 800; font-size: 13px;
+    padding: 9px 16px; border-radius: 999px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    z-index: 1300; display: none; max-width: 90vw; text-align: center;
   }
-  .toast.show { display: inline-flex; }
-  .toast-undo {
-    appearance: none;
-    background: #052e16;
-    color: #fff;
-    border: none;
-    border-radius: 999px;
-    padding: 4px 10px;
-    font-family: inherit;
-    font-size: 11.5px;
-    font-weight: 900;
-    cursor: pointer;
-  }
+  .toast.show { display: block; }
 
   @media (min-width: 720px) {
     .trip-actions { grid-template-columns: repeat(4, 1fr); }
-    .quick-grid-4 { grid-template-columns: repeat(3, 1fr); }
-    .nav-tab { font-size: 13px; padding: 9px 10px; }
+    .quick-grid-4 { grid-template-columns: repeat(4, 1fr); }
   }
 </style>
 </head>
 <body>
 
+<!-- Android Safe-Area Sticky Header (Brand + Permanent 3-Tab Nav) -->
 <header class="topbar">
   <div class="top-stripe"></div>
   <div class="topbar-inner">
-    <div class="brand-mini" id="brand-home">
+    <div class="brand-mini">
       <img src="logo.png" alt="American Dirt" onerror="this.style.display='none'">
       <span class="brand-name">American Dirt</span>
       <span class="brand-yr">2027</span>
     </div>
     <div class="topbar-right">
-      <button type="button" class="pill-btn pill-icon" id="btn-theme" title="Toggle Daylight / Night Mode" aria-label="Toggle Daylight Mode">☀️</button>
       <button type="button" class="pill-btn pill-gold" id="btn-install">↓ Install</button>
+      <button type="button" class="pill-btn pill-icon" id="btn-theme" aria-label="Toggle Light/Dark Mode">☀️</button>
       <a class="pill-btn pill-fb fb-follow-link" href="https://www.facebook.com/share/1F9pFDEdsZ/" target="_blank" rel="noopener noreferrer">
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.84c0-2.52 1.49-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.89h2.78l-.44 2.91h-2.34V22c4.78-.76 8.43-4.92 8.43-9.94Z"/></svg>
         Follow
@@ -1089,18 +895,19 @@
       <button type="button" class="pill-btn pill-icon" id="btn-open-menu" aria-label="Menu">⋯</button>
     </div>
   </div>
+  <nav class="top-nav" aria-label="Main navigation">
+    <div class="top-nav-inner">
+      <button type="button" class="nav-tab active" data-tab="races">🏁 Races</button>
+      <button type="button" class="nav-tab" data-tab="map">🗺️ Map</button>
+      <button type="button" class="nav-tab" data-tab="trip">✅ My Trip <span class="nav-badge" id="nav-trip-badge">0</span></button>
+    </div>
+  </nav>
 </header>
 
-<div class="toast" id="toast" role="status" aria-live="polite">
-  <span id="toast-msg"></span>
-  <button type="button" class="toast-undo" id="toast-undo" style="display:none;">Undo</button>
-</div>
+<div class="toast" id="toast"></div>
 
 <main class="container">
   <div class="offline-pill" id="offline-bar">Offline Mode — All 529 Races &amp; Track Map Ready Without Signal</div>
-
-  <!-- Live Rainout / Schedule-Change Announcements Stack -->
-  <div id="alert-stack"></div>
 
   <div class="shared-banner" id="shared-banner">
     <span id="shared-banner-text">Viewing a friend's shared 2027 lineup</span>
@@ -1112,61 +919,65 @@
 
   <!-- ==================== TAB 1: RACES ==================== -->
   <section class="tab-pane active" id="tab-races">
-    <!-- 10-Second Skippable First-Run Setup -->
-    <div class="onboard-card" id="onboard-card">
-      <div class="onboard-hdr">
+
+    <!-- Quick Setup Onboarding (Auto-hides once Saved or Skipped) -->
+    <div class="setup-card" id="setup-card">
+      <div class="setup-head">
         <strong>👋 Quick Setup — Personalize Your 2027 Feed</strong>
-        <button type="button" class="btn btn-ghost" style="padding:4px 9px;font-size:11.5px;" id="ob-skip">Skip</button>
+        <button type="button" class="btn btn-ghost" style="padding:4px 10px;font-size:11.5px;" id="btn-setup-skip">Skip</button>
       </div>
-      <div class="onboard-row">
-        <input type="text" id="ob-zip" inputmode="numeric" maxlength="5" placeholder="Home ZIP (for distances)" style="width:175px;padding:7px 10px;font-size:13px;">
-        <button type="button" class="qchip" data-ob-class="410 Winged">410 Wing</button>
-        <button type="button" class="qchip" data-ob-class="410 Non-Wing">Non-Wing</button>
-        <button type="button" class="qchip" data-ob-class="360 / 305">360/305</button>
-        <button type="button" class="qchip" data-ob-class="Pavement">Pavement</button>
-        <button type="button" class="btn btn-gold" style="padding:7px 13px;font-size:12.5px;" id="ob-save">Save</button>
+      <div class="setup-row">
+        <input type="text" class="setup-zip" id="setup-zip" inputmode="numeric" maxlength="5" placeholder="Home ZIP (distance)">
+        <button type="button" class="setup-pill" data-sclass="410 Winged">410 Wing</button>
+        <button type="button" class="setup-pill" data-sclass="410 Non-Wing">Non-Wing</button>
+        <button type="button" class="setup-pill" data-sclass="360 / 305">360/305</button>
+        <button type="button" class="setup-pill" data-sclass="Pavement">Pavement</button>
+        <button type="button" class="btn btn-gold" style="padding:7px 14px;font-size:12px;" id="btn-setup-save">Save</button>
       </div>
     </div>
 
-    <!-- Sticky Tonight / This Weekend Hero Strip -->
-    <div class="wknd-hero" id="wknd-hero" style="display:none;">
-      <span class="wknd-pill" id="wknd-pill">OPENING WEEKEND</span>
-      <span class="wknd-txt" id="wknd-txt">Loading upcoming weekend races...</span>
-      <span class="wknd-cta" id="wknd-cta">View →</span>
+    <!-- Slim Opening Weekend / Next Up Strip -->
+    <div class="wknd-strip" id="wknd-strip">
+      <div style="display:flex;align-items:center;gap:8px;min-width:0;">
+        <span class="wknd-badge" id="wknd-badge">OPENING WEEKEND</span>
+        <span class="wknd-txt" id="wknd-txt">Loading next sprint car weekend...</span>
+      </div>
+      <span class="wknd-cta">Filter →</span>
     </div>
 
+    <!-- Clean Mobile-Native Search + Filter Row -->
     <div class="search-row">
-      <div class="search-wrap">
-        <input type="search" class="search-input" id="q" placeholder="Search track, state, series, purse, or event... (press /)">
-        <button type="button" class="search-clear" id="q-clear" aria-label="Clear search">✕</button>
-      </div>
+      <input type="search" class="search-input" id="q" placeholder="Search track, state, series, or event...">
       <button type="button" class="filter-trigger" id="btn-open-filters">⚙️ Filter</button>
     </div>
 
+    <!-- Quick Filter Chips -->
     <div class="scroll-row">
       <button type="button" class="qchip" id="qc-near">📍 Near Me</button>
       <button type="button" class="qchip" id="qc-favs">⭐ My Tracks</button>
       <button type="button" class="qchip" id="qc-weekend">📅 Weekend</button>
       <button type="button" class="qchip" id="qc-crown">🏆 Crown Jewels</button>
-      <button type="button" class="qchip" id="qc-money">💰 $10k+ Purse</button>
+      <button type="button" class="qchip" id="qc-10k">💰 $10k+ Purse</button>
       <button type="button" class="qchip" id="qc-notes">📝 Notes</button>
-      <button type="button" class="qchip" id="qc-reset" style="display:none;color:#ef4444;border-color:rgba(239,68,68,0.45);">✕ Reset</button>
+      <button type="button" class="qchip" id="qc-reset" style="display:none;color:#f87171;border-color:rgba(248,113,113,0.45);">✕ Reset</button>
     </div>
 
+    <!-- Inline Near-Me Location Bar -->
     <div class="near-bar" id="near-bar">
-      <button type="button" class="btn btn-green" style="padding:8px 11px;font-size:12px;" id="nb-gps">📍 GPS</button>
-      <input type="text" id="zip-input" inputmode="numeric" maxlength="5" placeholder="5-digit ZIP..." style="width:118px;padding:8px 10px;font-size:13px;">
-      <select id="f-radius" style="width:108px;padding:8px 8px;font-size:12.5px;">
+      <button type="button" class="btn btn-green" style="padding:7px 11px;font-size:12px;" id="nb-gps">📍 GPS</button>
+      <input type="text" id="zip-input" inputmode="numeric" maxlength="5" placeholder="5-digit ZIP..." style="width:118px;padding:7px 10px;font-size:13px;">
+      <select id="f-radius" style="width:106px;padding:7px 8px;font-size:12.5px;">
         <option value="">Any mi</option>
         <option value="100">100 mi</option>
         <option value="250">250 mi</option>
         <option value="500">500 mi</option>
       </select>
-      <button type="button" class="btn btn-ghost" style="padding:8px 10px;font-size:12px;" id="nb-clear">Clear</button>
-      <span id="nb-status" style="font-size:11.5px;color:var(--green-text);font-weight:700;"></span>
+      <button type="button" class="btn btn-ghost" style="padding:7px 10px;font-size:12px;" id="nb-clear">Clear</button>
+      <span id="nb-status" style="font-size:11.5px;color:var(--green);font-weight:700;"></span>
     </div>
 
-    <div class="scroll-row" id="month-strip" style="margin-bottom:6px;">
+    <!-- 1-Tap Month Jump Strip -->
+    <div class="scroll-row" id="month-strip" style="margin-bottom:5px;">
       <button type="button" class="mpill active" data-mo="">All</button>
       <button type="button" class="mpill" data-mo="01">Jan</button>
       <button type="button" class="mpill" data-mo="02">Feb</button>
@@ -1181,26 +992,33 @@
       <button type="button" class="mpill" data-mo="11">Nov</button>
     </div>
 
+    <!-- Event Count + List | Calendar View Switcher -->
     <div class="count-line">
       <span id="results-label">Loading 2027 sprint car schedule...</span>
-      <div class="view-toggle" role="group" aria-label="Schedule view mode">
-        <button type="button" class="vbtn active" id="view-list">☰ List</button>
-        <button type="button" class="vbtn" id="view-cal">📅 Calendar</button>
+      <div class="view-switch" role="tablist" aria-label="Schedule view">
+        <button type="button" class="vsw-btn active" id="btn-view-list">☰ List</button>
+        <button type="button" class="vsw-btn" id="btn-view-cal">📅 Calendar</button>
       </div>
     </div>
 
-    <!-- Interactive Month Calendar Grid -->
+    <!-- Interactive Calendar View -->
     <div class="cal-wrap" id="cal-wrap">
-      <div class="cal-head">
-        <button type="button" class="btn btn-ghost" style="padding:5px 10px;font-size:12px;" id="cal-prev">← Prev</button>
-        <h3 id="cal-title">May 2027</h3>
-        <button type="button" class="btn btn-ghost" style="padding:5px 10px;font-size:12px;" id="cal-next">Next →</button>
+      <div class="cal-card">
+        <div class="cal-hdr">
+          <button type="button" class="btn btn-ghost" style="padding:5px 11px;font-size:12px;" id="cal-prev">← Prev</button>
+          <h3 id="cal-month-title">January 2027</h3>
+          <button type="button" class="btn btn-ghost" style="padding:5px 11px;font-size:12px;" id="cal-next">Next →</button>
+        </div>
+        <div class="cal-dow">
+          <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
+        </div>
+        <div class="cal-grid" id="cal-grid"></div>
       </div>
-      <div class="cal-dow"><span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span></div>
-      <div class="cal-grid" id="cal-grid"></div>
-      <div id="cal-day-feed" style="margin-top:12px;"></div>
+      <div class="section-lbl" id="cal-day-hdr" style="margin-top:4px;">Select a highlighted day above</div>
+      <div class="race-grid" id="cal-day-list"></div>
     </div>
 
+    <!-- List View Feed -->
     <div id="feed"></div>
 
     <div class="load-more-wrap" id="load-more-wrap" style="display:none;">
@@ -1246,28 +1064,7 @@
     </div>
   </section>
 
-  <!-- ==================== TAB 3: TRACKS DIRECTORY ==================== -->
-  <section class="tab-pane" id="tab-tracks">
-    <div class="tracks-toolbar">
-      <div class="search-wrap">
-        <input type="search" class="search-input" id="tq" placeholder="Search all 134 tracks by name, city, or state...">
-      </div>
-      <select id="t-state"><option value="">All 35 States</option></select>
-      <select id="t-sort">
-        <option value="nights">Most Nights</option>
-        <option value="az">A – Z</option>
-        <option value="dist">Closest</option>
-      </select>
-      <button type="button" class="qchip" id="t-fav-only" style="border-radius:10px;padding:9px 12px;">⭐ Favorites</button>
-    </div>
-    <div class="count-line">
-      <span id="tracks-count-label">134 tracks across 35 states</span>
-      <span style="font-size:11.5px;">Tap a track for full 2027 schedule &amp; weather</span>
-    </div>
-    <div class="race-grid" id="tracks-grid"></div>
-  </section>
-
-  <!-- ==================== TAB 4: MY TRIP ==================== -->
+  <!-- ==================== TAB 3: MY TRIP ==================== -->
   <section class="tab-pane" id="tab-trip">
     <div class="cd-card" id="cd-card">
       <div style="min-width:0;flex:1;">
@@ -1286,21 +1083,9 @@
       </div>
     </div>
 
-    <div class="conflict-banner" id="conflict-banner">
-      <span id="conflict-text">⚠️ Date conflict detected in your trip</span>
-    </div>
-
     <div class="trip-hero">
       <h2 id="trip-title">My 2027 Sprint Car Trip</h2>
       <p id="trip-sub">Tap <strong>+ Going</strong> on any event to build your schedule—or export a 2027 Crown Jewels graphic now.</p>
-
-      <div class="trip-stats" id="trip-stats" style="display:none;">
-        <div class="tstat"><strong id="ts-nights">0</strong><span>Nights</span></div>
-        <div class="tstat"><strong id="ts-tracks">0</strong><span>Tracks</span></div>
-        <div class="tstat"><strong id="ts-states">0</strong><span>States</span></div>
-        <div class="tstat"><strong id="ts-miles">0</strong><span>Est. Mi</span></div>
-      </div>
-
       <div class="trip-actions">
         <button type="button" class="big-action gold" id="trip-btn-card">
           <strong>🎨 Make FB Card</strong>
@@ -1328,87 +1113,29 @@
 
     <div class="race-grid" id="trip-grid"></div>
 
-    <!-- Trip Cost & Budget Estimator -->
-    <div class="panel-card" id="budget-card">
-      <div class="panel-card-hdr">
-        <h3>💵 Trip Cost &amp; Budget Estimator</h3>
-        <span style="font-size:11px;color:var(--muted);" id="budget-basis">Based on your saved picks</span>
-      </div>
-      <div class="budget-inputs">
-        <div>
-          <label for="b-ticket">Ticket / Pit ($/night)</label>
-          <input type="number" id="b-ticket" min="0" step="5" value="40">
-        </div>
-        <div>
-          <label for="b-lodging">Hotel / Camp ($/night)</label>
-          <input type="number" id="b-lodging" min="0" step="10" value="0">
-        </div>
-        <div>
-          <label for="b-mpg">Vehicle MPG</label>
-          <input type="number" id="b-mpg" min="5" max="100" step="1" value="20">
-        </div>
-        <div>
-          <label for="b-gas">Fuel ($/gal)</label>
-          <input type="number" id="b-gas" min="0" step="0.10" value="3.40">
-        </div>
-      </div>
-      <div class="budget-totals">
-        <div class="btot"><strong id="bt-tickets">$0</strong><span>Tickets</span></div>
-        <div class="btot"><strong id="bt-lodging">$0</strong><span>Lodging</span></div>
-        <div class="btot"><strong id="bt-fuel">$0</strong><span>Est. Fuel</span></div>
-        <div class="btot grand"><strong id="bt-total">$0</strong><span>Est. Total</span></div>
-      </div>
-    </div>
-
-    <!-- Offline Race-Day Packing Checklist -->
-    <div class="panel-card">
-      <div class="panel-card-hdr">
-        <h3>🎒 Race-Day Packing Checklist <span id="chk-progress" style="color:var(--gold-text);font-size:12px;"></span></h3>
-        <button type="button" class="btn btn-ghost" style="padding:5px 9px;font-size:11.5px;" id="btn-chk-reset">Reset</button>
-      </div>
-      <div class="chk-grid" id="chk-grid"></div>
-      <div style="display:flex;gap:7px;">
-        <input type="text" id="chk-new-input" placeholder="Add custom gear item (e.g., Scanner headset, Pit cart)..." style="padding:8px 10px;font-size:13px;">
-        <button type="button" class="btn btn-gold" style="padding:8px 12px;white-space:nowrap;" id="btn-chk-add">+ Add</button>
-      </div>
-    </div>
-
-    <!-- Trip Backup / Restore & Clear -->
-    <div style="display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin-top:14px;">
-      <button type="button" class="btn btn-ghost" style="font-size:12px;padding:8px 12px;" id="btn-export-backup">💾 Backup Trip (.json)</button>
-      <button type="button" class="btn btn-ghost" style="font-size:12px;padding:8px 12px;" id="btn-import-backup">📂 Restore Backup</button>
-      <input type="file" id="import-file-input" accept="application/json,.json" style="display:none;">
-      <button type="button" class="btn btn-ghost" style="font-size:12px;padding:8px 12px;display:none;color:#ef4444;border-color:rgba(239,68,68,0.4);" id="btn-clear-picks">Clear All Picks</button>
+    <div style="text-align:center;margin-top:14px;display:none;" id="trip-clear-wrap">
+      <button type="button" class="btn btn-ghost" id="btn-clear-picks">Clear All Picks</button>
     </div>
   </section>
 </main>
 
-<nav class="bottom-dock" aria-label="Main navigation">
-  <div class="bottom-dock-inner">
-    <button type="button" class="nav-tab active" data-tab="races"><span class="nav-ico">🏁</span><span>Races</span></button>
-    <button type="button" class="nav-tab" data-tab="map"><span class="nav-ico">🗺️</span><span>Map</span></button>
-    <button type="button" class="nav-tab" data-tab="tracks"><span class="nav-ico">🏟️</span><span>Tracks</span></button>
-    <button type="button" class="nav-tab" data-tab="trip"><span class="nav-ico">✅</span><span>Trip</span><span class="nav-badge" id="nav-trip-badge">0</span></button>
-  </div>
-</nav>
-
 <!-- ==================== MENU SHEET (⋯) ==================== -->
-<div class="sheet-backdrop" id="menu-sheet" role="dialog" aria-modal="true">
+<div class="sheet-backdrop" id="menu-sheet">
   <div class="sheet">
     <div class="sheet-head">
       <div>
         <h2>American Dirt 2027</h2>
-        <div class="sheet-sub" id="menu-version">529 Confirmed U.S. Race Nights • App v9</div>
+        <div class="sheet-sub" id="menu-version">529 Confirmed U.S. Race Nights • App v8</div>
       </div>
       <button type="button" class="x-btn" data-close="menu-sheet">✕</button>
     </div>
     <div style="display:flex;flex-direction:column;gap:8px;">
-      <button type="button" class="menu-item" id="m-prefs">
-        <div><strong>📍 Home ZIP &amp; Feed Preferences</strong><span>Save your home ZIP and favorite sprint car classes</span></div>
-        <span>→</span>
-      </button>
       <button type="button" class="menu-item" id="m-install">
         <div><strong>↓ Install App ($0)</strong><span>Full-screen home-screen app, works offline at the track</span></div>
+        <span>→</span>
+      </button>
+      <button type="button" class="menu-item" id="m-setup">
+        <div><strong>👋 Quick Setup / Home ZIP</strong><span>Set your home ZIP for mileage &amp; favorite sprint classes</span></div>
         <span>→</span>
       </button>
       <a class="menu-item fb-follow-link" href="https://www.facebook.com/share/1F9pFDEdsZ/" target="_blank" rel="noopener noreferrer">
@@ -1424,14 +1151,14 @@
         <span>→</span>
       </button>
       <div style="background:var(--bg);border:1px solid var(--border);border-radius:11px;padding:11px 12px;font-size:12px;color:var(--muted);" id="more-notes-text">
-        <strong style="color:var(--text);">2027 Schedule Notes:</strong> 500 dirt nights &amp; 29 pavement nights across 134 tracks &amp; 35 states. Multi-night stands are grouped automatically—tap any event card to pick individual nights or chain a nearby weekend swing. WRG placed ASCS National on hiatus for 2027 (Dec 9, 2026); venue-hosted 360 crown jewels remain listed pending sanction updates. All Star Circuit of Champions pivoted to an 8-race Ohio Sprint Speedweek.
+        <strong style="color:var(--text);">2027 Schedule Notes:</strong> 500 dirt nights &amp; 29 pavement nights across 134 tracks &amp; 35 states. Multi-night stands are grouped automatically with headline finale payouts—tap any event card to pick individual nights. WRG placed ASCS National on hiatus for 2027 (Dec 9, 2026); venue-hosted 360 crown jewels remain listed pending sanction updates. All Star Circuit of Champions pivoted to an 8-race Ohio Sprint Speedweek.
       </div>
     </div>
   </div>
 </div>
 
 <!-- ==================== FILTERS SHEET ==================== -->
-<div class="sheet-backdrop" id="filter-sheet" role="dialog" aria-modal="true">
+<div class="sheet-backdrop" id="filter-sheet">
   <div class="sheet">
     <div class="sheet-head">
       <div>
@@ -1490,14 +1217,14 @@
         <select id="f-sort">
           <option value="date">Soonest Date</option>
           <option value="dist">Closest Track</option>
-          <option value="purse">Highest Purse</option>
+          <option value="purse">Biggest Purse First</option>
         </select>
       </div>
     </div>
 
     <div id="past-toggle-wrap" style="display:none;margin-bottom:12px;">
       <label style="display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;cursor:pointer;">
-        <input type="checkbox" id="chk-past" style="width:17px;height:17px;accent-color:var(--gold);">
+        <input type="checkbox" id="chk-past" style="width:17px;height:17px;accent-color:#f5b700;">
         <span id="past-toggle-lbl">Show completed past 2027 races</span>
       </label>
     </div>
@@ -1510,7 +1237,7 @@
 </div>
 
 <!-- ==================== UNIFIED EVENT & TRACK DETAILS SHEET ==================== -->
-<div class="sheet-backdrop" id="detail-sheet" role="dialog" aria-modal="true">
+<div class="sheet-backdrop" id="detail-sheet">
   <div class="sheet">
     <div class="sheet-head">
       <div>
@@ -1524,28 +1251,13 @@
 
     <button type="button" class="btn btn-gold" style="width:100%;padding:11px;" id="ds-go-btn">+ Add to My Trip</button>
 
-    <!-- Track Quick-Facts & Pit Intel -->
-    <div class="facts-grid" id="ds-facts"></div>
-
-    <!-- Live Track Weather -->
-    <div class="wx-strip" id="ds-weather"></div>
-
-    <!-- Multi-Night Individual Selector -->
     <div id="ds-nights-section" style="display:none;">
       <div class="section-lbl" id="ds-nights-lbl">Pick Individual Nights</div>
       <div class="mini-list" id="ds-nights-list"></div>
     </div>
 
-    <!-- Quick Links -->
     <div class="quick-grid-4" id="ds-links"></div>
 
-    <!-- One-Tap Build a Weekend Swing (Nearby Next-Night Races) -->
-    <div id="ds-swing-section" style="display:none;">
-      <div class="section-lbl" id="ds-swing-lbl">🛣️ Build a Weekend Swing (Nearby Races Within 175 mi)</div>
-      <div class="mini-list" id="ds-swing-list"></div>
-    </div>
-
-    <!-- Inline Offline Pit Notes -->
     <div id="ds-note-section">
       <div class="section-lbl">My Offline Pit &amp; Trip Notes</div>
       <div class="note-tags">
@@ -1561,7 +1273,6 @@
       </div>
     </div>
 
-    <!-- All Other 2027 Events at This Track -->
     <div id="ds-track-section">
       <div class="section-lbl" id="ds-track-lbl">All 2027 Events at This Track</div>
       <div class="mini-list" id="ds-track-list"></div>
@@ -1569,8 +1280,8 @@
   </div>
 </div>
 
-<!-- ==================== CARD EXPORT SHEET (4:5 + 9:16 + 2 THEMES) ==================== -->
-<div class="sheet-backdrop" id="card-sheet" role="dialog" aria-modal="true">
+<!-- ==================== CARD EXPORT SHEET (4:5 + 9:16) ==================== -->
+<div class="sheet-backdrop" id="card-sheet">
   <div class="sheet" style="text-align:center;">
     <div class="sheet-head" style="text-align:left;">
       <div>
@@ -1579,15 +1290,9 @@
       </div>
       <button type="button" class="x-btn" data-close="card-sheet">✕</button>
     </div>
-    <div class="ratio-row">
-      <div class="ratio-toggle">
-        <button type="button" class="ratio-btn active" id="ratio-45">4:5 Feed</button>
-        <button type="button" class="ratio-btn" id="ratio-916">9:16 Story</button>
-      </div>
-      <div class="ratio-toggle">
-        <button type="button" class="ratio-btn active" id="theme-gold">Midnight Gold</button>
-        <button type="button" class="ratio-btn" id="theme-crimson">Crimson Dirt</button>
-      </div>
+    <div class="ratio-toggle">
+      <button type="button" class="ratio-btn active" id="ratio-45">4:5 Feed (1080×1350)</button>
+      <button type="button" class="ratio-btn" id="ratio-916">9:16 Story (1080×1920)</button>
     </div>
     <img class="preview-img" id="preview-img" alt="American Dirt 2027 Schedule Card">
     <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;">
@@ -1598,7 +1303,7 @@
 </div>
 
 <!-- ==================== SHARE TRIP SHEET ==================== -->
-<div class="sheet-backdrop" id="share-sheet" role="dialog" aria-modal="true">
+<div class="sheet-backdrop" id="share-sheet">
   <div class="sheet">
     <div class="sheet-head">
       <div>
@@ -1613,15 +1318,11 @@
       <button type="button" class="btn btn-blue" style="width:100%;padding:12px;" id="sh-text">📋 Copy Text List for FB Comments</button>
       <button type="button" class="btn btn-gold" style="width:100%;padding:12px;" id="sh-card">🎨 Generate 4:5 or 9:16 Graphic Card</button>
     </div>
-    <div id="sh-copy-box" style="display:none;margin-top:10px;">
-      <label style="display:block;font-size:11px;font-weight:800;color:var(--gold-text);margin-bottom:4px;">SELECT &amp; COPY</label>
-      <textarea id="sh-copy-ta" rows="4" readonly></textarea>
-    </div>
   </div>
 </div>
 
 <!-- ==================== ROAD-TRIP ROUTE SHEET ==================== -->
-<div class="sheet-backdrop" id="route-sheet" role="dialog" aria-modal="true">
+<div class="sheet-backdrop" id="route-sheet">
   <div class="sheet">
     <div class="sheet-head">
       <div>
@@ -1636,7 +1337,7 @@
       <div class="rt-kpi"><strong id="rt-hours">0.0 hrs</strong><span>Est. Drive</span></div>
     </div>
     <div id="rt-origin-wrap" style="margin-bottom:10px;display:none;">
-      <label style="display:inline-flex;align-items:center;gap:8px;font-size:12.5px;color:var(--green-text);font-weight:700;cursor:pointer;">
+      <label style="display:inline-flex;align-items:center;gap:8px;font-size:12.5px;color:var(--green);font-weight:700;cursor:pointer;">
         <input type="checkbox" id="rt-start-gps" style="width:16px;height:16px;accent-color:#10b981;">
         <span id="rt-origin-label">Start from my GPS / ZIP</span>
       </label>
@@ -1647,7 +1348,7 @@
 </div>
 
 <!-- ==================== SUBMIT TRACK/DATE SHEET ==================== -->
-<div class="sheet-backdrop" id="submit-sheet" role="dialog" aria-modal="true">
+<div class="sheet-backdrop" id="submit-sheet">
   <div class="sheet">
     <div class="sheet-head">
       <div>
@@ -1671,7 +1372,7 @@
 </div>
 
 <!-- ==================== SPONSOR SHEET ==================== -->
-<div class="sheet-backdrop" id="sponsor-sheet" role="dialog" aria-modal="true">
+<div class="sheet-backdrop" id="sponsor-sheet">
   <div class="sheet">
     <div class="sheet-head">
       <div>
@@ -1691,7 +1392,7 @@
 </div>
 
 <!-- ==================== INSTALL HELP SHEET ==================== -->
-<div class="sheet-backdrop" id="install-sheet" role="dialog" aria-modal="true">
+<div class="sheet-backdrop" id="install-sheet">
   <div class="sheet">
     <div class="sheet-head">
       <div>
@@ -1705,9 +1406,10 @@
   </div>
 </div>
 
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script>
 (function() {
+  // 1. Unlock orientation so Android tablets rotate freely
   try {
     if (screen.orientation && typeof screen.orientation.unlock === "function") {
       const p = screen.orientation.unlock();
@@ -1715,8 +1417,24 @@
     }
   } catch (e) {}
 
+  // 2. Android 15+ Edge-to-Edge Status Bar Safe-Area Fallback Probe
+  // Ensures the logo never hides behind the clock/battery even if a WebAPK reports env(safe-area-inset-top)=0px
+  (function ensureAndroidSafeTop() {
+    const isStandalone = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+    const isAndroid = /Android/i.test(navigator.userAgent || "");
+    if (!isStandalone || !isAndroid) return;
+    const probe = document.createElement("div");
+    probe.style.cssText = "position:fixed;top:0;left:0;visibility:hidden;padding-top:env(safe-area-inset-top,0px);";
+    document.body.appendChild(probe);
+    const nativeInset = parseFloat(getComputedStyle(probe).paddingTop) || 0;
+    probe.remove();
+    if (nativeInset < 8 && window.innerHeight >= window.screen.height * 0.88) {
+      document.documentElement.style.setProperty("--safe-top-fallback", "28px");
+    }
+  })();
+
   // =========================================================================
-  // AMERICAN DIRT v9 CONFIGURATION
+  // AMERICAN DIRT v8 CONFIGURATION — ANALYTICS, CROWDSOURCING & MONETIZATION
   // =========================================================================
   const CONFIG = {
     brandName: "AMERICAN DIRT",
@@ -1725,20 +1443,23 @@
     contactEmail: "AmericanDirtMedia@gmail.com",
     submitFormUrl: "",
 
-    analytics: { cloudflareBeaconToken: "", goatCounterCode: "" },
+    analytics: {
+      cloudflareBeaconToken: "", // Free at dash.cloudflare.com -> Web Analytics
+      goatCounterCode: ""        // Free at goatcounter.com (e.g., "americandirt")
+    },
+
     sponsor: {
       active: false,
       name: "YOUR BRAND HERE",
       tagline: "Official 2027 Race Finder Partner",
       url: "https://americandirtmedia.github.io/",
-      cardCredit: ""
+      cardCredit: "" // e.g., "Presented by Your Brand"
     }
   };
   // =========================================================================
 
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s || "").replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
-  const cleanNote = (s) => String(s || "").replace(/\s*\[SCR\]/gi, "").replace(/\s{2,}/g, " ").trim();
   const MONTH_NAMES = { "01":"January","02":"February","03":"March","04":"April","05":"May","06":"June","07":"July","08":"August","09":"September","10":"October","11":"November","12":"December" };
   const MONTH_SHORT = { "01":"Jan","02":"Feb","03":"Mar","04":"Apr","05":"May","06":"Jun","07":"Jul","08":"Aug","09":"Sep","10":"Oct","11":"Nov","12":"Dec" };
 
@@ -1749,6 +1470,22 @@
   let brandLogoReady = false;
   brandLogoImg.onload = () => { brandLogoReady = true; };
   brandLogoImg.src = "logo.png";
+
+  // Theme Management (Dark / Light)
+  let currentTheme = "dark";
+  try { currentTheme = localStorage.getItem("ad2027_theme") || "dark"; } catch (e) {}
+  function applyTheme(t) {
+    currentTheme = t === "light" ? "light" : "dark";
+    document.documentElement.setAttribute("data-theme", currentTheme);
+    $("btn-theme").textContent = currentTheme === "dark" ? "☀️" : "🌙";
+    $("meta-theme").setAttribute("content", currentTheme === "dark" ? "#0b0f17" : "#ffffff");
+    try { localStorage.setItem("ad2027_theme", currentTheme); } catch (e) {}
+    if (leafTileLayer && typeof window.L !== "undefined") {
+      const style = currentTheme === "light" ? "light_all" : "dark_all";
+      leafTileLayer.setUrl(`https://{s}.basemaps.cartocdn.com/${style}/{z}/{x}/{y}{r}.png`);
+    }
+  }
+  $("btn-theme").addEventListener("click", () => applyTheme(currentTheme === "dark" ? "light" : "dark"));
 
   // Analytics
   if (window.location && /^https?:/i.test(window.location.protocol)) {
@@ -1769,30 +1506,6 @@
     try { if (window.goatcounter && typeof window.goatcounter.count === "function") window.goatcounter.count({ path, title, event: true }); } catch (e) {}
   }
 
-  // Theme (Dark / High-Contrast Outdoor Daylight Mode)
-  let currentTheme = "dark";
-  try { currentTheme = localStorage.getItem("sprint2027_theme") === "light" ? "light" : "dark"; } catch (e) {}
-  function applyTheme(theme) {
-    currentTheme = theme;
-    if (theme === "light") {
-      document.documentElement.setAttribute("data-theme", "light");
-      $("btn-theme").textContent = "🌙";
-      $("btn-theme").title = "Switch to Night Mode";
-      const mt = $("meta-theme-color"); if (mt) mt.content = "#ffffff";
-    } else {
-      document.documentElement.removeAttribute("data-theme");
-      $("btn-theme").textContent = "☀️";
-      $("btn-theme").title = "Switch to Outdoor Daylight Mode";
-      const mt = $("meta-theme-color"); if (mt) mt.content = "#080c14";
-    }
-    try { localStorage.setItem("sprint2027_theme", theme); } catch (e) {}
-    if (leafMap) updateLeafletTiles();
-  }
-  $("btn-theme").addEventListener("click", () => {
-    applyTheme(currentTheme === "dark" ? "light" : "dark");
-    showToast(currentTheme === "light" ? "☀️ Outdoor Daylight Mode on" : "🌙 Night Mode on");
-  });
-
   function initSponsor() {
     const sp = CONFIG.sponsor;
     if (sp.active && sp.name) {
@@ -1808,70 +1521,17 @@
   }
   initSponsor();
 
-  // Toast with optional One-Tap Undo
-  let undoCallback = null;
-  function showToast(msg, undoFn) {
-    const t = $("toast"), u = $("toast-undo");
-    $("toast-msg").textContent = msg;
-    undoCallback = typeof undoFn === "function" ? undoFn : null;
-    u.style.display = undoCallback ? "inline-block" : "none";
+  function showToast(msg) {
+    const t = $("toast");
+    t.textContent = msg;
     t.classList.add("show");
     clearTimeout(showToast._timer);
-    showToast._timer = setTimeout(() => { t.classList.remove("show"); undoCallback = null; }, undoCallback ? 4600 : 2400);
+    showToast._timer = setTimeout(() => t.classList.remove("show"), 2300);
   }
-  $("toast-undo").addEventListener("click", () => {
-    if (undoCallback) {
-      const fn = undoCallback;
-      undoCallback = null;
-      $("toast").classList.remove("show");
-      fn();
-    }
-  });
-
   function openSheet(id) { $(id).classList.add("open"); }
   function closeSheet(id) { $(id).classList.remove("open"); }
-  function closeAllSheets() { document.querySelectorAll(".sheet-backdrop.open").forEach(b => b.classList.remove("open")); }
   document.querySelectorAll("[data-close]").forEach(b => b.addEventListener("click", () => closeSheet(b.dataset.close)));
   document.querySelectorAll(".sheet-backdrop").forEach(bd => bd.addEventListener("click", (e) => { if (e.target === bd) bd.classList.remove("open"); }));
-
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") { closeAllSheets(); return; }
-    if (e.key === "/" && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) {
-      e.preventDefault();
-      if (currentTab === "tracks") $("tq").focus();
-      else { switchTab("races"); $("q").focus(); }
-    }
-  });
-
-  async function copyTextSafe(text, toastMsg) {
-    try {
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        await navigator.clipboard.writeText(text);
-        showToast(toastMsg);
-        return true;
-      }
-    } catch (e) {}
-    try {
-      const ta = document.createElement("textarea");
-      ta.value = text;
-      ta.style.position = "fixed";
-      ta.style.opacity = "0";
-      document.body.appendChild(ta);
-      ta.select();
-      const ok = document.execCommand("copy");
-      ta.remove();
-      if (ok) { showToast(toastMsg); return true; }
-    } catch (e) {}
-    const box = $("sh-copy-box"), cta = $("sh-copy-ta");
-    if (box && cta) {
-      cta.value = text;
-      box.style.display = "block";
-      cta.focus();
-      cta.select();
-      showToast("Text ready — tap & copy below");
-    }
-    return false;
-  }
 
   function getLiveSiteUrl() {
     if (window.location && /^https?:/i.test(window.location.protocol)) {
@@ -1886,34 +1546,18 @@
 
   const ZIP2_COORDS = {"01":[42.26,-72.0],"02":[42.25,-71.1],"03":[43.2,-71.5],"04":[44.5,-69.4],"05":[44.0,-72.7],"06":[41.6,-72.7],"07":[40.8,-74.3],"08":[40.0,-74.7],"10":[40.75,-73.98],"11":[40.72,-73.4],"12":[42.65,-73.8],"13":[43.05,-76.15],"14":[42.9,-78.7],"15":[40.44,-79.99],"16":[41.2,-79.8],"17":[40.27,-76.88],"18":[40.8,-75.6],"19":[40.0,-75.3],"20":[38.9,-77.0],"21":[39.3,-76.6],"22":[38.6,-77.5],"23":[37.5,-77.4],"24":[37.3,-79.9],"25":[38.35,-81.63],"26":[39.3,-80.3],"27":[36.0,-79.8],"28":[35.23,-80.84],"29":[34.0,-81.0],"30":[33.75,-84.39],"31":[32.4,-83.6],"32":[29.65,-81.9],"33":[26.3,-80.3],"34":[28.1,-82.2],"35":[33.52,-86.8],"36":[32.3,-86.3],"37":[36.16,-86.78],"38":[35.15,-89.9],"39":[32.3,-90.18],"40":[38.2,-85.7],"41":[37.8,-84.5],"42":[37.0,-86.9],"43":[39.96,-83.0],"44":[41.3,-81.7],"45":[39.4,-84.2],"46":[40.1,-86.15],"47":[38.8,-86.6],"48":[42.6,-83.7],"49":[43.0,-85.6],"50":[41.6,-93.6],"51":[42.5,-95.8],"52":[41.7,-91.5],"53":[43.1,-88.4],"54":[44.5,-89.5],"55":[44.98,-93.26],"56":[46.0,-94.5],"57":[43.8,-97.5],"58":[47.5,-99.5],"59":[46.8,-110.3],"60":[41.88,-87.63],"61":[41.5,-89.5],"62":[38.9,-89.6],"63":[38.63,-90.2],"64":[39.1,-94.58],"65":[38.0,-92.7],"66":[39.0,-95.2],"67":[37.7,-97.3],"68":[41.25,-96.2],"69":[41.2,-100.8],"70":[30.0,-90.5],"71":[32.4,-93.5],"72":[35.0,-92.5],"73":[35.47,-97.52],"74":[36.15,-95.99],"75":[32.78,-96.8],"76":[32.75,-97.33],"77":[29.76,-95.37],"78":[29.42,-98.49],"79":[33.6,-101.85],"80":[39.74,-104.99],"81":[38.5,-106.5],"82":[42.8,-106.5],"83":[43.6,-116.2],"84":[40.76,-111.89],"85":[33.45,-112.07],"86":[35.2,-112.5],"87":[35.08,-106.65],"88":[32.3,-106.7],"89":[36.17,-115.14],"90":[34.05,-118.24],"91":[34.1,-117.9],"92":[33.2,-117.1],"93":[35.6,-119.3],"94":[37.77,-122.42],"95":[38.6,-121.5],"96":[40.2,-122.2],"97":[45.0,-122.8],"98":[47.6,-122.3],"99":[47.6,-117.4]};
 
-  const DEFAULT_CHECKLIST = [
-    { id: "ears", label: "Ear protection / muffs", done: false },
-    { id: "seat", label: "Stadium seat cushion", done: false },
-    { id: "goggles", label: "Safety glasses / dust mask", done: false },
-    { id: "cash", label: "Cash for pit pass & concessions", done: false },
-    { id: "charger", label: "Portable phone battery pack", done: false },
-    { id: "rain", label: "Rain poncho & extra hoodie", done: false },
-    { id: "cooler", label: "Cooler, water & snacks", done: false },
-    { id: "sun", label: "Sunscreen & bug spray", done: false }
-  ];
-
   // Data & Persistent State
   let RACES = [];
   let EVENTS = [];
   let TRACK_COORDS = {};
-  let TRACK_INFO = {};
-  let ANNOUNCEMENTS = [];
   let DATA_UPDATED = "";
-  const weatherCache = new Map();
 
   let picks = new Set();
   let favTracks = new Set();
   let pitNotes = {};
-  let checklist = DEFAULT_CHECKLIST.map(x => ({ ...x }));
-  let dismissedAlerts = new Set();
-  let budgetCfg = { ticket: 40, lodging: 0, mpg: 20, gas: 3.40 };
-  let userLoc = null;
+  let setupDone = false;
   let prefClasses = new Set();
+  let homeZip = "";
 
   try {
     const s = JSON.parse(localStorage.getItem("sprint2027_v3_picks") || "[]");
@@ -1928,57 +1572,39 @@
     if (n && typeof n === "object") pitNotes = n;
   } catch (e) {}
   try {
-    const cl = JSON.parse(localStorage.getItem("sprint2027_checklist") || "null");
-    if (Array.isArray(cl) && cl.length) checklist = cl;
-  } catch (e) {}
-  try {
-    const da = JSON.parse(localStorage.getItem("sprint2027_dismissed_alerts") || "[]");
-    if (Array.isArray(da)) da.forEach(id => dismissedAlerts.add(String(id)));
-  } catch (e) {}
-  try {
-    const b = JSON.parse(localStorage.getItem("sprint2027_budget") || "null");
-    if (b && typeof b === "object") budgetCfg = { ...budgetCfg, ...b };
-  } catch (e) {}
-  try {
-    const hl = JSON.parse(localStorage.getItem("sprint2027_home_loc") || "null");
-    if (hl && typeof hl.lat === "number" && typeof hl.lon === "number") userLoc = hl;
-  } catch (e) {}
-  try {
-    const pc = JSON.parse(localStorage.getItem("sprint2027_pref_classes") || "[]");
-    if (Array.isArray(pc)) pc.forEach(c => prefClasses.add(c));
+    const pref = JSON.parse(localStorage.getItem("ad2027_prefs") || "null");
+    if (pref && typeof pref === "object") {
+      setupDone = Boolean(pref.done);
+      homeZip = pref.zip || "";
+      if (Array.isArray(pref.classes)) pref.classes.forEach(c => prefClasses.add(c));
+    }
   } catch (e) {}
 
   function savePicks() { try { localStorage.setItem("sprint2027_v3_picks", JSON.stringify([...picks])); } catch (e) {} }
   function saveFavs() { try { localStorage.setItem("sprint2027_fav_tracks", JSON.stringify([...favTracks])); } catch (e) {} }
   function saveNotes() { try { localStorage.setItem("sprint2027_pit_notes", JSON.stringify(pitNotes)); } catch (e) {} }
-  function saveChecklist() { try { localStorage.setItem("sprint2027_checklist", JSON.stringify(checklist)); } catch (e) {} }
-  function saveHomeLoc() {
-    try {
-      if (userLoc) localStorage.setItem("sprint2027_home_loc", JSON.stringify(userLoc));
-      else localStorage.removeItem("sprint2027_home_loc");
-    } catch (e) {}
+  function savePrefs() {
+    try { localStorage.setItem("ad2027_prefs", JSON.stringify({ done: setupDone, zip: homeZip, classes: [...prefClasses] })); } catch (e) {}
   }
-  function saveBudget() { try { localStorage.setItem("sprint2027_budget", JSON.stringify(budgetCfg)); } catch (e) {} }
   function noteKey(r) { return `${r[0]}|${r[3]}|${r[2]}`; }
 
   // UI State
   let currentTab = "races";
-  let viewMode = "list"; // "list" | "cal"
-  let calMonth = "05";
-  let selectedCalDay = "";
+  let feedView = "list"; // "list" | "cal"
+  let calMonth = 1; // 1..11 (2027)
+  let calSelectedIso = "";
   let sharedPicks = null;
   let activeMonth = "";
   let onlyCrown = false;
+  let only10k = false;
   let onlyWeekend = false;
   let onlyFavs = false;
-  let onlyMoney = false;
   let onlyNotes = false;
-  let tracksFavOnly = false;
   let showPast = false;
   let showMapRoute = true;
   let pageLimit = 80;
+  let userLoc = null;
   let cardRatio = "4:5";
-  let cardTheme = "gold";
   let lastCardDataUrl = "";
   let lastCardFileName = "american-dirt-2027.png";
   let countdownMode = "auto";
@@ -1987,7 +1613,42 @@
   let activeDetailTrack = "";
   let routeExcluded = new Set();
 
-  // Helpers
+  // Purse Parsing (Accurately extracts highest single-night win payout!)
+  function parseDollarNumbers(text) {
+    if (!text) return [];
+    const vals = [];
+    const rx = /\$(\d+(?:,\d{3})*(?:\.\d+)?)\s*([kKmM])?/g;
+    let m;
+    while ((m = rx.exec(text)) !== null) {
+      let num = parseFloat(m[1].replace(/,/g, ""));
+      const u = (m[2] || "").toLowerCase();
+      if (u === "k") num *= 1000;
+      else if (u === "m") num *= 1000000;
+      vals.push(Math.round(num));
+    }
+    return vals;
+  }
+
+  function parseWinPurse(text) {
+    if (!text) return 0;
+    // Strip non-win aggregate numbers like "$24k pt fund", "$251k weekend", "$250k+ purse", "$1M+ week", "/$1.18M"
+    const cleaned = text
+      .replace(/\/\$\d+(?:,\d{3})*(?:\.\d+)?[kKmM]?\+?/g, "")
+      .replace(/\$\d+(?:,\d{3})*(?:\.\d+)?[kKmM]?\+?\s*(?:pt\s*fund|wknd|weekend|week|purse)/gi, "");
+    const wins = parseDollarNumbers(cleaned);
+    if (wins.length) return Math.max(...wins);
+    const all = parseDollarNumbers(text);
+    return all.length ? Math.max(...all) : 0;
+  }
+
+  function formatPursePill(amt) {
+    if (amt < 10000) return "";
+    if (amt >= 1000000) return `$${(amt / 1000000).toFixed(1).replace(/\.0$/, "")}M`;
+    const k = Math.floor(amt / 1000);
+    return `$${k}K`;
+  }
+
+  // Date & Distance Helpers
   function getTodayISO() {
     const d = new Date();
     return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
@@ -2018,38 +1679,21 @@
     const c = TRACK_COORDS[trackName];
     return c ? Math.round(haversineMi(userLoc.lat, userLoc.lon, c[0], c[1])) : null;
   }
-  function extractPurse(noteText) {
-    if (!noteText) return 0;
-    const matches = [...noteText.matchAll(/\$(\d[\d,]*(?:\.\d+)?)(k|K)?/g)];
-    let best = 0;
-    for (const m of matches) {
-      let val = parseFloat(m[1].replace(/,/g, ""));
-      if (m[2]) val *= 1000;
-      if (val > best) best = val;
-    }
-    return best;
-  }
-  function formatPurseShort(val) {
-    if (val >= 1000000) return `$${(val / 1000000).toFixed(val % 1000000 === 0 ? 0 : 1)}M`;
-    if (val >= 1000) return `$${Math.round(val / 1000)}k`;
-    return val > 0 ? `$${val}` : "";
-  }
 
   // =========================================================================
-  // SMART MULTI-NIGHT EVENT GROUPER
+  // SMART MULTI-NIGHT EVENT GROUPER (SELECTS HIGHEST FINALE PAYOUT NOTE!)
   // =========================================================================
   function shouldGroup(r1, r2) {
     if (r1[3] !== r2[3]) return false;
-    const gap = diffDays(r1[0], r2[0]);
-    if (gap !== 1) return false;
+    if (diffDays(r1[0], r2[0]) !== 1) return false;
     if (r1[2].includes("4-Crown") && r2[2].includes("4-Crown")) return true;
     if (r1[6] !== r2[6]) return false;
     const n1 = r1[2], n2 = r2[2];
     if (/Night|Day|Prelim|Qual|Finale|Championship|Opening|Ironman|Kings Royal|Joker|High Bank|Hustle|Short Track|Jason Johnson|Big Buck|RaceSaver Nationals|National Open/i.test(n1 + " " + n2)) {
       return true;
     }
-    const stem1 = n1.split(/[—–:\-]/)[0].trim().toLowerCase();
-    const stem2 = n2.split(/[—–:\-]/)[0].trim().toLowerCase();
+    const stem1 = n1.split(/[—–-:]/)[0].trim().toLowerCase();
+    const stem2 = n2.split(/[—–-:]/)[0].trim().toLowerCase();
     return stem1.length > 4 && stem1 === stem2;
   }
 
@@ -2099,9 +1743,16 @@
       }
       const first = RACES[grp[0]], last = RACES[grp[grp.length - 1]];
       const broadcasts = [...new Set(grp.map(k => RACES[k][9]).filter(Boolean))];
-      const notes = grp.map(k => cleanNote(RACES[k][10])).filter(Boolean);
-      const bestNote = notes.find(n => /\$\d/.test(n)) || notes[notes.length - 1] || "";
-      const maxPurse = Math.max(0, ...grp.map(k => extractPurse(RACES[k][10])));
+      const notes = grp.map(k => RACES[k][10]).filter(Boolean);
+
+      // Pick the note with the HIGHEST win payout across all nights (e.g. $10k Sat beats $5k Fri!)
+      let bestNote = notes[notes.length - 1] || "";
+      let maxWin = 0;
+      notes.forEach(n => {
+        const w = parseWinPurse(n);
+        if (w > maxWin) { maxWin = w; bestNote = n; }
+      });
+
       const seriesList = [...new Set(grp.map(k => RACES[k][6]))];
       const discList = [...new Set(grp.map(k => RACES[k][7]))];
       groups.push({
@@ -2121,7 +1772,7 @@
         surface: first[8],
         broadcast: broadcasts.join(" / "),
         note: bestNote,
-        maxPurse,
+        maxWinPurse: maxWin,
         isCrown: grp.some(k => RACES[k][11] === 1) ? 1 : 0
       });
     }
@@ -2131,7 +1782,7 @@
   function getActiveWeekendWindow() {
     const today = getTodayISO();
     const nextRace = RACES.find(r => r[0] >= today);
-    if (!nextRace) return { start: "2027-11-01", end: "2027-11-30", label: "Finale Weekend" };
+    if (!nextRace) return { start: "2027-11-01", end: "2027-11-30", label: "FINALE WEEKEND" };
     const base = nextRace[0];
     const p = base.split("-").map(Number);
     const dow = new Date(Date.UTC(p[0], p[1] - 1, p[2])).getUTCDay();
@@ -2142,149 +1793,171 @@
     else if (dow === 5) { start = addDaysISO(base, -1); end = addDaysISO(base, 3); }
     else if (dow === 4) { start = base; end = addDaysISO(base, 4); }
     else { start = base; end = addDaysISO(base, 7 - dow); }
-    const isTonight = base === today;
-    return { start, end, label: isTonight ? "Tonight" : (today < "2027-01-01" ? "Opening Weekend" : "This Weekend") };
-  }
-
-  function findPickConflicts(idSet) {
-    const byDate = new Map();
-    idSet.forEach(idx => {
-      const r = RACES[idx];
-      if (!r) return;
-      if (!byDate.has(r[0])) byDate.set(r[0], []);
-      byDate.get(r[0]).push({ idx, track: r[3], label: r[1] });
-    });
-    const conflictIds = new Set();
-    const conflictDates = [];
-    byDate.forEach((arr) => {
-      const uniqueTracks = new Set(arr.map(x => x.track));
-      if (uniqueTracks.size > 1) {
-        arr.forEach(x => conflictIds.add(x.idx));
-        conflictDates.push(arr[0].label);
-      }
-    });
-    return { conflictIds, conflictDates };
+    return { start, end, label: today < "2027-01-01" ? "OPENING WEEKEND" : "THIS WEEKEND" };
   }
 
   // =========================================================================
-  // LIVE ANNOUNCEMENTS BANNER (RAINOUTS / SCHEDULE UPDATES FROM races.json)
+  // QUICK SETUP PERSONALIZATION CARD
   // =========================================================================
-  function renderAnnouncements() {
-    const stack = $("alert-stack");
-    const active = (ANNOUNCEMENTS || []).filter(a => a && a.text && !dismissedAlerts.has(String(a.id || a.text)));
-    if (!active.length) { stack.innerHTML = ""; return; }
-    stack.innerHTML = active.map(a => {
-      const aid = String(a.id || a.text);
-      const cls = a.type === "info" ? "info" : (a.type === "warn" ? "warn" : "");
-      return `
-        <div class="alert-banner ${cls}">
-          <span>${esc(a.text)}${a.url ? ` <a href="${esc(a.url)}" target="_blank" rel="noopener noreferrer" style="color:var(--gold-text);text-decoration:underline;">Details</a>` : ""}</span>
-          <button type="button" class="btn btn-ghost" style="padding:3px 8px;font-size:11px;" data-dismiss-alert="${esc(aid)}">✕</button>
-        </div>
-      `;
-    }).join("");
-  }
-  $("alert-stack").addEventListener("click", (e) => {
-    const b = e.target.closest("[data-dismiss-alert]");
-    if (!b) return;
-    dismissedAlerts.add(b.dataset.dismissAlert);
-    try { localStorage.setItem("sprint2027_dismissed_alerts", JSON.stringify([...dismissedAlerts])); } catch (err) {}
-    renderAnnouncements();
-  });
-
-  // =========================================================================
-  // FIRST-RUN QUICK SETUP (SKIPPABLE)
-  // =========================================================================
-  function syncOnboardUI() {
-    let done = false;
-    try { done = localStorage.getItem("sprint2027_onboarded") === "1"; } catch (e) {}
-    $("onboard-card").classList.toggle("show", !done);
-    if (userLoc && userLoc.zip) $("ob-zip").value = userLoc.zip;
-    document.querySelectorAll("[data-ob-class]").forEach(btn => {
-      btn.classList.toggle("active-gold", prefClasses.has(btn.dataset.obClass));
+  function syncSetupUI() {
+    $("setup-zip").value = homeZip;
+    document.querySelectorAll(".setup-pill").forEach(b => {
+      b.classList.toggle("on", prefClasses.has(b.dataset.sclass));
     });
+    const shouldShow = !setupDone && picks.size === 0 && !sharedPicks;
+    $("setup-card").classList.toggle("open", shouldShow);
   }
-  document.querySelectorAll("[data-ob-class]").forEach(btn => {
+
+  document.querySelectorAll(".setup-pill").forEach(btn => {
     btn.addEventListener("click", () => {
-      const c = btn.dataset.obClass;
+      const c = btn.dataset.sclass;
       if (prefClasses.has(c)) prefClasses.delete(c); else prefClasses.add(c);
-      btn.classList.toggle("active-gold", prefClasses.has(c));
+      btn.classList.toggle("on", prefClasses.has(c));
     });
   });
-  $("ob-skip").addEventListener("click", () => {
-    try { localStorage.setItem("sprint2027_onboarded", "1"); } catch (e) {}
-    $("onboard-card").classList.remove("show");
+
+  $("btn-setup-skip").addEventListener("click", () => {
+    setupDone = true;
+    savePrefs();
+    $("setup-card").classList.remove("open");
   });
-  $("ob-save").addEventListener("click", async () => {
-    const z = $("ob-zip").value.replace(/\D/g, "").slice(0, 5);
+
+  $("btn-setup-save").addEventListener("click", () => {
+    const z = $("setup-zip").value.replace(/\D/g, "").slice(0, 5);
+    homeZip = z;
+    setupDone = true;
+    savePrefs();
+    $("setup-card").classList.remove("open");
     if (z.length === 5) {
       $("zip-input").value = z;
-      await lookupZip(z);
+      lookupZip(z, false);
     }
-    try {
-      localStorage.setItem("sprint2027_pref_classes", JSON.stringify([...prefClasses]));
-      localStorage.setItem("sprint2027_onboarded", "1");
-    } catch (e) {}
-    if (prefClasses.size === 1) $("f-disc").value = [...prefClasses][0];
-    $("onboard-card").classList.remove("show");
+    if (prefClasses.size === 1) {
+      $("f-disc").value = [...prefClasses][0];
+    }
     render();
     showToast("Preferences saved!");
   });
-  $("m-prefs").addEventListener("click", () => {
+
+  $("m-setup").addEventListener("click", () => {
     closeSheet("menu-sheet");
     switchTab("races");
-    $("onboard-card").classList.add("show");
-    $("ob-zip").focus();
+    $("setup-zip").value = homeZip;
+    document.querySelectorAll(".setup-pill").forEach(b => b.classList.toggle("on", prefClasses.has(b.dataset.sclass)));
+    $("setup-card").classList.add("open");
   });
 
   // =========================================================================
-  // STICKY TONIGHT / THIS WEEKEND HERO STRIP
-  // =========================================================================
-  function renderWeekendHero() {
-    if (!RACES.length) { $("wknd-hero").style.display = "none"; return; }
-    const wknd = getActiveWeekendWindow();
-    const ids = [];
-    for (let i = 0; i < RACES.length; i++) {
-      if (RACES[i][0] >= wknd.start && RACES[i][0] <= wknd.end) ids.push(i);
-    }
-    if (!ids.length) { $("wknd-hero").style.display = "none"; return; }
-    const evs = buildEventGroups(ids);
-    let highlight = evs[0];
-    if (userLoc) {
-      const near = evs.filter(e => getTrackDist(e.track) !== null).sort((a, b) => getTrackDist(a.track) - getTrackDist(b.track));
-      if (near.length) highlight = near[0];
-    }
-    const dist = getTrackDist(highlight.track);
-    $("wknd-pill").textContent = wknd.label;
-    $("wknd-txt").textContent = `${evs.length} event${evs.length > 1 ? "s" : ""} • ${highlight.title} at ${highlight.track}${dist !== null ? ` (${dist} mi)` : ""}`;
-    $("wknd-cta").textContent = onlyWeekend ? "Showing ✓" : "Filter →";
-    $("wknd-hero").style.display = "flex";
-  }
-  $("wknd-hero").addEventListener("click", () => {
-    onlyWeekend = !onlyWeekend;
-    pageLimit = 80;
-    render();
-  });
-
-  // =========================================================================
-  // 4-TAB NAVIGATION
+  // 3-TAB NAVIGATION & LIST/CALENDAR SWITCHER
   // =========================================================================
   function switchTab(tab) {
-    if (!["races", "map", "tracks", "trip"].includes(tab)) tab = "races";
     currentTab = tab;
     document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
     $(`tab-${tab}`).classList.add("active");
     document.querySelectorAll(".nav-tab").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
     window.scrollTo({ top: 0, behavior: "instant" });
     if (tab === "map") { renderMap(getFilteredData().rawIndices); trackEvent("/event/open-map", "Map Tab"); }
-    else if (tab === "tracks") { renderTracksTab(); }
     else if (tab === "trip") { renderTripTab(); }
   }
   document.querySelectorAll(".nav-tab").forEach(b => b.addEventListener("click", () => switchTab(b.dataset.tab)));
-  $("brand-home").addEventListener("click", () => switchTab("races"));
+
+  function setFeedView(v) {
+    feedView = v;
+    $("btn-view-list").classList.toggle("active", v === "list");
+    $("btn-view-cal").classList.toggle("active", v === "cal");
+    $("cal-wrap").classList.toggle("open", v === "cal");
+    $("feed").style.display = v === "list" ? "block" : "none";
+    if (v === "cal") {
+      if (activeMonth) calMonth = Number(activeMonth);
+      renderCalendar(getFilteredData().rawIndices);
+    } else {
+      render();
+    }
+  }
+  $("btn-view-list").addEventListener("click", () => setFeedView("list"));
+  $("btn-view-cal").addEventListener("click", () => setFeedView("cal"));
 
   // =========================================================================
-  // LIVE COUNTDOWN
+  // INTERACTIVE 2027 CALENDAR VIEW
+  // =========================================================================
+  function renderCalendar(rawIndices) {
+    const moStr = String(calMonth).padStart(2, "0");
+    $("cal-month-title").textContent = `${MONTH_NAMES[moStr]} 2027`;
+
+    const byDate = new Map();
+    rawIndices.forEach(idx => {
+      const iso = RACES[idx][0];
+      if (!iso.startsWith(`2027-${moStr}-`)) return;
+      if (!byDate.has(iso)) byDate.set(iso, []);
+      byDate.get(iso).push(idx);
+    });
+
+    const firstDow = new Date(Date.UTC(2027, calMonth - 1, 1)).getUTCDay();
+    const daysInMo = new Date(Date.UTC(2027, calMonth, 0)).getUTCDate();
+    let html = "";
+    for (let i = 0; i < firstDow; i++) html += `<div class="cal-day empty-day"></div>`;
+
+    let firstRaceDay = "";
+    for (let d = 1; d <= daysInMo; d++) {
+      const iso = `2027-${moStr}-${String(d).padStart(2, "0")}`;
+      const ids = byDate.get(iso) || [];
+      if (ids.length && !firstRaceDay) firstRaceDay = iso;
+      const hasCrown = ids.some(i => RACES[i][11] === 1);
+      const hasPick = ids.some(i => picks.has(i));
+      const cls = [
+        "cal-day",
+        ids.length ? "has-races" : "",
+        hasCrown ? "has-crown" : "",
+        hasPick ? "has-pick" : "",
+        calSelectedIso === iso ? "active-day" : ""
+      ].filter(Boolean).join(" ");
+      const pillCls = hasPick ? "pick" : (hasCrown ? "crown" : "");
+      html += `
+        <button type="button" class="${cls}" data-cal-iso="${iso}">
+          <span class="cal-dnum">${d}</span>
+          <span class="cal-dots">${ids.length ? `<span class="cal-cnt ${pillCls}">${ids.length}</span>` : ""}</span>
+        </button>
+      `;
+    }
+    $("cal-grid").innerHTML = html;
+
+    // Default to first race day of the month if nothing selected in this month
+    if (!calSelectedIso || !calSelectedIso.startsWith(`2027-${moStr}-`)) {
+      calSelectedIso = firstRaceDay || `2027-${moStr}-01`;
+      const activeBtn = $("cal-grid").querySelector(`[data-cal-iso="${calSelectedIso}"]`);
+      if (activeBtn) activeBtn.classList.add("active-day");
+    }
+
+    const dayIds = byDate.get(calSelectedIso) || [];
+    const dayNum = Number(calSelectedIso.slice(8, 10));
+    $("cal-day-hdr").textContent = `${MONTH_NAMES[moStr]} ${dayNum}, 2027 — ${dayIds.length} Race${dayIds.length !== 1 ? "s" : ""}`;
+    if (!dayIds.length) {
+      $("cal-day-list").innerHTML = `<div class="empty">No matching races on ${MONTH_SHORT[moStr]} ${dayNum}. Tap any highlighted date on the calendar.</div>`;
+    } else {
+      const evs = buildEventGroups(dayIds);
+      $("cal-day-list").innerHTML = evs.map(buildEventCardHtml).join("");
+    }
+  }
+
+  $("cal-grid").addEventListener("click", (e) => {
+    const btn = e.target.closest("[data-cal-iso]");
+    if (!btn) return;
+    calSelectedIso = btn.dataset.calIso;
+    renderCalendar(getFilteredData().rawIndices);
+  });
+  $("cal-prev").addEventListener("click", () => {
+    calMonth = calMonth > 1 ? calMonth - 1 : 11;
+    calSelectedIso = "";
+    renderCalendar(getFilteredData().rawIndices);
+  });
+  $("cal-next").addEventListener("click", () => {
+    calMonth = calMonth < 11 ? calMonth + 1 : 1;
+    calSelectedIso = "";
+    renderCalendar(getFilteredData().rawIndices);
+  });
+
+  // =========================================================================
+  // LIVE COUNTDOWN (IN MY TRIP TAB) + OPENING WEEKEND STRIP
   // =========================================================================
   function pickCountdownTarget() {
     if (!RACES.length) return null;
@@ -2324,8 +1997,7 @@
     $("cd-m").textContent = String(m).padStart(2, "0");
     $("cd-s").textContent = String(s).padStart(2, "0");
   }
-  if (window.__adTimer) clearInterval(window.__adTimer);
-  window.__adTimer = setInterval(tickClock, 1000);
+  setInterval(tickClock, 1000);
 
   $("btn-cd-mode").addEventListener("click", (e) => {
     e.stopPropagation();
@@ -2338,8 +2010,30 @@
     if (ev) openDetailSheet(ev, ev.track);
   });
 
+  function updateWeekendStrip() {
+    const wk = getActiveWeekendWindow();
+    const wkIds = [];
+    for (let i = 0; i < RACES.length; i++) {
+      if (RACES[i][0] >= wk.start && RACES[i][0] <= wk.end) wkIds.push(i);
+    }
+    const wkEvs = buildEventGroups(wkIds);
+    $("wknd-badge").textContent = wk.label;
+    if (wkEvs.length === 1) {
+      $("wknd-txt").textContent = `1 event • ${wkEvs[0].title} at ${wkEvs[0].track}`;
+    } else if (wkEvs.length > 1) {
+      $("wknd-txt").textContent = `${wkEvs.length} events • ${wkEvs[0].title} & more`;
+    } else {
+      $("wknd-strip").style.display = "none";
+    }
+  }
+  $("wknd-strip").addEventListener("click", () => {
+    onlyWeekend = !onlyWeekend;
+    pageLimit = 80;
+    render();
+  });
+
   // =========================================================================
-  // PERSISTENT HOME LOCATION (GPS / ZIP)
+  // NEAR ME (GPS / INLINE ZIP BAR)
   // =========================================================================
   function requestGPS() {
     if (!navigator.geolocation) {
@@ -2351,14 +2045,13 @@
     $("nb-status").textContent = "Locating...";
     navigator.geolocation.getCurrentPosition(
       (pos) => {
-        userLoc = { lat: pos.coords.latitude, lon: pos.coords.longitude, label: "Your GPS", radius: $("f-radius").value || "250" };
+        userLoc = { lat: pos.coords.latitude, lon: pos.coords.longitude, label: "Your GPS" };
         if (!$("f-radius").value) $("f-radius").value = "250";
         $("f-sort").value = "dist";
-        $("nb-status").textContent = `Saved GPS (${$("f-radius").value} mi)`;
-        saveHomeLoc();
+        $("nb-status").textContent = `GPS active (${$("f-radius").value} mi)`;
         pageLimit = 80;
         render();
-        showToast(`Home GPS saved — tracks within ${$("f-radius").value} mi`);
+        showToast(`Showing tracks within ${$("f-radius").value} mi`);
       },
       () => {
         $("near-bar").classList.add("open");
@@ -2378,26 +2071,24 @@
   $("nb-gps").addEventListener("click", requestGPS);
   $("nb-clear").addEventListener("click", () => {
     userLoc = null;
-    saveHomeLoc();
     $("zip-input").value = "";
     $("f-radius").value = "";
     $("f-sort").value = "date";
     $("nb-status").textContent = "";
     $("near-bar").classList.remove("open");
     render();
-    showToast("Cleared saved home location");
   });
 
-  async function lookupZip(zip) {
+  async function lookupZip(zip, setRadiusDefault = true) {
     if (!/^\d{5}$/.test(zip)) {
-      if (zip.length === 0) { userLoc = null; saveHomeLoc(); $("nb-status").textContent = ""; render(); }
+      if (zip.length === 0) { userLoc = null; $("nb-status").textContent = ""; render(); }
       return;
     }
     const p2 = zip.slice(0, 2);
     if (ZIP2_COORDS[p2]) {
-      userLoc = { lat: ZIP2_COORDS[p2][0], lon: ZIP2_COORDS[p2][1], label: `ZIP ${zip}`, zip, radius: $("f-radius").value || "" };
-      $("nb-status").textContent = `Saved: ${userLoc.label}`;
-      saveHomeLoc();
+      userLoc = { lat: ZIP2_COORDS[p2][0], lon: ZIP2_COORDS[p2][1], label: `ZIP ${zip}` };
+      if (setRadiusDefault && !$("f-radius").value) $("f-radius").value = "250";
+      $("nb-status").textContent = `Near ${zip}`;
       pageLimit = 80;
       render();
     }
@@ -2408,9 +2099,8 @@
           const d = await res.json();
           const pl = d.places && d.places[0];
           if (pl) {
-            userLoc = { lat: parseFloat(pl.latitude), lon: parseFloat(pl.longitude), label: `${pl["place name"]}, ${pl["state abbreviation"]}`, zip, radius: $("f-radius").value || "" };
-            $("nb-status").textContent = `Saved: ${userLoc.label}`;
-            saveHomeLoc();
+            userLoc = { lat: parseFloat(pl.latitude), lon: parseFloat(pl.longitude), label: `${pl["place name"]}, ${pl["state abbreviation"]}` };
+            $("nb-status").textContent = userLoc.label;
             render();
           }
         }
@@ -2420,26 +2110,18 @@
   $("zip-input").addEventListener("input", (e) => {
     const clean = e.target.value.replace(/\D/g, "").slice(0, 5);
     e.target.value = clean;
-    if (clean.length === 5 || clean.length === 0) lookupZip(clean);
+    if (clean.length === 5 || clean.length === 0) lookupZip(clean, true);
   });
 
   // =========================================================================
-  // FILTERING ENGINE
+  // FILTERING ENGINE (ALL 529 NIGHTS -> GROUPED 420 EVENTS)
   // =========================================================================
   function discClass(d) {
-    if (d === "360 / 305") return "d-360";
-    if (d === "410 Non-Wing") return "d-410nw";
-    if (d === "Pavement") return "d-pave";
-    if (d === "410 Winged") return "d-410w";
     if (d.includes("/")) return "d-mixed";
+    if (d === "410 Non-Wing") return "d-410nw";
+    if (d === "360 / 305") return "d-360";
+    if (d === "Pavement") return "d-pave";
     return "d-410w";
-  }
-  function discHex(d) {
-    if (d === "360 / 305") return "#06b6d4";
-    if (d === "410 Non-Wing") return "#ef4444";
-    if (d === "Pavement") return "#f97316";
-    if (d.includes("/")) return "#f5b700";
-    return "#3b82f6";
   }
   function streamTagHtml(b) {
     if (!b) return "";
@@ -2448,7 +2130,8 @@
     if (first === "FloRacing") cls = "t-flo";
     else if (first === "Start2Finish") cls = "t-s2f";
     else if (first === "GLS.tv") cls = "t-gls";
-    return `<span class="rtag ${cls}">📺 ${esc(b)}</span>`;
+    const shortLabel = b.includes("/") ? "DV/FLO" : first;
+    return `<span class="rtag ${cls}">▶ ${esc(shortLabel)}</span>`;
   }
   function matchesSeries(raceSeries, filterVal) {
     if (!filterVal) return true;
@@ -2494,14 +2177,14 @@
         continue;
       }
       if (wknd && (r[0] < wknd.start || r[0] > wknd.end)) continue;
-      if (viewMode === "list" && activeMonth && r[0].slice(5, 7) !== activeMonth) continue;
+      if (activeMonth && r[0].slice(5, 7) !== activeMonth) continue;
       if (onlyCrown && !r[11]) continue;
-      if (onlyMoney && extractPurse(r[10]) < 10000) continue;
       if (onlyFavs && !favTracks.has(r[3])) continue;
       if (onlyNotes && !pitNotes[noteKey(r)]) continue;
       if (st && r[5] !== st) continue;
       if (!matchesSeries(r[6], sr)) continue;
       if (dc && !r[7].includes(dc)) continue;
+      else if (!dc && prefClasses.size > 0 && ![...prefClasses].some(pc => r[7].includes(pc))) continue;
       if (br && !r[9].includes(br)) continue;
 
       const dist = getTrackDist(r[3]);
@@ -2509,7 +2192,7 @@
 
       if (q) {
         const sn = pitNotes[noteKey(r)] || "";
-        const hay = `${r[0]} ${r[1]} ${r[2]} ${r[3]} ${r[4]} ${r[5]} ${r[6]} ${r[7]} ${r[9]} ${cleanNote(r[10])} ${sn}`.toLowerCase();
+        const hay = `${r[0]} ${r[1]} ${r[2]} ${r[3]} ${r[4]} ${r[5]} ${r[6]} ${r[7]} ${r[9]} ${r[10]} ${sn}`.toLowerCase();
         if (!hay.includes(q)) continue;
       }
       rawIndices.push(idx);
@@ -2522,7 +2205,12 @@
       $("past-toggle-wrap").style.display = "none";
     }
 
-    const grouped = buildEventGroups(rawIndices);
+    let grouped = buildEventGroups(rawIndices);
+    if (only10k) {
+      grouped = grouped.filter(ev => ev.maxWinPurse >= 10000);
+    }
+    const filteredRaw = only10k ? grouped.flatMap(ev => ev.indices) : rawIndices;
+
     if (sortMode === "dist" && userLoc) {
       grouped.sort((a, b) => {
         const da = getTrackDist(a.track);
@@ -2530,27 +2218,27 @@
         return (da === null ? 99999 : da) - (db === null ? 99999 : db) || a.startIso.localeCompare(b.startIso);
       });
     } else if (sortMode === "purse") {
-      grouped.sort((a, b) => (b.maxPurse - a.maxPurse) || (b.isCrown - a.isCrown) || a.startIso.localeCompare(b.startIso));
+      grouped.sort((a, b) => b.maxWinPurse - a.maxWinPurse || a.startIso.localeCompare(b.startIso));
     }
 
-    return { grouped, rawIndices, wknd, sortMode };
+    return { grouped, rawIndices: filteredRaw, wknd, sortMode };
   }
 
   // =========================================================================
-  // EVENT CARD & CALENDAR MONTH GRID RENDERING
+  // EVENT CARD RENDERING (CLEAN SINGLE-LINE BADGES + HIGHEST PURSE HIGHLIGHT)
   // =========================================================================
-  function buildEventCardHtml(ev, conflictIds) {
+  function buildEventCardHtml(ev) {
     const pickedCnt = ev.indices.filter(i => picks.has(i)).length;
     const allPicked = pickedCnt === ev.nights;
     const partPicked = pickedCnt > 0 && pickedCnt < ev.nights;
-    const hasConflict = conflictIds && ev.indices.some(i => conflictIds.has(i));
     const loc = ev.state === "TBA" ? "Location TBA" : `${ev.city}, ${ev.state}`;
     const dist = getTrackDist(ev.track);
     const hasNote = ev.indices.some(i => pitNotes[noteKey(RACES[i])]);
     const isFav = favTracks.has(ev.track);
+    const pursePill = formatPursePill(ev.maxWinPurse);
     const btnText = allPicked ? "✓ Going" : (partPicked ? `${pickedCnt}/${ev.nights} ✓` : "+ Going");
     const btnCls = allPicked ? "going" : (partPicked ? "partial" : "");
-    const cardCls = hasConflict ? "selected conflict" : (allPicked ? "selected" : (partPicked ? "partial" : ""));
+    const cardCls = allPicked ? "selected" : (partPicked ? "partial" : "");
     const extraLine = ev.note
       ? `${esc(ev.series)} • <span class="rpurse">${esc(ev.note)}</span>`
       : `${esc(ev.series)} • ${esc(ev.discipline)}`;
@@ -2560,14 +2248,13 @@
         <div class="rcard-body">
           <div class="rcard-top">
             <span class="rdate">${esc(ev.dateLabel)}</span>
-            ${ev.nights > 1 ? `<span class="rtag t-nights">${ev.nights} Nights</span>` : ""}
-            ${ev.isCrown ? '<span class="rtag t-crown">🏆 Crown</span>' : ""}
-            ${ev.maxPurse >= 20000 ? `<span class="rtag t-money">${formatPurseShort(ev.maxPurse)}</span>` : ""}
+            ${ev.nights > 1 ? `<span class="rtag t-nights">${ev.nights}N</span>` : ""}
+            ${ev.isCrown ? '<span class="rtag t-crown">🏆 CROWN</span>' : ""}
+            ${pursePill ? `<span class="rtag t-purse">${pursePill}</span>` : ""}
             ${streamTagHtml(ev.broadcast)}
-            ${dist !== null ? `<span class="rtag t-dist">📍 ${dist} mi</span>` : ""}
+            ${dist !== null ? `<span class="rtag t-dist">${dist} mi</span>` : ""}
             ${isFav ? '<span class="rtag t-fav">⭐</span>' : ""}
             ${hasNote ? '<span class="rtag t-note">📝</span>' : ""}
-            ${hasConflict ? '<span class="rtag t-warn">⚠️ Conflict</span>' : ""}
           </div>
           <div class="rtitle">${esc(ev.title)}</div>
           <div class="rtrack">${esc(ev.track)} • ${esc(loc)}</div>
@@ -2578,148 +2265,60 @@
     `;
   }
 
-  function renderCalendarGrid(rawIndices) {
-    const moNum = Number(calMonth) || 5;
-    const moStr = String(moNum).padStart(2, "0");
-    $("cal-title").textContent = `${MONTH_NAMES[moStr]} 2027`;
-
-    const byDate = new Map();
-    rawIndices.forEach(idx => {
-      const iso = RACES[idx][0];
-      if (iso.slice(5, 7) !== moStr) return;
-      if (!byDate.has(iso)) byDate.set(iso, []);
-      byDate.get(iso).push(idx);
-    });
-
-    const firstDow = new Date(Date.UTC(2027, moNum - 1, 1)).getUTCDay();
-    const daysInMonth = new Date(Date.UTC(2027, moNum, 0)).getUTCDate();
-
-    let cells = "";
-    for (let i = 0; i < firstDow; i++) cells += `<div class="cal-cell blank"></div>`;
-
-    let firstRaceDay = "";
-    for (let d = 1; d <= daysInMonth; d++) {
-      const iso = `2027-${moStr}-${String(d).padStart(2, "0")}`;
-      const list = byDate.get(iso) || [];
-      if (list.length && !firstRaceDay) firstRaceDay = iso;
-      const hasPick = list.some(i => picks.has(i));
-      const dots = list.slice(0, 4).map(i => {
-        const col = picks.has(i) ? "#10b981" : (RACES[i][11] ? "#f5b700" : discHex(RACES[i][7]));
-        return `<span class="cal-dot" style="background:${col};"></span>`;
-      }).join("");
-      const sel = selectedCalDay === iso ? "selected-day" : "";
-      cells += `
-        <div class="cal-cell ${list.length ? "has-races" : ""} ${hasPick ? "has-pick" : ""} ${sel}" ${list.length ? `data-cal-day="${iso}"` : ""}>
-          <span class="cal-num">${d}</span>
-          ${list.length ? `<div class="cal-dots">${dots}<span class="cal-cnt">${list.length}</span></div>` : ""}
-        </div>
-      `;
-    }
-    $("cal-grid").innerHTML = cells;
-
-    if (!selectedCalDay || selectedCalDay.slice(5, 7) !== moStr || !byDate.has(selectedCalDay)) {
-      selectedCalDay = firstRaceDay;
-      const el = selectedCalDay ? $("cal-grid").querySelector(`[data-cal-day="${selectedCalDay}"]`) : null;
-      if (el) el.classList.add("selected-day");
-    }
-
-    const dayIds = selectedCalDay ? (byDate.get(selectedCalDay) || []) : [];
-    if (!dayIds.length) {
-      $("cal-day-feed").innerHTML = `<div class="empty">No matching races in ${MONTH_NAMES[moStr]} 2027.</div>`;
-    } else {
-      const evs = buildEventGroups(dayIds);
-      $("cal-day-feed").innerHTML = `
-        <div class="section-lbl" style="margin-top:4px;">${RACES[dayIds[0]][1]} • ${dayIds.length} Race${dayIds.length > 1 ? "s" : ""}</div>
-        <div class="race-grid">${evs.map(ev => buildEventCardHtml(ev, null)).join("")}</div>
-      `;
-    }
-  }
-
-  $("cal-grid").addEventListener("click", (e) => {
-    const c = e.target.closest("[data-cal-day]");
-    if (!c) return;
-    selectedCalDay = c.dataset.calDay;
-    render();
-  });
-  $("cal-day-feed").addEventListener("click", handleCardListClick);
-  $("cal-prev").addEventListener("click", () => {
-    let m = Number(calMonth) - 1; if (m < 1) m = 11;
-    calMonth = String(m).padStart(2, "0"); activeMonth = calMonth; selectedCalDay = ""; render();
-  });
-  $("cal-next").addEventListener("click", () => {
-    let m = Number(calMonth) + 1; if (m > 11) m = 1;
-    calMonth = String(m).padStart(2, "0"); activeMonth = calMonth; selectedCalDay = ""; render();
-  });
-
-  $("view-list").addEventListener("click", () => {
-    viewMode = "list";
-    $("view-list").classList.add("active"); $("view-cal").classList.remove("active");
-    render();
-  });
-  $("view-cal").addEventListener("click", () => {
-    viewMode = "cal";
-    if (activeMonth) calMonth = activeMonth;
-    $("view-cal").classList.add("active"); $("view-list").classList.remove("active");
-    render();
-  });
-
   function render() {
-    renderWeekendHero();
     const { grouped, rawIndices, wknd, sortMode } = getFilteredData();
     const sheetCnt = countSheetFilters();
-    const qVal = $("q").value.trim();
-    $("q-clear").classList.toggle("show", qVal.length > 0);
-
-    const anyFilter = sheetCnt > 0 || Boolean(activeMonth) || onlyCrown || onlyWeekend || onlyFavs || onlyMoney || onlyNotes || Boolean(userLoc && $("f-radius").value) || Boolean(qVal);
+    const anyFilter = sheetCnt > 0 || Boolean(activeMonth) || onlyCrown || only10k || onlyWeekend || onlyFavs || onlyNotes || prefClasses.size > 0 || Boolean(userLoc && $("f-radius").value) || Boolean($("q").value.trim());
 
     $("btn-open-filters").textContent = sheetCnt > 0 ? `⚙️ Filter (${sheetCnt})` : "⚙️ Filter";
     $("btn-open-filters").classList.toggle("has-filters", sheetCnt > 0);
     $("btn-map-filters").textContent = sheetCnt > 0 ? `⚙️ Filter (${sheetCnt})` : "⚙️ Filter";
     $("btn-apply-filters").textContent = `Show ${grouped.length} Event${grouped.length !== 1 ? "s" : ""} (${rawIndices.length} Nights)`;
 
+    // Quick chips
     $("qc-near").classList.toggle("active-green", Boolean(userLoc));
-    $("qc-near").textContent = userLoc ? `📍 ${$("f-radius").value ? $("f-radius").value + " mi" : (userLoc.zip || "Near Me")}` : "📍 Near Me";
+    $("qc-near").textContent = userLoc ? `📍 ${$("f-radius").value ? $("f-radius").value + " mi" : "Near Me"}` : "📍 Near Me";
     $("qc-favs").classList.toggle("active-gold", onlyFavs);
     $("qc-favs").textContent = favTracks.size > 0 ? `⭐ My Tracks (${favTracks.size})` : "⭐ My Tracks";
     $("qc-weekend").classList.toggle("active-blue", onlyWeekend);
     $("qc-crown").classList.toggle("active-gold", onlyCrown);
-    $("qc-money").classList.toggle("active-green", onlyMoney);
+    $("qc-10k").classList.toggle("active-green", only10k);
     const noteCnt = Object.keys(pitNotes).filter(k => pitNotes[k] && pitNotes[k].trim()).length;
     $("qc-notes").textContent = noteCnt > 0 ? `📝 Notes (${noteCnt})` : "📝 Notes";
     $("qc-notes").classList.toggle("active-gold", onlyNotes);
     $("qc-reset").style.display = anyFilter ? "inline-block" : "none";
 
+    // Month strip highlight
     document.querySelectorAll(".mpill").forEach(b => b.classList.toggle("active", b.dataset.mo === activeMonth));
 
+    // Top My Trip badge
     const badge = $("nav-trip-badge");
     badge.textContent = String(picks.size);
     badge.classList.toggle("show", picks.size > 0);
 
+    // Hide weekend strip when already filtering to reduce vertical stack
+    $("wknd-strip").style.display = anyFilter ? "none" : "flex";
+
+    // Count line
     $("results-label").textContent = wknd
-      ? `${wknd.label}: ${grouped.length} events (${rawIndices.length} nights)`
+      ? `${wknd.label}: ${grouped.length} events • ${rawIndices.length} nights`
       : `${grouped.length} events • ${rawIndices.length} race nights`;
 
-    if (viewMode === "cal") {
-      $("cal-wrap").classList.add("show");
-      $("feed").style.display = "none";
+    if (feedView === "cal") {
       $("load-more-wrap").style.display = "none";
-      renderCalendarGrid(rawIndices);
+      renderCalendar(rawIndices);
     } else {
-      $("cal-wrap").classList.remove("show");
-      $("feed").style.display = "block";
       const feed = $("feed");
       if (!grouped.length) {
         const msg = onlyFavs && favTracks.size === 0
-          ? `No favorite tracks yet. Tap any race card or open the <strong>🏟️ Tracks</strong> tab to star your home tracks!`
-          : `No 2027 races match right now.<br><button type="button" class="btn btn-gold" style="margin-top:10px;" id="btn-empty-reset">Reset Filters</button>`;
+          ? `No favorite tracks yet. Tap any event card and hit <strong>☆ Favorite Track</strong> to save your go-to ovals!`
+          : `No 2027 races match right now.<br><button type="button" class="btn btn-gold" style="margin-top:10px;" onclick="document.getElementById('qc-reset').click()">Reset Filters</button>`;
         feed.innerHTML = `<div class="empty">${msg}</div>`;
-        const er = $("btn-empty-reset");
-        if (er) er.onclick = resetAllFilters;
         $("load-more-wrap").style.display = "none";
       } else {
         const slice = grouped.slice(0, pageLimit);
         if ((sortMode === "dist" && userLoc) || sortMode === "purse") {
-          feed.innerHTML = `<div class="race-grid">${slice.map(ev => buildEventCardHtml(ev, null)).join("")}</div>`;
+          feed.innerHTML = `<div class="race-grid">${slice.map(buildEventCardHtml).join("")}</div>`;
         } else {
           const byMonth = new Map();
           slice.forEach(ev => {
@@ -2735,7 +2334,7 @@
                   <span>${MONTH_NAMES[mo] || mo} 2027</span>
                   <span>${evs.length} event${evs.length !== 1 ? "s" : ""} • ${nTotal} night${nTotal !== 1 ? "s" : ""}</span>
                 </div>
-                <div class="race-grid">${evs.map(ev => buildEventCardHtml(ev, null)).join("")}</div>
+                <div class="race-grid">${evs.map(buildEventCardHtml).join("")}</div>
               </div>
             `;
           });
@@ -2754,183 +2353,13 @@
 
     refreshCountdown();
     if (currentTab === "map") renderMap(rawIndices);
-    if (currentTab === "tracks") renderTracksTab();
     if (currentTab === "trip") renderTripTab();
   }
 
   // =========================================================================
-  // TRACKS DIRECTORY TAB (ALL 134 TRACKS)
+  // MY TRIP TAB
   // =========================================================================
-  function buildTrackDirectory() {
-    const map = new Map();
-    const today = getTodayISO();
-    RACES.forEach((r, idx) => {
-      const t = r[3];
-      if (!t || t === "Venue TBA" || t === "Venue TBD" || !TRACK_COORDS[t]) return;
-      if (!map.has(t)) {
-        map.set(t, { name: t, city: r[4], state: r[5], surface: r[8], nights: 0, crowns: 0, picked: 0, nextRace: null, primaryDisc: r[7] });
-      }
-      const o = map.get(t);
-      o.nights++;
-      if (r[11] === 1) o.crowns++;
-      if (picks.has(idx)) o.picked++;
-      if (!o.nextRace && r[0] >= today) o.nextRace = r;
-    });
-    return [...map.values()];
-  }
-
-  function renderTracksTab() {
-    const tq = $("tq").value.trim().toLowerCase();
-    const tst = $("t-state").value;
-    const tsort = $("t-sort").value;
-    $("t-fav-only").classList.toggle("active-gold", tracksFavOnly);
-
-    let list = buildTrackDirectory();
-    if (tst) list = list.filter(tr => tr.state === tst);
-    if (tracksFavOnly) list = list.filter(tr => favTracks.has(tr.name));
-    if (tq) list = list.filter(tr => `${tr.name} ${tr.city} ${tr.state}`.toLowerCase().includes(tq));
-
-    if (tsort === "az") list.sort((a, b) => a.name.localeCompare(b.name));
-    else if (tsort === "dist" && userLoc) list.sort((a, b) => (getTrackDist(a.name) ?? 99999) - (getTrackDist(b.name) ?? 99999));
-    else list.sort((a, b) => (b.nights - a.nights) || a.name.localeCompare(b.name));
-
-    $("tracks-count-label").textContent = `${list.length} track${list.length !== 1 ? "s" : ""}${tsort === "dist" && !userLoc ? " (set Home ZIP in Races tab for distance)" : ""}`;
-
-    const grid = $("tracks-grid");
-    if (!list.length) { grid.innerHTML = `<div class="empty">No tracks match your filter.</div>`; return; }
-
-    grid.innerHTML = list.map(tr => {
-      const dist = getTrackDist(tr.name);
-      const isFav = favTracks.has(tr.name);
-      const nextTxt = tr.nextRace ? `Next: ${tr.nextRace[1]} — ${tr.nextRace[2]}` : "Season complete";
-      return `
-        <article class="rcard ${discClass(tr.primaryDisc)} ${tr.picked ? "selected" : ""}" data-track-card="${esc(tr.name)}">
-          <div class="rcard-body">
-            <div class="rcard-top">
-              <span class="rdate">${tr.nights} Night${tr.nights !== 1 ? "s" : ""}</span>
-              ${tr.crowns ? '<span class="rtag t-crown">🏆 Crown Venue</span>' : ""}
-              ${tr.surface === "Pavement" ? '<span class="rtag t-flo">Pavement</span>' : ""}
-              ${dist !== null ? `<span class="rtag t-dist">📍 ${dist} mi</span>` : ""}
-              ${tr.picked ? `<span class="rtag t-money">✓ ${tr.picked} Picked</span>` : ""}
-            </div>
-            <div class="rtitle">${esc(tr.name)}</div>
-            <div class="rtrack">${esc(tr.city)}, ${esc(tr.state)}</div>
-            <div class="rmeta">${esc(nextTxt)}</div>
-          </div>
-          <button type="button" class="star-btn ${isFav ? "starred" : ""}" data-track-star="${esc(tr.name)}" aria-label="Favorite track">${isFav ? "★" : "☆"}</button>
-        </article>
-      `;
-    }).join("");
-  }
-
-  $("tracks-grid").addEventListener("click", (e) => {
-    const st = e.target.closest("[data-track-star]");
-    if (st) {
-      e.stopPropagation();
-      const name = st.dataset.trackStar;
-      if (favTracks.has(name)) { favTracks.delete(name); showToast(`Removed ${name} from My Tracks`); }
-      else { favTracks.add(name); showToast(`⭐ Saved ${name} to My Tracks!`); }
-      saveFavs();
-      render();
-      return;
-    }
-    const card = e.target.closest("[data-track-card]");
-    if (card) openDetailSheet(null, card.dataset.trackCard);
-  });
-  ["tq", "t-state", "t-sort"].forEach(id => {
-    $(id).addEventListener("input", renderTracksTab);
-    $(id).addEventListener("change", renderTracksTab);
-  });
-  $("t-fav-only").addEventListener("click", () => { tracksFavOnly = !tracksFavOnly; renderTracksTab(); });
-
-  // =========================================================================
-  // MY TRIP TAB + BUDGET ESTIMATOR + CHECKLIST + BACKUP
-  // =========================================================================
-  function calcTripMiles(sortedIds) {
-    let total = 0, prev = userLoc ? [userLoc.lat, userLoc.lon] : null;
-    sortedIds.forEach(idx => {
-      const r = RACES[idx];
-      const c = r && TRACK_COORDS[r[3]];
-      if (!c) return;
-      if (prev && (prev[0] !== c[0] || prev[1] !== c[1])) {
-        total += Math.round(haversineMi(prev[0], prev[1], c[0], c[1]) * 1.18);
-      }
-      prev = c;
-    });
-    return total;
-  }
-
-  function renderBudget(nights, miles) {
-    $("b-ticket").value = budgetCfg.ticket;
-    $("b-lodging").value = budgetCfg.lodging;
-    $("b-mpg").value = budgetCfg.mpg;
-    $("b-gas").value = budgetCfg.gas;
-
-    const tk = Math.round(nights * Math.max(0, Number(budgetCfg.ticket) || 0));
-    const lg = Math.round(nights * Math.max(0, Number(budgetCfg.lodging) || 0));
-    const mpg = Math.max(1, Number(budgetCfg.mpg) || 20);
-    const gas = Math.max(0, Number(budgetCfg.gas) || 0);
-    const fl = miles > 0 ? Math.round((miles / mpg) * gas) : 0;
-    const tot = tk + lg + fl;
-
-    $("budget-basis").textContent = nights > 0 ? `${nights} night${nights > 1 ? "s" : ""} • ~${miles.toLocaleString()} mi` : "Add picks to estimate";
-    $("bt-tickets").textContent = `$${tk.toLocaleString()}`;
-    $("bt-lodging").textContent = `$${lg.toLocaleString()}`;
-    $("bt-fuel").textContent = `$${fl.toLocaleString()}`;
-    $("bt-total").textContent = `$${tot.toLocaleString()}`;
-  }
-
-  ["b-ticket", "b-lodging", "b-mpg", "b-gas"].forEach(id => {
-    $(id).addEventListener("input", () => {
-      budgetCfg = {
-        ticket: parseFloat($("b-ticket").value) || 0,
-        lodging: parseFloat($("b-lodging").value) || 0,
-        mpg: parseFloat($("b-mpg").value) || 20,
-        gas: parseFloat($("b-gas").value) || 0
-      };
-      saveBudget();
-      const sortedIds = [...(sharedPicks || picks)].sort((a, b) => a - b).filter(i => RACES[i]);
-      renderBudget(sortedIds.length, calcTripMiles(sortedIds));
-    });
-  });
-
-  function renderChecklist() {
-    const doneCnt = checklist.filter(c => c.done).length;
-    $("chk-progress").textContent = `(${doneCnt}/${checklist.length})`;
-    $("chk-grid").innerHTML = checklist.map((item, idx) => `
-      <label class="chk-item ${item.done ? "done" : ""}">
-        <input type="checkbox" data-chk-idx="${idx}" ${item.done ? "checked" : ""}>
-        <span style="flex:1;">${esc(item.label)}</span>
-      </label>
-    `).join("");
-  }
-
-  $("chk-grid").addEventListener("change", (e) => {
-    const cb = e.target.closest("[data-chk-idx]");
-    if (!cb) return;
-    const idx = Number(cb.dataset.chkIdx);
-    if (checklist[idx]) { checklist[idx].done = cb.checked; saveChecklist(); renderChecklist(); }
-  });
-  $("btn-chk-add").addEventListener("click", () => {
-    const val = $("chk-new-input").value.trim();
-    if (!val) return;
-    checklist.push({ id: "custom_" + Date.now(), label: val, done: false });
-    $("chk-new-input").value = "";
-    saveChecklist();
-    renderChecklist();
-    showToast("Added to packing checklist");
-  });
-  $("chk-new-input").addEventListener("keydown", (e) => { if (e.key === "Enter") $("btn-chk-add").click(); });
-  $("btn-chk-reset").addEventListener("click", () => {
-    checklist.forEach(c => { c.done = false; });
-    saveChecklist();
-    renderChecklist();
-    showToast("Checklist reset for next trip");
-  });
-
   function renderTripTab() {
-    renderChecklist();
-
     if (favTracks.size > 0) {
       $("trip-favs-wrap").style.display = "block";
       $("trip-favs-list").innerHTML = [...favTracks].sort().map(t =>
@@ -2943,23 +2372,12 @@
     const activeSet = sharedPicks || picks;
     const sortedIds = [...activeSet].sort((a, b) => a - b).filter(i => RACES[i]);
     const groupedPicks = buildEventGroups(sortedIds);
-    const { conflictIds, conflictDates } = findPickConflicts(activeSet);
-    const miles = calcTripMiles(sortedIds);
-    renderBudget(sortedIds.length, miles);
-
-    if (conflictDates.length > 0) {
-      $("conflict-text").textContent = `⚠️ Date conflict on ${conflictDates.slice(0, 3).join(", ")}${conflictDates.length > 3 ? ` (+${conflictDates.length - 3} more)` : ""} — 2+ tracks booked same night`;
-      $("conflict-banner").classList.add("show");
-    } else {
-      $("conflict-banner").classList.remove("show");
-    }
 
     if (!groupedPicks.length) {
       $("trip-title").textContent = "My 2027 Sprint Car Trip";
       $("trip-sub").innerHTML = "Tap <strong>+ Going</strong> on any event to build your road trip—or export the 2027 Crown Jewels card right now.";
-      $("trip-stats").style.display = "none";
       $("trip-grid").innerHTML = `<div class="empty">No races saved yet.<br><button type="button" class="btn btn-gold" style="margin-top:10px;" id="btn-browse-races">Browse 2027 Races</button></div>`;
-      $("btn-clear-picks").style.display = "none";
+      $("trip-clear-wrap").style.display = "none";
       const br = $("btn-browse-races");
       if (br) br.onclick = () => switchTab("races");
       return;
@@ -2967,48 +2385,11 @@
 
     const trks = new Set(sortedIds.map(i => RACES[i][3])).size;
     const sts = new Set(sortedIds.map(i => RACES[i][5]).filter(s => s && s !== "TBA")).size;
-
-    $("trip-title").textContent = `${groupedPicks.length} Event${groupedPicks.length !== 1 ? "s" : ""} Planned`;
+    $("trip-title").textContent = `${groupedPicks.length} Event${groupedPicks.length !== 1 ? "s" : ""} (${sortedIds.length} Night${sortedIds.length !== 1 ? "s" : ""})`;
     $("trip-sub").textContent = `${trks} track${trks !== 1 ? "s" : ""} across ${sts} state${sts !== 1 ? "s" : ""} — ready to map, export, or share.`;
-    $("trip-stats").style.display = "grid";
-    $("ts-nights").textContent = String(sortedIds.length);
-    $("ts-tracks").textContent = String(trks);
-    $("ts-states").textContent = String(sts);
-    $("ts-miles").textContent = miles > 0 ? miles.toLocaleString() : "—";
-
-    $("trip-grid").innerHTML = groupedPicks.map(ev => buildEventCardHtml(ev, conflictIds)).join("");
-    $("btn-clear-picks").style.display = picks.size ? "inline-flex" : "none";
+    $("trip-grid").innerHTML = groupedPicks.map(buildEventCardHtml).join("");
+    $("trip-clear-wrap").style.display = picks.size ? "block" : "none";
   }
-
-  $("btn-export-backup").addEventListener("click", () => {
-    const payload = {
-      app: "American Dirt 2027", version: 9, exportedAt: new Date().toISOString(),
-      picks: [...picks], favTracks: [...favTracks], pitNotes, checklist, budgetCfg, userLoc
-    };
-    const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
-    const url = URL.createObjectURL(blob);
-    const a = document.createElement("a"); a.href = url; a.download = `american-dirt-2027-backup-${getTodayISO()}.json`;
-    document.body.appendChild(a); a.click(); a.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 1500);
-    showToast("Trip backup downloaded!");
-  });
-  $("btn-import-backup").addEventListener("click", () => $("import-file-input").click());
-  $("import-file-input").addEventListener("change", async (e) => {
-    const file = e.target.files && e.target.files[0];
-    if (!file) return;
-    try {
-      const data = JSON.parse(await file.text());
-      if (Array.isArray(data.picks)) { picks = new Set(data.picks.filter(n => Number.isInteger(n) && n >= 0 && n < RACES.length)); savePicks(); }
-      if (Array.isArray(data.favTracks)) { favTracks = new Set(data.favTracks.filter(t => typeof t === "string")); saveFavs(); }
-      if (data.pitNotes && typeof data.pitNotes === "object") { pitNotes = data.pitNotes; saveNotes(); }
-      if (Array.isArray(data.checklist) && data.checklist.length) { checklist = data.checklist; saveChecklist(); }
-      if (data.budgetCfg && typeof data.budgetCfg === "object") { budgetCfg = { ...budgetCfg, ...data.budgetCfg }; saveBudget(); }
-      if (data.userLoc && typeof data.userLoc.lat === "number") { userLoc = data.userLoc; saveHomeLoc(); }
-      render();
-      showToast("Trip backup restored!");
-    } catch (err) { showToast("Invalid backup file"); }
-    e.target.value = "";
-  });
 
   $("trip-favs-list").addEventListener("click", (e) => {
     const ch = e.target.closest("[data-open-track-chip]");
@@ -3020,19 +2401,16 @@
     if (go) {
       e.stopPropagation();
       const ids = go.dataset.goIds.split(",").map(Number);
-      const prev = new Set(picks);
       const allOn = ids.every(i => picks.has(i));
       if (allOn) {
         ids.forEach(i => picks.delete(i));
-        savePicks(); render();
-        showToast(ids.length > 1 ? `Removed ${ids.length} nights from My Trip` : "Removed from My Trip", () => {
-          picks = prev; savePicks(); render(); showToast("Restored to My Trip");
-        });
+        showToast(ids.length > 1 ? `Removed ${ids.length} nights from My Trip` : "Removed from My Trip");
       } else {
         ids.forEach(i => picks.add(i));
-        savePicks(); render();
         showToast(ids.length > 1 ? `Added all ${ids.length} nights to My Trip!` : "Added to My Trip!");
       }
+      savePicks();
+      render();
       return;
     }
     const card = e.target.closest("[data-ev-ids]");
@@ -3043,88 +2421,12 @@
     }
   }
   $("feed").addEventListener("click", handleCardListClick);
+  $("cal-day-list").addEventListener("click", handleCardListClick);
   $("trip-grid").addEventListener("click", handleCardListClick);
 
   // =========================================================================
-  // LIVE TRACK WEATHER (OPEN-METEO)
+  // UNIFIED EVENT & TRACK DETAILS SHEET
   // =========================================================================
-  function wxEmoji(code) {
-    if (code === 0) return "☀️";
-    if (code <= 3) return "⛅";
-    if (code <= 48) return "🌫️";
-    if (code <= 67) return "🌧️";
-    if (code <= 77) return "❄️";
-    if (code <= 82) return "🌦️";
-    return "⛈️";
-  }
-
-  async function loadTrackWeather(trackName, coords) {
-    const box = $("ds-weather");
-    if (!coords || !navigator.onLine) { box.classList.remove("show"); return; }
-
-    const renderWx = (d) => {
-      if (activeDetailTrack !== trackName) return;
-      const cur = d.current, daily = d.daily;
-      if (!cur || !daily) { box.classList.remove("show"); return; }
-      const daysHtml = [0, 1, 2].map(i => {
-        const dt = daily.time[i] || "";
-        const label = i === 0 ? "Today" : `${MONTH_SHORT[dt.slice(5, 7)] || ""} ${Number(dt.slice(8, 10)) || ""}`;
-        const hi = Math.round(daily.temperature_2m_max[i]);
-        const lo = Math.round(daily.temperature_2m_min[i]);
-        const rain = daily.precipitation_probability_max[i] ?? 0;
-        return `
-          <div class="wx-day">
-            <span>${label}</span>
-            <strong>${wxEmoji(daily.weather_code[i])} ${hi}° / ${lo}°</strong>
-            <span style="color:${rain >= 45 ? "#ef4444" : "var(--green-text)"};">💧 ${rain}%</span>
-          </div>
-        `;
-      }).join("");
-      box.innerHTML = `
-        <div class="wx-top">
-          <strong style="color:var(--accent);">${wxEmoji(cur.weather_code)} Live at Track: ${Math.round(cur.temperature_2m)}°F</strong>
-          <span style="color:var(--muted);">Wind ${Math.round(cur.wind_speed_10m)} mph</span>
-        </div>
-        <div class="wx-days">${daysHtml}</div>
-      `;
-      box.classList.add("show");
-    };
-
-    if (weatherCache.has(trackName)) { renderWx(weatherCache.get(trackName)); return; }
-    box.innerHTML = `<span style="color:var(--accent);">Loading live track weather...</span>`;
-    box.classList.add("show");
-    try {
-      const url = `https://api.open-meteo.com/v1/forecast?latitude=${coords[0]}&longitude=${coords[1]}&current=temperature_2m,weather_code,wind_speed_10m&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&temperature_unit=fahrenheit&wind_speed_unit=mph&forecast_days=3&timezone=auto`;
-      const res = await fetch(url);
-      if (!res.ok) throw new Error("wx");
-      const data = await res.json();
-      weatherCache.set(trackName, data);
-      renderWx(data);
-    } catch (e) { box.classList.remove("show"); }
-  }
-
-  // =========================================================================
-  // UNIFIED EVENT & TRACK DETAILS SHEET (QUICK-FACTS + WEEKEND SWING BUILDER)
-  // =========================================================================
-  function findWeekendSwings(ev) {
-    if (!ev || !TRACK_COORDS[ev.track]) return [];
-    const baseC = TRACK_COORDS[ev.track];
-    const minIso = addDaysISO(ev.startIso, -1);
-    const maxIso = addDaysISO(ev.endIso, 2);
-    const candidates = [];
-    for (let i = 0; i < EVENTS.length; i++) {
-      const other = EVENTS[i];
-      if (other.track === ev.track || !TRACK_COORDS[other.track]) continue;
-      if (other.startIso < minIso || other.startIso > maxIso) continue;
-      if (other.startIso >= ev.startIso && other.startIso <= ev.endIso) continue; // skip same-night conflict
-      const oc = TRACK_COORDS[other.track];
-      const mi = Math.round(haversineMi(baseC[0], baseC[1], oc[0], oc[1]) * 1.18);
-      if (mi <= 175) candidates.push({ ev: other, mi });
-    }
-    candidates.sort((a, b) => a.mi - b.mi || a.ev.startIso.localeCompare(b.ev.startIso));
-    return candidates.slice(0, 5);
-  }
-
   function openDetailSheet(ev, trackName) {
     activeDetailEvent = ev || null;
     activeDetailTrack = trackName || (ev ? ev.track : "");
@@ -3141,28 +2443,15 @@
 
     const dist = getTrackDist(sample[3]);
     const loc = sample[5] === "TBA" ? "Location TBA" : `${sample[4]}, ${sample[5]}`;
-    const c = TRACK_COORDS[sample[3]];
-    const hasCoords = Boolean(c);
+    const hasCoords = Boolean(TRACK_COORDS[sample[3]]);
     const isFav = favTracks.has(sample[3]);
-
-    // Build Grounded Track Quick-Facts (+ optional trackInfo fields from races.json)
-    const info = TRACK_INFO[sample[3]] || {};
-    const trackStreams = [...new Set(trackRawIds.map(i => RACES[i][9]).filter(Boolean))];
-    const topTrackPurse = Math.max(0, ...trackRawIds.map(i => extractPurse(RACES[i][10])));
-    const facts = [
-      { lbl: "Surface", val: info.length ? `${sample[8]} • ${info.length}` : sample[8] },
-      { lbl: "2027 Schedule", val: `${trackRawIds.length} night${trackRawIds.length !== 1 ? "s" : ""}` },
-      { lbl: "Streaming", val: trackStreams.length ? trackStreams.slice(0, 2).join(" / ") : "Track / Local" },
-      { lbl: topTrackPurse >= 1000 ? "Top Purse" : "Camping", val: topTrackPurse >= 1000 ? formatPurseShort(topTrackPurse) + " win" : (info.camping || "Check venue") }
-    ];
-    $("ds-facts").innerHTML = facts.map(f => `<div class="fact-box"><span>${esc(f.lbl)}</span><strong>${esc(f.val)}</strong></div>`).join("");
 
     if (ev) {
       $("ds-title").textContent = ev.title;
       $("ds-sub").textContent = `${ev.dateLabel}${ev.nights > 1 ? " (" + ev.nights + " Nights)" : ""} • ${ev.track} (${loc})${dist !== null ? " • " + dist + " mi" : ""}`;
       $("ds-badges").innerHTML = `
         <span class="rtag" style="background:var(--surface-2);color:var(--text);">${esc(ev.series)}</span>
-        <span class="rtag" style="background:var(--surface-2);color:var(--accent);">${esc(ev.discipline)}</span>
+        <span class="rtag" style="background:var(--surface-2);color:#60a5fa;">${esc(ev.discipline)}</span>
         ${streamTagHtml(ev.broadcast)}
         ${ev.note ? `<span class="rtag t-crown">${esc(ev.note)}</span>` : ""}
       `;
@@ -3182,12 +2471,11 @@
         $("ds-nights-list").innerHTML = ev.indices.map(idx => {
           const r = RACES[idx];
           const on = picks.has(idx);
-          const rn = cleanNote(r[10]);
           return `
             <div class="mini-row ${on ? "selected" : ""}">
               <div style="min-width:0;flex:1;">
                 <div style="font-size:13px;font-weight:800;color:var(--text);">${esc(r[1])} — ${esc(r[2])}</div>
-                <div style="font-size:11.5px;color:var(--muted);">${esc(r[6])}${rn ? " • " + esc(rn) : ""}</div>
+                <div style="font-size:11.5px;color:var(--muted);">${esc(r[6])}${r[10] ? " • " + esc(r[10]) : ""}</div>
               </div>
               <button type="button" class="go-btn ${on ? "going" : ""}" style="padding:6px 10px;min-width:68px;font-size:11.5px;" data-night-go="${idx}">
                 ${on ? "✓ Going" : "+ Night"}
@@ -3199,28 +2487,6 @@
         $("ds-nights-section").style.display = "none";
       }
 
-      // Build a Weekend Swing (Nearby Next-Night Races)
-      const swings = findWeekendSwings(ev);
-      if (swings.length) {
-        $("ds-swing-section").style.display = "block";
-        $("ds-swing-list").innerHTML = swings.map(({ ev: se, mi }) => {
-          const on = se.indices.every(i => picks.has(i));
-          return `
-            <div class="mini-row ${on ? "selected" : ""}">
-              <div style="min-width:0;flex:1;cursor:pointer;" data-open-te="${se.indices.join(",")}">
-                <div style="font-size:13px;font-weight:800;color:var(--text);">${esc(se.dateLabel)} — ${esc(se.track)} <span style="color:var(--green-text);font-size:11.5px;">(~${mi} mi)</span></div>
-                <div style="font-size:11.5px;color:var(--muted);">${esc(se.title)} • ${esc(se.city)}, ${esc(se.state)}</div>
-              </div>
-              <button type="button" class="go-btn ${on ? "going" : ""}" style="padding:6px 10px;min-width:68px;font-size:11.5px;" data-te-go="${se.indices.join(",")}">
-                ${on ? "✓ Added" : "+ Swing"}
-              </button>
-            </div>
-          `;
-        }).join("");
-      } else {
-        $("ds-swing-section").style.display = "none";
-      }
-
       $("ds-note-section").style.display = "block";
       $("ds-note-text").value = pitNotes[noteKey(RACES[ev.indices[0]])] || "";
     } else {
@@ -3229,11 +2495,11 @@
       $("ds-badges").innerHTML = "";
       $("ds-go-btn").style.display = "none";
       $("ds-nights-section").style.display = "none";
-      $("ds-swing-section").style.display = "none";
       $("ds-note-section").style.display = "none";
     }
 
     const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${sample[3]} ${sample[4]} ${sample[5]}`)}`;
+    const c = TRACK_COORDS[sample[3]];
     const radarUrl = c ? `https://www.windy.com/?radar,${c[0]},${c[1]},9` : "";
     const nwsUrl = c ? `https://forecast.weather.gov/MapClick.php?lat=${c[0]}&lon=${c[1]}` : "";
     const mrpUrl = `https://www.myracepass.com/search/?q=${encodeURIComponent(sample[3])}`;
@@ -3242,10 +2508,9 @@
       ${hasCoords ? `<a class="qa-tile" href="${mapsUrl}" target="_blank" rel="noopener noreferrer">🗺️ Directions</a>` : ""}
       ${radarUrl ? `<a class="qa-tile" href="${radarUrl}" target="_blank" rel="noopener noreferrer">⛈️ Live Radar</a>` : ""}
       ${hasCoords ? `<button type="button" class="qa-tile ${isFav ? "starred" : ""}" id="ds-fav-btn">${isFav ? "⭐ Favorited" : "☆ Favorite Track"}</button>` : ""}
-      ${ev ? `<button type="button" class="qa-tile" id="ds-ics-btn">📅 +Calendar</button>` : ""}
-      ${nwsUrl ? `<a class="qa-tile" href="${nwsUrl}" target="_blank" rel="noopener noreferrer">🌤️ NWS Forecast</a>` : ""}
+      ${ev ? `<button type="button" class="qa-tile" id="ds-ics-btn">📅 +Calendar</button>` : `<a class="qa-tile" href="${nwsUrl}" target="_blank" rel="noopener noreferrer">🌤️ Forecast</a>`}
+      ${ev && nwsUrl ? `<a class="qa-tile" href="${nwsUrl}" target="_blank" rel="noopener noreferrer">🌤️ Forecast</a>` : ""}
       ${hasCoords ? `<a class="qa-tile" href="${mrpUrl}" target="_blank" rel="noopener noreferrer">🎟️ MyRacePass</a>` : ""}
-      ${info.website ? `<a class="qa-tile" href="${esc(info.website)}" target="_blank" rel="noopener noreferrer">🌐 Track Site</a>` : ""}
     `;
 
     const favBtn = $("ds-fav-btn");
@@ -3280,53 +2545,33 @@
     } else {
       $("ds-track-section").style.display = "none";
     }
-
     openSheet("detail-sheet");
-    loadTrackWeather(sample[3], c);
   }
   window.__openTrack = (name) => openDetailSheet(null, name);
 
   $("ds-go-btn").addEventListener("click", () => {
     if (!activeDetailEvent) return;
-    const prev = new Set(picks);
     const allOn = activeDetailEvent.indices.every(i => picks.has(i));
-    if (allOn) {
-      activeDetailEvent.indices.forEach(i => picks.delete(i));
-      savePicks(); render(); openDetailSheet(activeDetailEvent, activeDetailTrack);
-      showToast("Removed from My Trip", () => { picks = prev; savePicks(); render(); openDetailSheet(activeDetailEvent, activeDetailTrack); });
-    } else {
-      activeDetailEvent.indices.forEach(i => picks.add(i));
-      savePicks(); render(); openDetailSheet(activeDetailEvent, activeDetailTrack);
-      showToast("Added to My Trip!");
-    }
+    if (allOn) activeDetailEvent.indices.forEach(i => picks.delete(i));
+    else activeDetailEvent.indices.forEach(i => picks.add(i));
+    savePicks(); render(); openDetailSheet(activeDetailEvent, activeDetailTrack);
   });
 
   $("ds-nights-list").addEventListener("click", (e) => {
     const b = e.target.closest("[data-night-go]");
     if (!b) return;
     const idx = Number(b.dataset.nightGo);
-    const prev = new Set(picks);
-    if (picks.has(idx)) {
-      picks.delete(idx); savePicks(); render(); openDetailSheet(activeDetailEvent, activeDetailTrack);
-      showToast("Night removed", () => { picks = prev; savePicks(); render(); openDetailSheet(activeDetailEvent, activeDetailTrack); });
-    } else {
-      picks.add(idx); savePicks(); render(); openDetailSheet(activeDetailEvent, activeDetailTrack);
-    }
+    if (picks.has(idx)) picks.delete(idx); else picks.add(idx);
+    savePicks(); render(); openDetailSheet(activeDetailEvent, activeDetailTrack);
   });
 
-  function handleSubListClick(e) {
+  $("ds-track-list").addEventListener("click", (e) => {
     const g = e.target.closest("[data-te-go]");
     if (g) {
       const ids = g.dataset.teGo.split(",").map(Number);
-      const prev = new Set(picks);
       const allOn = ids.every(i => picks.has(i));
-      if (allOn) {
-        ids.forEach(i => picks.delete(i)); savePicks(); render(); openDetailSheet(activeDetailEvent, activeDetailTrack);
-        showToast("Removed from My Trip", () => { picks = prev; savePicks(); render(); openDetailSheet(activeDetailEvent, activeDetailTrack); });
-      } else {
-        ids.forEach(i => picks.add(i)); savePicks(); render(); openDetailSheet(activeDetailEvent, activeDetailTrack);
-        showToast("Added to My Trip!");
-      }
+      if (allOn) ids.forEach(i => picks.delete(i)); else ids.forEach(i => picks.add(i));
+      savePicks(); render(); openDetailSheet(activeDetailEvent, activeDetailTrack);
       return;
     }
     const op = e.target.closest("[data-open-te]");
@@ -3335,9 +2580,7 @@
       const te = buildEventGroups(ids)[0];
       if (te) openDetailSheet(te, te.track);
     }
-  }
-  $("ds-track-list").addEventListener("click", handleSubListClick);
-  $("ds-swing-list").addEventListener("click", handleSubListClick);
+  });
 
   document.querySelectorAll(".note-tag").forEach(btn => {
     btn.addEventListener("click", () => {
@@ -3361,25 +2604,10 @@
   });
 
   // =========================================================================
-  // INTERACTIVE U.S. MAP (ARCGIS DARK/LIGHT LEAFLET + OFFLINE CANVAS)
+  // INTERACTIVE U.S. MAP (ONLINE LEAFLET + OFFLINE CANVAS)
   // =========================================================================
-  let leafMap = null, leafBaseTile = null, leafRefTile = null, leafLayer = null, leafRouteLayer = null;
+  let leafMap = null, leafTileLayer = null, leafLayer = null, leafRouteLayer = null;
   let omapState = { scale: 1, tx: 0, ty: 0, dragging: false, lastX: 0, lastY: 0, moved: false, pins: [] };
-
-  function updateLeafletTiles() {
-    if (!leafMap) return;
-    if (leafBaseTile) leafMap.removeLayer(leafBaseTile);
-    if (leafRefTile) leafMap.removeLayer(leafRefTile);
-    const isLight = currentTheme === "light";
-    const base = isLight
-      ? "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Base/MapServer/tile/{z}/{y}/{x}"
-      : "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Base/MapServer/tile/{z}/{y}/{x}";
-    const ref = isLight
-      ? "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Light_Gray_Reference/MapServer/tile/{z}/{y}/{x}"
-      : "https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/World_Dark_Gray_Reference/MapServer/tile/{z}/{y}/{x}";
-    leafBaseTile = L.tileLayer(base, { attribution: "Tiles &copy; Esri", maxZoom: 16 }).addTo(leafMap);
-    leafRefTile = L.tileLayer(ref, { maxZoom: 16, opacity: 0.78 }).addTo(leafMap);
-  }
 
   function aggregateTracks(indices) {
     const map = new Map();
@@ -3423,15 +2651,18 @@
     const tracks = aggregateTracks(rawIndices);
     const useLeaflet = typeof window.L !== "undefined" && navigator.onLine;
     $("map-status").textContent = `${tracks.length} tracks${useLeaflet ? "" : " (Offline)"} — tap any pin`;
-    $("btn-map-route").style.borderColor = showMapRoute ? "var(--gold)" : "var(--border)";
-    $("btn-map-route").style.color = showMapRoute ? "var(--gold-text)" : "var(--text-2)";
+    $("btn-map-route").style.borderColor = showMapRoute ? "#f5b700" : "var(--border)";
+    $("btn-map-route").style.color = showMapRoute ? "var(--gold)" : "var(--text-2)";
 
     if (useLeaflet) {
       $("leaflet-map").style.display = "block";
       $("offline-map-wrap").style.display = "none";
       if (!leafMap) {
         leafMap = L.map("leaflet-map", { zoomControl: true }).setView([39.5, -96.5], 4);
-        updateLeafletTiles();
+        const style = currentTheme === "light" ? "light_all" : "dark_all";
+        leafTileLayer = L.tileLayer(`https://{s}.basemaps.cartocdn.com/${style}/{z}/{x}/{y}{r}.png`, {
+          attribution: "&copy; OpenStreetMap &copy; CARTO", subdomains: "abcd", maxZoom: 18
+        }).addTo(leafMap);
         leafLayer = L.layerGroup().addTo(leafMap);
         leafRouteLayer = L.layerGroup().addTo(leafMap);
       }
@@ -3449,15 +2680,15 @@
       tracks.forEach(tr => {
         const m = L.circleMarker(tr.coords, {
           radius: tr.hasPick ? 9 : (tr.hasCrown ? 8 : 6.5),
-          fillColor: pinColor(tr), color: "#080c14", weight: 2, fillOpacity: 0.94
+          fillColor: pinColor(tr), color: "#0b0f17", weight: 2, fillOpacity: 0.92
         });
         m.bindPopup(`
-          <div style="min-width:190px;font-family:system-ui,sans-serif;">
+          <div style="min-width:185px;font-family:system-ui,sans-serif;">
             <div style="font-weight:800;font-size:14px;color:#fff;">${favTracks.has(tr.name) ? "⭐ " : ""}${esc(tr.name)}</div>
             <div style="font-size:12px;color:#94a3b8;">${esc(tr.city)}, ${esc(tr.state)}${tr.dist !== null ? " • " + tr.dist + " mi" : ""}</div>
             <div style="font-size:12px;color:#fde68a;margin-top:4px;font-weight:700;">${tr.nights} matching night${tr.nights > 1 ? "s" : ""}</div>
             <div style="font-size:11.5px;color:#cbd5e1;">Next: ${esc(tr.firstRace[1])}</div>
-            <button type="button" class="popup-btn" onclick="window.__openTrack('${esc(tr.name).replace(/'/g, "\\'")}')">Open Track, Weather &amp; Radar</button>
+            <button type="button" class="popup-btn" onclick="window.__openTrack('${esc(tr.name).replace(/'/g, "\\'")}')">Open Track &amp; Radar</button>
           </div>
         `);
         m.addTo(leafLayer);
@@ -3494,7 +2725,7 @@
     cv.width = w * dpr; cv.height = h * dpr;
     const ctx = cv.getContext("2d");
     ctx.scale(dpr, dpr);
-    ctx.fillStyle = "#080c14"; ctx.fillRect(0, 0, w, h);
+    ctx.fillStyle = "#090d14"; ctx.fillRect(0, 0, w, h);
 
     ctx.beginPath();
     US_OUTLINE.forEach((pt, i) => { const [px, py] = projectUS(pt[0], pt[1], w, h); if (i === 0) ctx.moveTo(px, py); else ctx.lineTo(px, py); });
@@ -3511,7 +2742,7 @@
       const [px, py] = projectUS(tr.coords[0], tr.coords[1], w, h);
       const rad = tr.hasPick ? 7.5 : (tr.hasCrown ? 6.5 : 5);
       ctx.beginPath(); ctx.arc(px, py, rad, 0, Math.PI * 2);
-      ctx.fillStyle = pinColor(tr); ctx.fill(); ctx.strokeStyle = "#080c14"; ctx.lineWidth = 1.5; ctx.stroke();
+      ctx.fillStyle = pinColor(tr); ctx.fill(); ctx.strokeStyle = "#0b0f17"; ctx.lineWidth = 1.5; ctx.stroke();
       omapState._rendered.push({ px, py, tr });
     });
     if (userLoc) {
@@ -3655,8 +2886,7 @@
       const dtStart = r[0].replace(/-/g, ""), dtEnd = addDaysISO(r[0], 1).replace(/-/g, "");
       const loc = r[5] === "TBA" ? "Location TBA" : `${r[3]}, ${r[4]}, ${r[5]}`;
       const pNote = pitNotes[noteKey(r)] ? ` | Notes: ${pitNotes[noteKey(r)]}` : "";
-      const rn = cleanNote(r[10]);
-      const desc = `${r[6]} (${r[7]})${r[9] ? " | Watch: " + r[9] : ""}${rn ? " | " + rn : ""}${pNote} | ${getLiveSiteUrl()}`;
+      const desc = `${r[6]} (${r[7]})${r[9] ? " | Watch: " + r[9] : ""}${r[10] ? " | " + r[10] : ""}${pNote} | ${getLiveSiteUrl()}`;
       return [
         "BEGIN:VEVENT", `UID:americandirt-2027-${idx}@americandirtmedia.github.io`, `DTSTAMP:${nowStamp}`,
         `DTSTART;VALUE=DATE:${dtStart}`, `DTEND;VALUE=DATE:${dtEnd}`,
@@ -3679,7 +2909,7 @@
   });
 
   // =========================================================================
-  // SHARING & DUAL-THEME 4:5 / 9:16 PNG CARD GENERATOR
+  // SHARING & AUTO-GROUPED 4:5 / 9:16 PNG CARD GENERATOR
   // =========================================================================
   function buildShareText() {
     const activeSet = sharedPicks || picks;
@@ -3702,19 +2932,27 @@
     const base = getLiveSiteUrl() || CONFIG.siteUrl;
     const shareUrl = arr.length ? `${base}?picks=${arr.join(",")}` : base;
     const text = buildShareText();
-    copyTextSafe(text, "Caption copied for Facebook!");
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).catch(() => {});
     trackEvent("/event/share-fb", "Share FB");
     window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}&quote=${encodeURIComponent(text)}`, "_blank", "noopener,noreferrer");
   }
 
-  $("trip-btn-share").addEventListener("click", () => { $("sh-copy-box").style.display = "none"; openSheet("share-sheet"); });
+  $("trip-btn-share").addEventListener("click", () => openSheet("share-sheet"));
   $("sh-fb").addEventListener("click", () => { closeSheet("share-sheet"); shareToFacebook(); });
-  $("sh-buddy").addEventListener("click", () => {
+  $("sh-buddy").addEventListener("click", async () => {
     const arr = [...(sharedPicks || picks)].sort((a, b) => a - b);
     const base = getLiveSiteUrl() || CONFIG.siteUrl;
-    copyTextSafe(arr.length ? `${base}?picks=${arr.join(",")}` : base, "Buddy Link copied!");
+    const url = arr.length ? `${base}?picks=${arr.join(",")}` : base;
+    try { await navigator.clipboard.writeText(url); showToast("Buddy Link copied!"); }
+    catch (e) { window.prompt("Copy Buddy Link:", url); }
+    closeSheet("share-sheet");
   });
-  $("sh-text").addEventListener("click", () => copyTextSafe(buildShareText(), "Copied! Paste in Facebook comments"));
+  $("sh-text").addEventListener("click", async () => {
+    const text = buildShareText();
+    try { await navigator.clipboard.writeText(text); showToast("Copied! Paste in Facebook comments"); }
+    catch (e) { window.prompt("Copy your 2027 list:", text); }
+    closeSheet("share-sheet");
+  });
   $("sh-card").addEventListener("click", () => { closeSheet("share-sheet"); openCardSheet(); });
 
   function fitText(ctx, text, maxW) {
@@ -3729,13 +2967,12 @@
     ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath();
   }
 
-  function renderScheduleCanvas(ratio, theme) {
+  function renderScheduleCanvas(ratio) {
     const activeSet = sharedPicks || picks;
     const sortedIds = [...activeSet].sort((a, b) => a - b).filter(i => RACES[i]);
     const groupedPicks = buildEventGroups(sortedIds);
     const isPersonal = groupedPicks.length > 0;
     const isStory = ratio === "9:16";
-    const isCrimson = theme === "crimson";
 
     const crownDefaults = [
       { dateLabel:"May 28–30", title:"Bob Weikert Memorial", track:"Port Royal Speedway", city:"Port Royal", state:"PA", discipline:"410 Winged", note:"$100,000-to-win", nights:3 },
@@ -3758,17 +2995,8 @@
     const ctx = cv.getContext("2d");
 
     const bg = ctx.createLinearGradient(0, 0, W, H);
-    if (isCrimson) { bg.addColorStop(0, "#14090c"); bg.addColorStop(0.55, "#1f0f15"); bg.addColorStop(1, "#0d111a"); }
-    else { bg.addColorStop(0, "#080d18"); bg.addColorStop(1, "#141f36"); }
+    bg.addColorStop(0, "#0b101b"); bg.addColorStop(1, "#151e31");
     ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
-
-    ctx.save();
-    ctx.strokeStyle = isCrimson ? "rgba(220, 38, 38, 0.06)" : "rgba(245, 183, 0, 0.04)";
-    ctx.lineWidth = 18;
-    for (let sx = -H; sx < W + H; sx += 76) {
-      ctx.beginPath(); ctx.moveTo(sx, 0); ctx.lineTo(sx + H * 0.38, H); ctx.stroke();
-    }
-    ctx.restore();
 
     const bar = ctx.createLinearGradient(0, 0, W, 0);
     bar.addColorStop(0, "#dc2626"); bar.addColorStop(0.36, "#f5b700");
@@ -3777,8 +3005,8 @@
 
     const topPad = isStory ? 88 : 40;
     roundRect(ctx, 56, topPad, 455, 42, 21);
-    ctx.fillStyle = isCrimson ? "rgba(220, 38, 38, 0.24)" : "rgba(245, 183, 0, 0.16)"; ctx.fill();
-    ctx.strokeStyle = isCrimson ? "#ef4444" : "#f5b700"; ctx.lineWidth = 2; ctx.stroke();
+    ctx.fillStyle = "rgba(245, 183, 0, 0.16)"; ctx.fill();
+    ctx.strokeStyle = "#f5b700"; ctx.lineWidth = 2; ctx.stroke();
     ctx.fillStyle = "#f5b700"; ctx.font = "800 17px system-ui, -apple-system, sans-serif";
     ctx.fillText(isPersonal ? `${CONFIG.brandName} • MY 2027 TRIP` : `${CONFIG.brandName} • 2027 RACE GUIDE`, 80, topPad + 27);
 
@@ -3798,7 +3026,7 @@
       const kx = 56 + i * 330;
       roundRect(ctx, kx, kpiY, 308, 84, 12);
       ctx.fillStyle = "rgba(255,255,255,0.05)"; ctx.fill();
-      ctx.strokeStyle = isCrimson ? "#4b232d" : "#28344d"; ctx.lineWidth = 2; ctx.stroke();
+      ctx.strokeStyle = "#28344d"; ctx.lineWidth = 2; ctx.stroke();
       ctx.fillStyle = i === 0 ? "#f87171" : (i === 1 ? "#f5b700" : "#34d399");
       ctx.font = "800 35px system-ui, -apple-system, sans-serif";
       ctx.fillText(k[0], kx + 20, kpiY + 44);
@@ -3813,14 +3041,18 @@
 
     visible.forEach(ev => {
       roundRect(ctx, 56, y, W - 112, rowH - 10, 12);
-      ctx.fillStyle = isCrimson ? "#1a1117" : "#11192b"; ctx.fill();
-      ctx.strokeStyle = isCrimson ? "#43222b" : "#26334d"; ctx.lineWidth = 2; ctx.stroke();
+      ctx.fillStyle = "#121a2a"; ctx.fill();
+      ctx.strokeStyle = "#26334d"; ctx.lineWidth = 2; ctx.stroke();
 
-      ctx.fillStyle = discHex(ev.discipline);
-      ctx.fillRect(56, y + 10, 8, rowH - 30);
+      let stripe = "#3b82f6";
+      if (ev.discipline.includes("Pavement")) stripe = "#f97316";
+      else if (ev.discipline === "410 Non-Wing") stripe = "#ef4444";
+      else if (ev.discipline === "360 / 305") stripe = "#06b6d4";
+      else if (ev.discipline.includes("/")) stripe = "#f5b700";
+      ctx.fillStyle = stripe; ctx.fillRect(56, y + 10, 8, rowH - 30);
 
       roundRect(ctx, 80, y + 14, 168, rowH - 38, 8);
-      ctx.fillStyle = isCrimson ? "#2a161d" : "#1c263b"; ctx.fill();
+      ctx.fillStyle = "#1c263b"; ctx.fill();
       ctx.fillStyle = "#f5b700"; ctx.font = "800 21px system-ui, -apple-system, sans-serif";
       ctx.fillText(fitText(ctx, ev.dateLabel, 148), 94, y + (rowH - 10) / 2 + 7);
 
@@ -3849,8 +3081,8 @@
     const footerH = CONFIG.sponsor.active && CONFIG.sponsor.cardCredit ? 146 : 118;
     const footerY = H - footerH - (isStory ? 90 : 32);
     roundRect(ctx, 56, footerY, W - 112, footerH, 14);
-    ctx.fillStyle = "rgba(220, 38, 38, 0.16)"; ctx.fill();
-    ctx.strokeStyle = "rgba(245, 183, 0, 0.65)"; ctx.lineWidth = 2; ctx.stroke();
+    ctx.fillStyle = "rgba(220, 38, 38, 0.14)"; ctx.fill();
+    ctx.strokeStyle = "rgba(245, 183, 0, 0.6)"; ctx.lineWidth = 2; ctx.stroke();
 
     const domain = getCleanDomain();
     ctx.textAlign = "center";
@@ -3878,15 +3110,13 @@
   }
 
   function openCardSheet() {
-    renderScheduleCanvas(cardRatio, cardTheme);
+    renderScheduleCanvas(cardRatio);
     openSheet("card-sheet");
     trackEvent("/event/generate-card", `Card ${cardRatio}`);
   }
   $("trip-btn-card").addEventListener("click", openCardSheet);
-  $("ratio-45").addEventListener("click", () => { cardRatio = "4:5"; $("ratio-45").classList.add("active"); $("ratio-916").classList.remove("active"); renderScheduleCanvas(cardRatio, cardTheme); });
-  $("ratio-916").addEventListener("click", () => { cardRatio = "9:16"; $("ratio-916").classList.add("active"); $("ratio-45").classList.remove("active"); renderScheduleCanvas(cardRatio, cardTheme); });
-  $("theme-gold").addEventListener("click", () => { cardTheme = "gold"; $("theme-gold").classList.add("active"); $("theme-crimson").classList.remove("active"); renderScheduleCanvas(cardRatio, cardTheme); });
-  $("theme-crimson").addEventListener("click", () => { cardTheme = "crimson"; $("theme-crimson").classList.add("active"); $("theme-gold").classList.remove("active"); renderScheduleCanvas(cardRatio, cardTheme); });
+  $("ratio-45").addEventListener("click", () => { cardRatio = "4:5"; $("ratio-45").classList.add("active"); $("ratio-916").classList.remove("active"); renderScheduleCanvas("4:5"); });
+  $("ratio-916").addEventListener("click", () => { cardRatio = "9:16"; $("ratio-916").classList.add("active"); $("ratio-45").classList.remove("active"); renderScheduleCanvas("9:16"); });
 
   $("btn-share-card").addEventListener("click", async () => {
     if (!lastCardDataUrl) return;
@@ -3897,7 +3127,9 @@
         await navigator.share({ files: [file], title: "American Dirt — 2027 Sprint Cars", text: buildShareText() });
         return;
       }
-    } catch (err) { if (err && err.name === "AbortError") return; }
+    } catch (err) {
+      if (err && err.name === "AbortError") return;
+    }
     shareToFacebook();
   });
 
@@ -3909,14 +3141,18 @@
   $("btn-map-filters").addEventListener("click", () => openSheet("filter-sheet"));
   $("btn-apply-filters").addEventListener("click", () => closeSheet("filter-sheet"));
 
-  $("q-clear").addEventListener("click", () => { $("q").value = ""; pageLimit = 80; render(); $("q").focus(); });
+  // Silent desktop keyboard "/" search focus without cluttering mobile placeholder
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "/" && document.activeElement.tagName !== "INPUT" && document.activeElement.tagName !== "TEXTAREA") {
+      e.preventDefault();
+      if (currentTab !== "races") switchTab("races");
+      $("q").focus();
+    }
+  });
 
   ["q", "f-state", "f-series", "f-disc", "f-stream", "f-radius", "f-sort"].forEach(id => {
     $(id).addEventListener("input", () => { pageLimit = 80; render(); });
-    $(id).addEventListener("change", () => {
-      if (id === "f-radius" && userLoc) { userLoc.radius = $("f-radius").value; saveHomeLoc(); }
-      pageLimit = 80; render();
-    });
+    $(id).addEventListener("change", () => { pageLimit = 80; render(); });
   });
   $("chk-past").addEventListener("change", (e) => { showPast = e.target.checked; pageLimit = 80; render(); });
 
@@ -3924,8 +3160,7 @@
     const p = e.target.closest(".mpill");
     if (!p) return;
     activeMonth = p.dataset.mo;
-    if (activeMonth) calMonth = activeMonth;
-    selectedCalDay = "";
+    if (activeMonth) { calMonth = Number(activeMonth); calSelectedIso = ""; }
     pageLimit = 80;
     render();
   });
@@ -3933,14 +3168,16 @@
   $("qc-favs").addEventListener("click", () => { onlyFavs = !onlyFavs; pageLimit = 80; render(); });
   $("qc-weekend").addEventListener("click", () => { onlyWeekend = !onlyWeekend; pageLimit = 80; render(); });
   $("qc-crown").addEventListener("click", () => { onlyCrown = !onlyCrown; pageLimit = 80; render(); });
-  $("qc-money").addEventListener("click", () => { onlyMoney = !onlyMoney; pageLimit = 80; render(); });
+  $("qc-10k").addEventListener("click", () => { only10k = !only10k; pageLimit = 80; render(); });
   $("qc-notes").addEventListener("click", () => { onlyNotes = !onlyNotes; pageLimit = 80; render(); });
 
   function resetAllFilters() {
     $("q").value = ""; $("f-state").value = ""; $("f-series").value = "";
     $("f-disc").value = ""; $("f-stream").value = ""; $("f-radius").value = ""; $("f-sort").value = "date";
     $("chk-past").checked = false;
-    activeMonth = ""; onlyCrown = false; onlyWeekend = false; onlyFavs = false; onlyMoney = false; onlyNotes = false; showPast = false;
+    prefClasses.clear();
+    savePrefs();
+    activeMonth = ""; onlyCrown = false; only10k = false; onlyWeekend = false; onlyFavs = false; onlyNotes = false; showPast = false;
     pageLimit = 80;
     render();
   }
@@ -3950,18 +3187,19 @@
   $("btn-show-all").addEventListener("click", () => { pageLimit = 9999; render(); });
 
   $("btn-clear-picks").addEventListener("click", () => {
-    const prev = new Set(picks);
-    picks.clear(); routeExcluded.clear(); savePicks(); render();
-    showToast("Cleared all picks", () => { picks = prev; savePicks(); render(); showToast("Restored all picks"); });
+    picks.clear(); routeExcluded.clear(); savePicks(); render(); showToast("Cleared all picks");
   });
 
+  // Buddy Link Actions
   $("btn-save-shared").addEventListener("click", () => {
     if (sharedPicks) {
       sharedPicks.forEach(i => picks.add(i));
-      savePicks(); sharedPicks = null;
+      savePicks();
+      sharedPicks = null;
       $("shared-banner").classList.remove("show");
       try { window.history.replaceState({}, "", window.location.pathname); } catch (e) {}
-      render(); switchTab("trip");
+      render();
+      switchTab("trip");
       showToast("Saved friend's lineup to My Trip!");
     }
   });
@@ -3972,6 +3210,7 @@
     render();
   });
 
+  // Submit Missing Date
   function openSubmit() {
     closeSheet("menu-sheet");
     if (CONFIG.submitFormUrl) window.open(CONFIG.submitFormUrl, "_blank", "noopener,noreferrer");
@@ -3987,8 +3226,9 @@
     window.location.href = `mailto:${CONFIG.contactEmail}?subject=${encodeURIComponent("2027 Schedule: " + ($("sub-track").value.trim() || "New Date"))}&body=${encodeURIComponent(buildSubText())}`;
     closeSheet("submit-sheet");
   });
-  $("btn-send-fb").addEventListener("click", () => {
-    copyTextSafe(buildSubText(), "Copied! Paste in American Dirt FB message");
+  $("btn-send-fb").addEventListener("click", async () => {
+    try { await navigator.clipboard.writeText(buildSubText()); } catch (e) {}
+    showToast("Copied! Paste in American Dirt FB message");
     window.open(CONFIG.fbUrl, "_blank", "noopener,noreferrer");
     closeSheet("submit-sheet");
   });
@@ -4009,10 +3249,14 @@
 
   let deferredPrompt = null;
   window.addEventListener("beforeinstallprompt", (e) => {
-    e.preventDefault(); deferredPrompt = e;
+    e.preventDefault();
+    deferredPrompt = e;
     if (!isStandalone) $("btn-install").style.display = "inline-flex";
   });
-  window.addEventListener("appinstalled", () => { deferredPrompt = null; $("btn-install").style.display = "none"; });
+  window.addEventListener("appinstalled", () => {
+    deferredPrompt = null;
+    $("btn-install").style.display = "none";
+  });
 
   async function triggerInstall() {
     closeSheet("menu-sheet");
@@ -4039,36 +3283,22 @@
   $("m-install").addEventListener("click", triggerInstall);
 
   // =========================================================================
-  // BOOTSTRAP
+  // BOOTSTRAP: LOAD races.json
   // =========================================================================
   async function boot() {
     applyTheme(currentTheme);
     try {
-      let payload = window.__INLINE_DATA__ || null;
-      if (!payload) {
-        const res = await fetch("./races.json", { cache: "no-cache" });
-        if (!res.ok) throw new Error("HTTP " + res.status);
-        payload = await res.json();
-      }
+      const res = await fetch("./races.json", { cache: "no-cache" });
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      const payload = await res.json();
       RACES = Array.isArray(payload.races) ? payload.races : [];
       TRACK_COORDS = payload.trackCoords || {};
-      TRACK_INFO = payload.trackInfo || {};
-      ANNOUNCEMENTS = Array.isArray(payload.announcements) ? payload.announcements : [];
       DATA_UPDATED = payload.updated || "";
       picks = new Set([...picks].filter(i => i >= 0 && i < RACES.length));
       EVENTS = buildEventGroups(RACES.map((_, i) => i));
 
-      // Restore saved home location UI
-      if (userLoc) {
-        if (userLoc.zip) $("zip-input").value = userLoc.zip;
-        if (userLoc.radius) $("f-radius").value = userLoc.radius;
-        $("nb-status").textContent = `Saved: ${userLoc.label}`;
-      }
-
-      let initialTab = "races";
       try {
-        const params = new URLSearchParams(window.location.search);
-        const p = params.get("picks");
+        const p = new URLSearchParams(window.location.search).get("picks");
         if (p) {
           const ids = p.split(",").map(Number).filter(n => Number.isInteger(n) && n >= 0 && n < RACES.length);
           if (ids.length) {
@@ -4077,25 +3307,26 @@
             $("shared-banner").classList.add("show");
           }
         }
-        const t = params.get("tab");
-        if (t && ["races", "map", "tracks", "trip"].includes(t)) initialTab = t;
       } catch (e) {}
 
       const states = [...new Set(RACES.map(r => r[5]).filter(s => s && s !== "TBA"))].sort();
       states.forEach(st => {
-        const opt1 = document.createElement("option"); opt1.value = st; opt1.textContent = st;
-        $("f-state").appendChild(opt1);
-        const opt2 = document.createElement("option"); opt2.value = st; opt2.textContent = st;
-        $("t-state").appendChild(opt2);
+        const opt = document.createElement("option"); opt.value = st; opt.textContent = st;
+        $("f-state").appendChild(opt);
       });
 
       if (DATA_UPDATED) {
-        $("menu-version").textContent = `${RACES.length} Confirmed Nights • Updated ${DATA_UPDATED} • App v9`;
+        $("menu-version").textContent = `${RACES.length} Confirmed Nights • Updated ${DATA_UPDATED} • App v8`;
       }
-      renderAnnouncements();
-      syncOnboardUI();
+
+      if (homeZip && homeZip.length === 5) {
+        $("zip-input").value = homeZip;
+        lookupZip(homeZip, false);
+      }
+
+      syncSetupUI();
+      updateWeekendStrip();
       render();
-      if (initialTab !== "races") switchTab(initialTab);
     } catch (err) {
       $("feed").innerHTML = `<div class="empty"><strong>Could not load <code>races.json</code>.</strong><br>Upload all 8 files from the ZIP to your GitHub Pages repository.</div>`;
       $("results-label").textContent = "Schedule not loaded";
