@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="dark">
 <title>American Dirt | 2027 Sprint Cars</title>
 <meta name="description" content="All 529 confirmed 2027 U.S. sprint car race nights across 134 tracks & 35 states. Simple, offline-ready app with interactive track map, GPS mileage, live radar, pit notes, road-trip routes & Facebook cards.">
@@ -22,7 +22,7 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="American Dirt">
-<link rel="manifest" href="manifest.json?v=5">
+<link rel="manifest" href="manifest.json?v=6">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
@@ -45,11 +45,11 @@
     --c-pave: #f97316;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-  html, body { height: 100%; background: var(--bg); color: var(--text); }
+  html, body { min-height: 100%; background: var(--bg); color: var(--text); }
   body {
     font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     line-height: 1.4;
-    padding-bottom: calc(74px + env(safe-area-inset-bottom, 0px));
+    padding-bottom: 36px;
   }
 
   /* Slim Sticky Top App Bar */
@@ -434,7 +434,7 @@
   .leg-dot { width: 9px; height: 9px; border-radius: 50%; display: inline-block; margin-right: 4px; vertical-align: middle; }
   #leaflet-map {
     width: 100%;
-    height: calc(100vh - 220px);
+    height: calc(100vh - 240px);
     min-height: 360px;
     background: #090d14;
     z-index: 1;
@@ -443,7 +443,7 @@
     display: none;
     position: relative;
     width: 100%;
-    height: calc(100vh - 220px);
+    height: calc(100vh - 240px);
     min-height: 360px;
     background: #090d14;
   }
@@ -556,63 +556,78 @@
   .cd-num { display: block; font-size: 20px; font-weight: 900; color: var(--gold); font-variant-numeric: tabular-nums; }
   .cd-lbl { font-size: 10px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
 
-  /* Native 4-Tab Bottom Navigation Bar */
-  .bottom-nav {
-    position: fixed;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    z-index: 950;
-    background: #0f1624;
-    border-top: 1px solid var(--border);
-    padding: 6px 8px calc(8px + env(safe-area-inset-bottom, 0px));
-    -webkit-transform: translateZ(0);
-    transform: translateZ(0);
+  /* Top 4-Tab Navigation Bar (Always visible under header — never hidden by Android bottom bars) */
+  .top-nav {
+    border-top: 1px solid rgba(38, 51, 77, 0.7);
+    background: #0c121e;
+    padding: 6px 10px;
   }
-  .bottom-nav-inner {
-    max-width: 640px;
+  .top-nav-inner {
+    max-width: 1060px;
     margin: 0 auto;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 4px;
+    gap: 6px;
   }
   .nav-tab {
     appearance: none;
-    position: relative;
-    background: transparent;
-    border: none;
-    color: var(--muted);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: #cbd5e1;
     font-family: inherit;
-    padding: 6px 4px;
+    padding: 9px 6px;
     border-radius: 10px;
     display: flex;
-    flex-direction: column;
     align-items: center;
-    gap: 2px;
+    justify-content: center;
+    gap: 6px;
     cursor: pointer;
+    white-space: nowrap;
   }
-  .nav-tab .nico { font-size: 19px; line-height: 1.1; }
-  .nav-tab .nlbl { font-size: 11px; font-weight: 800; }
+  .nav-tab .nico { font-size: 15px; line-height: 1; }
+  .nav-tab .nlbl { font-size: 12.5px; font-weight: 800; }
   .nav-tab.active {
-    color: var(--gold);
-    background: rgba(245, 183, 0, 0.12);
+    color: #111827;
+    background: var(--gold);
+    border-color: var(--gold);
   }
   .nav-badge {
-    position: absolute;
-    top: 2px;
-    right: calc(50% - 22px);
     background: var(--green);
     color: #052e16;
-    font-size: 10px;
+    font-size: 10.5px;
     font-weight: 900;
-    min-width: 18px;
-    height: 18px;
-    line-height: 18px;
+    min-width: 19px;
+    height: 19px;
+    line-height: 19px;
     padding: 0 5px;
     border-radius: 999px;
     display: none;
+    text-align: center;
   }
   .nav-badge.show { display: inline-block; }
+  .nav-tab.active .nav-badge {
+    background: #111827;
+    color: var(--gold);
+  }
+
+  /* In-Flow Quick Trip Bar (Appears cleanly above races when picks > 0) */
+  .quick-trip-bar {
+    display: none;
+    background: linear-gradient(95deg, rgba(16, 185, 129, 0.16) 0%, rgba(19, 25, 38, 0.98) 100%);
+    border: 1px solid rgba(16, 185, 129, 0.5);
+    border-radius: 11px;
+    padding: 9px 12px;
+    margin-bottom: 10px;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  .quick-trip-bar.show { display: flex; }
+  @media (max-width: 440px) {
+    .nav-tab { padding: 8px 4px; gap: 4px; }
+    .nav-tab .nlbl { font-size: 11.5px; }
+  }
 
   /* Buttons & Inputs */
   .btn {
@@ -845,7 +860,7 @@
   }
   .toast {
     position: fixed;
-    top: 64px;
+    top: 112px;
     left: 50%;
     transform: translateX(-50%);
     background: var(--green);
@@ -887,6 +902,23 @@
       </a>
     </div>
   </div>
+  <nav class="top-nav" aria-label="Main navigation">
+    <div class="top-nav-inner">
+      <button type="button" class="nav-tab active" data-tab="races">
+        <span class="nico">🏁</span><span class="nlbl">Races</span>
+      </button>
+      <button type="button" class="nav-tab" data-tab="map">
+        <span class="nico">🗺️</span><span class="nlbl">Map</span>
+      </button>
+      <button type="button" class="nav-tab" data-tab="trip">
+        <span class="nico">✅</span><span class="nlbl">My Trip</span>
+        <span class="nav-badge" id="nav-trip-badge">0</span>
+      </button>
+      <button type="button" class="nav-tab" data-tab="more">
+        <span class="nico">⋯</span><span class="nlbl">More</span>
+      </button>
+    </div>
+  </nav>
 </header>
 
 <div class="toast" id="toast"></div>
@@ -915,6 +947,15 @@
       <button type="button" class="qchip" id="qc-crown">🏆 Crown Jewels</button>
       <button type="button" class="qchip" id="qc-notes">📝 My Notes</button>
       <button type="button" class="qchip" id="qc-reset" style="display:none;color:#f87171;border-color:rgba(248,113,113,0.45);">✕ Clear</button>
+    </div>
+
+    <div class="quick-trip-bar" id="quick-trip-bar">
+      <span id="qtb-text" style="font-size:12.5px;font-weight:800;color:#6ee7b7;">0 races on My Trip</span>
+      <div style="display:flex;gap:6px;flex-wrap:wrap;">
+        <button type="button" class="btn btn-gold" style="padding:6px 10px;font-size:12px;" id="qtb-card">🎨 FB Card</button>
+        <button type="button" class="btn btn-fb" style="padding:6px 10px;font-size:12px;" id="qtb-share">Share</button>
+        <button type="button" class="btn btn-ghost" style="padding:6px 10px;font-size:12px;" id="qtb-open">My Trip →</button>
+      </div>
     </div>
 
     <div class="next-strip" id="next-strip">
@@ -1046,7 +1087,7 @@
 
       <!-- Coverage Notes -->
       <div class="more-card">
-        <h3>2027 Schedule Notes</h3>
+        <h3>2027 Schedule Notes <span style="font-size:11px;color:var(--gold);font-weight:800;">(App v6)</span></h3>
         <p style="margin-bottom:0;" id="more-notes-text">
           Includes <strong>529 confirmed 2027 U.S. race nights</strong> (500 dirt, 29 pavement) across <strong>134 tracks &amp; 35 states</strong>. WRG placed the ASCS National Tour on hiatus for 2027 (Dec 9, 2026); venue-hosted 360 crown jewels remain listed pending sanction updates. All Star Circuit of Champions pivoted to an 8-race Ohio Sprint Speedweek.
         </p>
@@ -1055,28 +1096,7 @@
   </section>
 </main>
 
-<!-- Native 4-Tab Bottom Navigation Bar -->
-<nav class="bottom-nav" aria-label="Main navigation">
-  <div class="bottom-nav-inner">
-    <button type="button" class="nav-tab active" data-tab="races">
-      <span class="nico">🏁</span>
-      <span class="nlbl">Races</span>
-    </button>
-    <button type="button" class="nav-tab" data-tab="map">
-      <span class="nico">🗺️</span>
-      <span class="nlbl">Map</span>
-    </button>
-    <button type="button" class="nav-tab" data-tab="trip">
-      <span class="nico">✅</span>
-      <span class="nlbl">My Trip</span>
-      <span class="nav-badge" id="nav-trip-badge">0</span>
-    </button>
-    <button type="button" class="nav-tab" data-tab="more">
-      <span class="nico">⋯</span>
-      <span class="nlbl">More</span>
-    </button>
-  </div>
-</nav>
+
 
 <!-- ==================== FILTERS SHEET ==================== -->
 <div class="sheet-backdrop" id="filter-sheet">
@@ -1865,10 +1885,15 @@
     $("qc-notes").classList.toggle("active-gold", onlyNotes);
     $("qc-reset").style.display = totalActive > 0 ? "inline-block" : "none";
 
-    // Bottom nav My Trip badge
+    // Top nav My Trip badge & in-flow Quick Trip Bar
     const badge = $("nav-trip-badge");
     badge.textContent = String(picks.size);
     badge.classList.toggle("show", picks.size > 0);
+    const qtb = $("quick-trip-bar");
+    if (qtb) {
+      qtb.classList.toggle("show", picks.size > 0);
+      $("qtb-text").textContent = `✓ ${picks.size} race${picks.size !== 1 ? "s" : ""} on My Trip`;
+    }
 
     // Summary line
     $("results-label").textContent = wknd
@@ -2595,6 +2620,9 @@
     trackEvent("/event/generate-card", `Card ${cardRatio}`);
   }
   $("trip-btn-card").addEventListener("click", openCardSheet);
+  $("qtb-card").addEventListener("click", openCardSheet);
+  $("qtb-share").addEventListener("click", () => openSheet("share-sheet"));
+  $("qtb-open").addEventListener("click", () => switchTab("trip"));
   $("ratio-45").addEventListener("click", () => { cardRatio = "4:5"; $("ratio-45").classList.add("active"); $("ratio-916").classList.remove("active"); renderScheduleCanvas("4:5"); });
   $("ratio-916").addEventListener("click", () => { cardRatio = "9:16"; $("ratio-916").classList.add("active"); $("ratio-45").classList.remove("active"); renderScheduleCanvas("9:16"); });
 

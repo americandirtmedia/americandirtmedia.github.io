@@ -1,10 +1,10 @@
-const CACHE_NAME = 'american-dirt-2027-v5';
+const CACHE_NAME = 'american-dirt-2027-v6';
 const CORE_ASSETS = [
   './',
   './index.html',
   './races.json',
   './manifest.json',
-  './manifest.json?v=5',
+  './manifest.json?v=6',
   './logo.png',
   './icon-192.png',
   './icon-512.png',
