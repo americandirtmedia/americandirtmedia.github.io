@@ -1,12 +1,11 @@
 {
-  "id": "/",
+  "id": "/?v=4",
   "name": "American Dirt \u2014 2027 U.S. Sprint Car Race Finder",
   "short_name": "American Dirt",
-  "description": "All 529 confirmed 2027 U.S. sprint car race nights across 35 states. Filter by distance, streaming, or Crown Jewels, export to Calendar, and build 4:5 & 9:16 Facebook cards. Works offline at the track.",
+  "description": "All 529 confirmed 2027 U.S. sprint car race nights, interactive U.S. track map, GPS mileage, live weather radar, pit notes, road-trip route builder, and 4:5/9:16 Facebook cards. Works offline at the track.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "any",
   "background_color": "#0b0f17",
   "theme_color": "#0b0f17",
   "categories": [

@@ -1,8 +1,11 @@
-const CACHE_NAME = 'american-dirt-2027-v3';
+const CACHE_NAME = 'american-dirt-2027-v4';
 const CORE_ASSETS = [
   './',
   './index.html',
+  './races.json',
   './manifest.json',
+  './manifest.json?v=4',
+  './logo.png',
   './icon-192.png',
   './icon-512.png',
   './og-banner-1200x630.png'
@@ -33,20 +36,31 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  const isHtml = req.mode === 'navigate' || url.pathname.endsWith('/') || url.pathname.endsWith('/index.html') || url.pathname.endsWith('/manifest.json');
+  const isDynamicCore =
+    req.mode === 'navigate' ||
+    url.pathname.endsWith('/') ||
+    url.pathname.endsWith('/index.html') ||
+    url.pathname.endsWith('/races.json') ||
+    url.pathname.endsWith('/manifest.json');
 
-  if (isHtml) {
+  if (isDynamicCore) {
     event.respondWith(
       fetch(req, { cache: 'no-cache' })
         .then((res) => {
           if (res && res.ok) {
             const copy = res.clone();
-            const key = url.pathname.endsWith('/manifest.json') ? './manifest.json' : './index.html';
+            let key = './index.html';
+            if (url.pathname.endsWith('/races.json')) key = './races.json';
+            else if (url.pathname.endsWith('/manifest.json')) key = './manifest.json';
             caches.open(CACHE_NAME).then((cache) => cache.put(key, copy));
           }
           return res;
         })
-        .catch(() => caches.match(req).then((cached) => cached || caches.match('./index.html') || caches.match('./')))
+        .catch(() => {
+          if (url.pathname.endsWith('/races.json')) return caches.match('./races.json');
+          if (url.pathname.endsWith('/manifest.json')) return caches.match('./manifest.json');
+          return caches.match('./index.html').then((cached) => cached || caches.match('./'));
+        })
     );
     return;
   }
