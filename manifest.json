@@ -1,17 +1,43 @@
 {
-  "id": "/?v=7",
-  "name": "American Dirt \u2014 2027 Sprint Cars",
+  "id": "/?v=8",
+  "name": "American Dirt — 2027 Sprint Cars",
   "short_name": "American Dirt",
-  "description": "All 529 confirmed 2027 U.S. sprint car nights grouped cleanly across 134 tracks & 35 states. Interactive map, GPS mileage, favorite tracks, weather radar, pit notes, road-trip routes & Facebook cards. Works offline.",
+  "description": "All 529 confirmed 2027 U.S. sprint car nights grouped cleanly across 134 tracks & 35 states. Interactive map, track directory, live weather, GPS mileage, favorite tracks, pit notes, road-trip routes & Facebook cards. Works offline.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0b0f17",
-  "theme_color": "#0b0f17",
+  "background_color": "#080c14",
+  "theme_color": "#080c14",
   "categories": [
     "sports",
     "entertainment",
     "utilities"
+  ],
+  "shortcuts": [
+    {
+      "name": "Browse 2027 Races",
+      "short_name": "Races",
+      "url": "./?tab=races",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Interactive Track Map",
+      "short_name": "Map",
+      "url": "./?tab=map",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "134 U.S. Tracks Directory",
+      "short_name": "Tracks",
+      "url": "./?tab=tracks",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "My 2027 Trip & Checklist",
+      "short_name": "My Trip",
+      "url": "./?tab=trip",
+      "icons": [{ "src": "icon-192.png", "sizes": "192x192" }]
+    }
   ],
   "icons": [
     {
