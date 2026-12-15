@@ -1,4 +1,4 @@
-const CACHE_NAME = 'american-dirt-2027-v1';
+const CACHE_NAME = 'american-dirt-2027-v2';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -7,7 +7,6 @@ const CORE_ASSETS = [
   './icon-512.png'
 ];
 
-// Cache core files immediately on install
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
@@ -16,7 +15,6 @@ self.addEventListener('install', (event) => {
   );
 });
 
-// Clean up any old caches and take control immediately
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys()
@@ -27,8 +25,6 @@ self.addEventListener('activate', (event) => {
   );
 });
 
-// Network-first for HTML (so winter schedule updates load immediately when online),
-// with automatic offline cache fallback for zero-signal racetracks.
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
@@ -36,24 +32,24 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  const isHtml = req.mode === 'navigate' || url.pathname.endsWith('/') || url.pathname.endsWith('/index.html');
+  const isHtml = req.mode === 'navigate' || url.pathname.endsWith('/') || url.pathname.endsWith('/index.html') || url.pathname.endsWith('/manifest.json');
 
   if (isHtml) {
     event.respondWith(
-      fetch(req)
+      fetch(req, { cache: 'no-cache' })
         .then((res) => {
           if (res && res.ok) {
             const copy = res.clone();
-            caches.open(CACHE_NAME).then((cache) => cache.put('./index.html', copy));
+            const key = url.pathname.endsWith('/manifest.json') ? './manifest.json' : './index.html';
+            caches.open(CACHE_NAME).then((cache) => cache.put(key, copy));
           }
           return res;
         })
-        .catch(() => caches.match('./index.html').then((cached) => cached || caches.match('./')))
+        .catch(() => caches.match(req).then((cached) => cached || caches.match('./index.html') || caches.match('./')))
     );
     return;
   }
 
-  // Cache-first with background refresh for icons and manifest
   event.respondWith(
     caches.match(req).then((cached) => {
       const networkFetch = fetch(req).then((res) => {
