@@ -4,25 +4,25 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="dark light">
-<title>American Dirt | 2027 Sprint Cars</title>
-<meta name="description" content="All 529 confirmed 2027 U.S. sprint car nights grouped cleanly across 134 tracks & 35 states. Calendar view, interactive map, track directory, weekend swing builder, trip budget, live weather, daylight mode & Facebook cards. Works offline.">
+<title>American Dirt | 2027 Sprint Cars, Midgets & Micros</title>
+<meta name="description" content="All 700 confirmed 2027 U.S. sprint car, midget & micro sprint nights grouped cleanly across 156 tracks & 35 states. Calendar view, interactive map, track directory, weekend swing builder, trip budget, live weather, daylight mode & Facebook cards. Works offline.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://americandirtmedia.github.io/">
-<meta property="og:title" content="American Dirt — 2027 U.S. Sprint Car Race Finder & Track Map">
-<meta property="og:description" content="All 529 confirmed 2027 U.S. sprint car nights across 134 tracks! Calendar grid, interactive map, track directory, weekend swing builder, live weather & road-trip budget—works offline.">
+<meta property="og:title" content="American Dirt — 2027 U.S. Sprint Car, Midget & Micro Race Finder">
+<meta property="og:description" content="All 700 confirmed 2027 U.S. sprint car, midget & micro sprint nights across 156 tracks! Calendar grid, interactive map, track directory, weekend swing builder, live weather & road-trip budget—works offline.">
 <meta property="og:image" content="https://americandirtmedia.github.io/og-banner-1200x630.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="American Dirt — 2027 U.S. Sprint Car Race Finder">
-<meta name="twitter:description" content="529 confirmed 2027 U.S. sprint car nights across 134 tracks. Works offline at the track.">
+<meta name="twitter:title" content="American Dirt — 2027 Open Wheel Race Finder">
+<meta name="twitter:description" content="700 confirmed 2027 U.S. sprint car, midget & micro sprint nights across 156 tracks. Works offline at the track.">
 <meta name="twitter:image" content="https://americandirtmedia.github.io/og-banner-1200x630.png">
 <meta name="theme-color" id="meta-theme-color" content="#080c14">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="American Dirt">
-<link rel="manifest" href="manifest.json?v=9">
+<link rel="manifest" href="manifest.json?v=10">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
@@ -54,6 +54,8 @@
     --c-410nw: #ef4444;
     --c-360: #06b6d4;
     --c-pave: #f97316;
+    --c-midget: #a855f7;
+    --c-micro: #ec4899;
     --selected-bg: linear-gradient(135deg, #102424 0%, #111827 100%);
     --hero-bg: linear-gradient(145deg, #162036 0%, #101726 100%);
     --cd-bg: linear-gradient(105deg, rgba(220, 38, 38, 0.16) 0%, #111827 52%, rgba(245, 183, 0, 0.12) 100%);
@@ -113,7 +115,7 @@
   }
   .top-stripe {
     height: 3px;
-    background: linear-gradient(90deg, var(--crimson) 0%, var(--gold) 36%, var(--accent) 72%, var(--c-pave) 100%);
+    background: linear-gradient(90deg, var(--crimson) 0%, var(--gold) 26%, var(--accent) 52%, var(--c-midget) 76%, var(--c-micro) 100%);
   }
   .topbar-inner {
     max-width: 1080px;
@@ -453,6 +455,10 @@
   .qchip.active-gold { background: var(--gold-dim); border-color: var(--gold); color: var(--gold-text); }
   .qchip.active-green { background: rgba(16, 185, 129, 0.16); border-color: var(--green); color: var(--green-text); }
   .qchip.active-blue { background: rgba(59, 130, 246, 0.18); border-color: #60a5fa; color: var(--accent); }
+  .qchip.active-purple { background: rgba(168, 85, 247, 0.2); border-color: #c084fc; color: #c084fc; }
+  .qchip.active-pink { background: rgba(236, 72, 153, 0.2); border-color: #f472b6; color: #f472b6; }
+  html[data-theme="light"] .qchip.active-purple { color: #7e22ce; }
+  html[data-theme="light"] .qchip.active-pink { color: #be185d; }
 
   .mpill {
     appearance: none;
@@ -615,6 +621,8 @@
   .rcard.d-410nw { border-left-color: var(--c-410nw); }
   .rcard.d-360 { border-left-color: var(--c-360); }
   .rcard.d-pave { border-left-color: var(--c-pave); }
+  .rcard.d-midget { border-left-color: var(--c-midget); }
+  .rcard.d-micro { border-left-color: var(--c-micro); }
   .rcard.d-mixed { border-left-color: var(--gold); }
 
   .rcard-body { min-width: 0; flex: 1; }
@@ -1097,7 +1105,7 @@
 </div>
 
 <main class="container">
-  <div class="offline-pill" id="offline-bar">Offline Mode — All 529 Races &amp; Track Map Ready Without Signal</div>
+  <div class="offline-pill" id="offline-bar">Offline Mode — All 700 Races &amp; Track Map Ready Without Signal</div>
 
   <!-- Live Rainout / Schedule-Change Announcements Stack -->
   <div id="alert-stack"></div>
@@ -1106,7 +1114,7 @@
     <span id="shared-banner-text">Viewing a friend's shared 2027 lineup</span>
     <div style="display:flex;gap:7px;">
       <button type="button" class="btn btn-gold" style="padding:6px 10px;font-size:12px;" id="btn-save-shared">Save Picks</button>
-      <button type="button" class="btn btn-ghost" style="padding:6px 10px;font-size:12px;" id="btn-dismiss-shared">All 529</button>
+      <button type="button" class="btn btn-ghost" style="padding:6px 10px;font-size:12px;" id="btn-dismiss-shared">All 700</button>
     </div>
   </div>
 
@@ -1124,6 +1132,8 @@
         <button type="button" class="qchip" data-ob-class="410 Non-Wing">Non-Wing</button>
         <button type="button" class="qchip" data-ob-class="360 / 305">360/305</button>
         <button type="button" class="qchip" data-ob-class="Pavement">Pavement</button>
+        <button type="button" class="qchip" data-ob-class="Midgets">Midgets</button>
+        <button type="button" class="qchip" data-ob-class="Micro Sprints">Micro Sprints</button>
         <button type="button" class="btn btn-gold" style="padding:7px 13px;font-size:12.5px;" id="ob-save">Save</button>
       </div>
     </div>
@@ -1147,6 +1157,8 @@
       <button type="button" class="qchip" id="qc-near">📍 Near Me</button>
       <button type="button" class="qchip" id="qc-favs">⭐ My Tracks</button>
       <button type="button" class="qchip" id="qc-weekend">📅 Weekend</button>
+      <button type="button" class="qchip" id="qc-midgets">🟣 Midgets</button>
+      <button type="button" class="qchip" id="qc-micros">🩷 Micros</button>
       <button type="button" class="qchip" id="qc-crown">🏆 Crown Jewels</button>
       <button type="button" class="qchip" id="qc-money">💰 $10k+ Purse</button>
       <button type="button" class="qchip" id="qc-notes">📝 Notes</button>
@@ -1179,10 +1191,11 @@
       <button type="button" class="mpill" data-mo="09">Sep</button>
       <button type="button" class="mpill" data-mo="10">Oct</button>
       <button type="button" class="mpill" data-mo="11">Nov</button>
+      <button type="button" class="mpill" data-mo="12">Dec</button>
     </div>
 
     <div class="count-line">
-      <span id="results-label">Loading 2027 sprint car schedule...</span>
+      <span id="results-label">Loading 2027 sprint car, midget &amp; micro schedule...</span>
       <div class="view-toggle" role="group" aria-label="Schedule view mode">
         <button type="button" class="vbtn active" id="view-list">☰ List</button>
         <button type="button" class="vbtn" id="view-cal">📅 Calendar</button>
@@ -1209,7 +1222,7 @@
     </div>
 
     <footer class="subtle-footer">
-      <span>American Dirt • 529 Confirmed 2027 Nights</span>
+      <span id="footer-stats">American Dirt • 700 Confirmed 2027 Nights (Sprints, Midgets &amp; Micros)</span>
       <button type="button" id="ft-submit">+ Submit Missing Date</button>
       <button type="button" id="ft-sponsor">★ Sponsor App</button>
     </footer>
@@ -1218,7 +1231,7 @@
   <!-- ==================== TAB 2: MAP ==================== -->
   <section class="tab-pane" id="tab-map">
     <div class="map-bar">
-      <span id="map-status" style="font-size:13px;font-weight:700;color:var(--text-2);">134 U.S. Tracks — tap any pin</span>
+      <span id="map-status" style="font-size:13px;font-weight:700;color:var(--text-2);">156 U.S. Tracks — tap any pin</span>
       <div style="display:flex;gap:6px;flex-wrap:wrap;">
         <button type="button" class="btn btn-ghost" style="padding:7px 10px;font-size:12px;" id="btn-map-route">🛣️ Trip Line</button>
         <button type="button" class="btn btn-ghost" style="padding:7px 10px;font-size:12px;" id="btn-map-filters">⚙️ Filter</button>
@@ -1233,6 +1246,8 @@
         <span><span class="leg-dot" style="background:#ef4444;"></span>Non-Wing</span>
         <span><span class="leg-dot" style="background:#06b6d4;"></span>360/305</span>
         <span><span class="leg-dot" style="background:#f97316;"></span>Pavement</span>
+        <span><span class="leg-dot" style="background:#a855f7;"></span>Midgets</span>
+        <span><span class="leg-dot" style="background:#ec4899;"></span>Micros</span>
       </div>
       <div id="leaflet-map"></div>
       <div class="offline-map-wrap" id="offline-map-wrap">
@@ -1250,7 +1265,7 @@
   <section class="tab-pane" id="tab-tracks">
     <div class="tracks-toolbar">
       <div class="search-wrap">
-        <input type="search" class="search-input" id="tq" placeholder="Search all 134 tracks by name, city, or state...">
+        <input type="search" class="search-input" id="tq" placeholder="Search all 156 tracks by name, city, or state...">
       </div>
       <select id="t-state"><option value="">All 35 States</option></select>
       <select id="t-sort">
@@ -1261,7 +1276,7 @@
       <button type="button" class="qchip" id="t-fav-only" style="border-radius:10px;padding:9px 12px;">⭐ Favorites</button>
     </div>
     <div class="count-line">
-      <span id="tracks-count-label">134 tracks across 35 states</span>
+      <span id="tracks-count-label">156 tracks across 35 states</span>
       <span style="font-size:11.5px;">Tap a track for full 2027 schedule &amp; weather</span>
     </div>
     <div class="race-grid" id="tracks-grid"></div>
@@ -1291,7 +1306,7 @@
     </div>
 
     <div class="trip-hero">
-      <h2 id="trip-title">My 2027 Sprint Car Trip</h2>
+      <h2 id="trip-title">My 2027 Open Wheel Trip</h2>
       <p id="trip-sub">Tap <strong>+ Going</strong> on any event to build your schedule—or export a 2027 Crown Jewels graphic now.</p>
 
       <div class="trip-stats" id="trip-stats" style="display:none;">
@@ -1398,13 +1413,13 @@
     <div class="sheet-head">
       <div>
         <h2>American Dirt 2027</h2>
-        <div class="sheet-sub" id="menu-version">529 Confirmed U.S. Race Nights • App v9</div>
+        <div class="sheet-sub" id="menu-version">700 Confirmed U.S. Race Nights • App v10</div>
       </div>
       <button type="button" class="x-btn" data-close="menu-sheet">✕</button>
     </div>
     <div style="display:flex;flex-direction:column;gap:8px;">
       <button type="button" class="menu-item" id="m-prefs">
-        <div><strong>📍 Home ZIP &amp; Feed Preferences</strong><span>Save your home ZIP and favorite sprint car classes</span></div>
+        <div><strong>📍 Home ZIP &amp; Feed Preferences</strong><span>Save your home ZIP and favorite sprint, midget &amp; micro classes</span></div>
         <span>→</span>
       </button>
       <button type="button" class="menu-item" id="m-install">
@@ -1412,7 +1427,7 @@
         <span>→</span>
       </button>
       <a class="menu-item fb-follow-link" href="https://www.facebook.com/share/1F9pFDEdsZ/" target="_blank" rel="noopener noreferrer">
-        <div><strong>📘 Follow American Dirt on Facebook</strong><span>2027 sprint car coverage, track video &amp; schedule drops</span></div>
+        <div><strong>📘 Follow American Dirt on Facebook</strong><span>2027 sprint car, midget &amp; micro coverage, track video &amp; schedule drops</span></div>
         <span>→</span>
       </a>
       <button type="button" class="menu-item" id="m-submit">
@@ -1420,11 +1435,11 @@
         <span>→</span>
       </button>
       <button type="button" class="menu-item" id="m-sponsor">
-        <div><strong id="ms-title">★ Partner / Sponsor This App</strong><span id="ms-desc">Put your brand on 529+ race nights &amp; every shared FB card</span></div>
+        <div><strong id="ms-title">★ Partner / Sponsor This App</strong><span id="ms-desc">Put your brand on 700+ race nights &amp; every shared FB card</span></div>
         <span>→</span>
       </button>
       <div style="background:var(--bg);border:1px solid var(--border);border-radius:11px;padding:11px 12px;font-size:12px;color:var(--muted);" id="more-notes-text">
-        <strong style="color:var(--text);">2027 Schedule Notes:</strong> 500 dirt nights &amp; 29 pavement nights across 134 tracks &amp; 35 states. Multi-night stands are grouped automatically—tap any event card to pick individual nights or chain a nearby weekend swing. WRG placed ASCS National on hiatus for 2027 (Dec 9, 2026); venue-hosted 360 crown jewels remain listed pending sanction updates. All Star Circuit of Champions pivoted to an 8-race Ohio Sprint Speedweek.
+        <strong style="color:var(--text);">2027 Schedule Notes:</strong> 700 confirmed nights across 156 tracks &amp; 35 states — including 410/360/305 &amp; Pavement Sprint Cars, USAC National Midgets, POWRi National/West Midgets, Chili Bowl Nationals, Indoor TQ Midgets, Tulsa Shootout, NOW600 National &amp; Jayhusker Micros, POWRi/NOW600 $uper $eries, I-44, Sweet Springs &amp; Coles County Micros. Multi-night stands group automatically—tap any card to pick single nights or chain a nearby weekend swing.
       </div>
     </div>
   </div>
@@ -1454,6 +1469,8 @@
           <option value="410 Non-Wing">410 Non-Wing Dirt</option>
           <option value="360 / 305">360 / 305 Dirt</option>
           <option value="Pavement">Pavement Sprints</option>
+          <option value="Midgets">Midgets (Dirt &amp; Indoor)</option>
+          <option value="Micro Sprints">600cc Micro Sprints</option>
         </select>
       </div>
 
@@ -1463,8 +1480,14 @@
           <option value="">All Series</option>
           <option value="World of Outlaws">World of Outlaws</option>
           <option value="High Limit Racing">High Limit Racing</option>
-          <option value="USAC National">USAC National</option>
-          <option value="POWRi">POWRi (410/360/305/WAR)</option>
+          <option value="USAC National Sprint">USAC National Sprint Cars</option>
+          <option value="USAC National Midgets">USAC National Midgets</option>
+          <option value="Chili Bowl">Chili Bowl &amp; Tulsa Shootout</option>
+          <option value="POWRi Midgets">POWRi National &amp; West Midgets</option>
+          <option value="POWRi/NOW600">POWRi/NOW600 $uper $eries Micros</option>
+          <option value="NOW600">NOW600 Micro Sprints (All)</option>
+          <option value="Indoor Auto Racing">Indoor Auto Racing (TQ Midgets)</option>
+          <option value="POWRi">All POWRi (Sprints/Midgets/Micros)</option>
           <option value="IRA">IRA Outlaw Sprints</option>
           <option value="500 Sprint Car Tour">500 Sprint Car Tour</option>
           <option value="Knoxville">Knoxville Weekly</option>
@@ -1973,6 +1996,8 @@
   let onlyFavs = false;
   let onlyMoney = false;
   let onlyNotes = false;
+  let onlyMidgets = false;
+  let onlyMicros = false;
   let tracksFavOnly = false;
   let showPast = false;
   let showMapRoute = true;
@@ -2045,7 +2070,7 @@
     if (r1[2].includes("4-Crown") && r2[2].includes("4-Crown")) return true;
     if (r1[6] !== r2[6]) return false;
     const n1 = r1[2], n2 = r2[2];
-    if (/Night|Day|Prelim|Qual|Finale|Championship|Opening|Ironman|Kings Royal|Joker|High Bank|Hustle|Short Track|Jason Johnson|Big Buck|RaceSaver Nationals|National Open/i.test(n1 + " " + n2)) {
+    if (/Night|Day|Prelim|Qual|Finale|Championship|Opening|Ironman|Kings Royal|Joker|High Bank|Hustle|Short Track|Jason Johnson|Big Buck|RaceSaver Nationals|National Open|Chili Bowl|Tulsa Shootout|Indoor Races|Grand Prix|Gold Crown|BC39|Midwest Midget|King of Coles|Hangtown|Houston Heist|Outlaw Nationals|Capital City|Dodge City Duel|Indiana Invasion|Spring Shuffle|Wheelman Classic Cup|Mini Sprint Nationals|Stampede|Summer Sendoff|Pete Frazier|Bullring Blitz|Twister|Triple Crown|Meents Memorial|Jeff Horn|Showdown|Halloween Clash|Doubleheader|Labor Day/i.test(n1 + " " + n2)) {
       return true;
     }
     const stem1 = n1.split(/[—–:\-]/)[0].trim().toLowerCase();
@@ -2072,6 +2097,12 @@
     if (n0.includes("Gulf Coast Winter Nationals")) return "Gulf Coast Winter Nationals";
     if (n0.includes("IMCA RaceSaver Nationals")) return "IMCA RaceSaver Nationals";
     if (n0.startsWith("ASCSWP")) return "ASCS Western Plains Doubleheader";
+    if (n0.includes("Chili Bowl Nationals")) return "41st Annual Chili Bowl Nationals";
+    if (n0.includes("Tulsa Shootout")) return "42nd Hyper Racing Tulsa Shootout";
+    if (n0.includes("Allentown Indoor")) return "Allentown Indoor Races (TQ Midgets)";
+    if (n0.includes("Atlantic City Indoor")) return "Atlantic City Indoor Races & Gambler's Classic";
+    if (n0.includes("Sweet Springs Showdown")) return "Sweet Springs Showdown";
+    if (n0.includes("Sweet Springs Friday")) return "Sweet Springs 2-Night Micro Stand";
     return n0
       .replace(/\s*[—–-]\s*(Night|Day|Prelim|Qual|Finale|Championship|Round|Opening|Season).*$/i, "")
       .replace(/\s+Prelim$/i, "")
@@ -2131,7 +2162,7 @@
   function getActiveWeekendWindow() {
     const today = getTodayISO();
     const nextRace = RACES.find(r => r[0] >= today);
-    if (!nextRace) return { start: "2027-11-01", end: "2027-11-30", label: "Finale Weekend" };
+    if (!nextRace) return { start: "2027-12-01", end: "2027-12-31", label: "Finale Weekend" };
     const base = nextRace[0];
     const p = base.split("-").map(Number);
     const dow = new Date(Date.UTC(p[0], p[1] - 1, p[2])).getUTCDay();
@@ -2427,17 +2458,23 @@
   // FILTERING ENGINE
   // =========================================================================
   function discClass(d) {
+    if (d === "Midgets") return "d-midget";
+    if (d === "Micro Sprints") return "d-micro";
+    if (d === "Midgets / Micro Sprints") return "d-midget";
     if (d === "360 / 305") return "d-360";
     if (d === "410 Non-Wing") return "d-410nw";
-    if (d === "Pavement") return "d-pave";
+    if (d === "Pavement" || d === "Pavement / Midgets") return "d-pave";
     if (d === "410 Winged") return "d-410w";
     if (d.includes("/")) return "d-mixed";
     return "d-410w";
   }
   function discHex(d) {
+    if (d === "Midgets") return "#a855f7";
+    if (d === "Micro Sprints") return "#ec4899";
+    if (d === "Midgets / Micro Sprints") return "#a855f7";
     if (d === "360 / 305") return "#06b6d4";
     if (d === "410 Non-Wing") return "#ef4444";
-    if (d === "Pavement") return "#f97316";
+    if (d === "Pavement" || d === "Pavement / Midgets") return "#f97316";
     if (d.includes("/")) return "#f5b700";
     return "#3b82f6";
   }
@@ -2452,8 +2489,17 @@
   }
   function matchesSeries(raceSeries, filterVal) {
     if (!filterVal) return true;
+    if (filterVal === "USAC National Sprint") {
+      return raceSeries.includes("USAC National") && !raceSeries.includes("Midget");
+    }
+    if (filterVal === "Chili Bowl") {
+      return /Chili Bowl|Tulsa Shootout/i.test(raceSeries);
+    }
+    if (filterVal === "POWRi Midgets") {
+      return /POWRi.*Midget/i.test(raceSeries);
+    }
     if (filterVal === "Regional") {
-      return !/World of Outlaws|High Limit|USAC National|POWRi|IRA|500 Sprint Car Tour|Knoxville|Huset's|Speedweek|IMCA RaceSaver/i.test(raceSeries);
+      return !/World of Outlaws|High Limit|USAC National|POWRi|NOW600|Chili Bowl|Tulsa Shootout|Indoor Auto Racing|IRA|500 Sprint Car Tour|Knoxville|Huset's|Speedweek|IMCA RaceSaver/i.test(raceSeries);
     }
     return raceSeries.toLowerCase().includes(filterVal.toLowerCase());
   }
@@ -2499,6 +2545,8 @@
       if (onlyMoney && extractPurse(r[10]) < 10000) continue;
       if (onlyFavs && !favTracks.has(r[3])) continue;
       if (onlyNotes && !pitNotes[noteKey(r)]) continue;
+      if (onlyMidgets && !r[7].includes("Midgets")) continue;
+      if (onlyMicros && !r[7].includes("Micro Sprints")) continue;
       if (st && r[5] !== st) continue;
       if (!matchesSeries(r[6], sr)) continue;
       if (dc && !r[7].includes(dc)) continue;
@@ -2643,11 +2691,11 @@
   });
   $("cal-day-feed").addEventListener("click", handleCardListClick);
   $("cal-prev").addEventListener("click", () => {
-    let m = Number(calMonth) - 1; if (m < 1) m = 11;
+    let m = Number(calMonth) - 1; if (m < 1) m = 12;
     calMonth = String(m).padStart(2, "0"); activeMonth = calMonth; selectedCalDay = ""; render();
   });
   $("cal-next").addEventListener("click", () => {
-    let m = Number(calMonth) + 1; if (m > 11) m = 1;
+    let m = Number(calMonth) + 1; if (m > 12) m = 1;
     calMonth = String(m).padStart(2, "0"); activeMonth = calMonth; selectedCalDay = ""; render();
   });
 
@@ -2670,7 +2718,7 @@
     const qVal = $("q").value.trim();
     $("q-clear").classList.toggle("show", qVal.length > 0);
 
-    const anyFilter = sheetCnt > 0 || Boolean(activeMonth) || onlyCrown || onlyWeekend || onlyFavs || onlyMoney || onlyNotes || Boolean(userLoc && $("f-radius").value) || Boolean(qVal);
+    const anyFilter = sheetCnt > 0 || Boolean(activeMonth) || onlyCrown || onlyWeekend || onlyFavs || onlyMoney || onlyNotes || onlyMidgets || onlyMicros || Boolean(userLoc && $("f-radius").value) || Boolean(qVal);
 
     $("btn-open-filters").textContent = sheetCnt > 0 ? `⚙️ Filter (${sheetCnt})` : "⚙️ Filter";
     $("btn-open-filters").classList.toggle("has-filters", sheetCnt > 0);
@@ -2682,6 +2730,8 @@
     $("qc-favs").classList.toggle("active-gold", onlyFavs);
     $("qc-favs").textContent = favTracks.size > 0 ? `⭐ My Tracks (${favTracks.size})` : "⭐ My Tracks";
     $("qc-weekend").classList.toggle("active-blue", onlyWeekend);
+    $("qc-midgets").classList.toggle("active-purple", onlyMidgets);
+    $("qc-micros").classList.toggle("active-pink", onlyMicros);
     $("qc-crown").classList.toggle("active-gold", onlyCrown);
     $("qc-money").classList.toggle("active-green", onlyMoney);
     const noteCnt = Object.keys(pitNotes).filter(k => pitNotes[k] && pitNotes[k].trim()).length;
@@ -2955,7 +3005,7 @@
     }
 
     if (!groupedPicks.length) {
-      $("trip-title").textContent = "My 2027 Sprint Car Trip";
+      $("trip-title").textContent = "My 2027 Open Wheel Trip";
       $("trip-sub").innerHTML = "Tap <strong>+ Going</strong> on any event to build your road trip—or export the 2027 Crown Jewels card right now.";
       $("trip-stats").style.display = "none";
       $("trip-grid").innerHTML = `<div class="empty">No races saved yet.<br><button type="button" class="btn btn-gold" style="margin-top:10px;" id="btn-browse-races">Browse 2027 Races</button></div>`;
@@ -2982,7 +3032,7 @@
 
   $("btn-export-backup").addEventListener("click", () => {
     const payload = {
-      app: "American Dirt 2027", version: 9, exportedAt: new Date().toISOString(),
+      app: "American Dirt 2027", version: 10, exportedAt: new Date().toISOString(),
       picks: [...picks], favTracks: [...favTracks], pitNotes, checklist, budgetCfg, userLoc
     };
     const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
@@ -3399,6 +3449,8 @@
   function pinColor(tr) {
     if (tr.hasPick) return "#10b981";
     if (tr.hasCrown) return "#f5b700";
+    if (tr.primaryDisc.includes("Micro Sprints")) return "#ec4899";
+    if (tr.primaryDisc.includes("Midgets")) return "#a855f7";
     if (tr.primaryDisc.includes("Pavement")) return "#f97316";
     if (tr.primaryDisc === "410 Non-Wing") return "#ef4444";
     if (tr.primaryDisc === "360 / 305") return "#06b6d4";
@@ -3689,12 +3741,12 @@
     const shareUrl = sortedIds.length ? `${base}?picks=${sortedIds.join(",")}` : base;
 
     if (!grouped.length) {
-      return `All 529 confirmed 2027 U.S. Sprint Car race nights across 134 tracks & 35 states are live in the free American Dirt App!\nExplore & build your 2027 trip free: ${base}`;
+      return `All ${RACES.length} confirmed 2027 U.S. Sprint Car, Midget & Micro Sprint race nights across ${Object.keys(TRACK_COORDS).length} tracks & 35 states are live in the free American Dirt App!\nExplore & build your 2027 trip free: ${base}`;
     }
     const stCount = new Set(sortedIds.map(i => RACES[i][5]).filter(s => s && s !== "TBA")).size;
     const lines = grouped.slice(0, 14).map(ev => `• ${ev.dateLabel}: ${ev.title} — ${ev.track} (${ev.state})`);
     const more = grouped.length > 14 ? `\n(+ ${grouped.length - 14} more stops!)` : "";
-    return `My 2027 U.S. Sprint Car Schedule (${grouped.length} stops | ${sortedIds.length} nights | ${stCount} states):\n${lines.join("\n")}${more}\n\nOpen my lineup & build yours free on American Dirt:\n${shareUrl}`;
+    return `My 2027 U.S. Open Wheel Schedule (${grouped.length} stops | ${sortedIds.length} nights | ${stCount} states):\n${lines.join("\n")}${more}\n\nOpen my lineup & build yours free on American Dirt:\n${shareUrl}`;
   }
 
   function shareToFacebook() {
@@ -3738,18 +3790,18 @@
     const isCrimson = theme === "crimson";
 
     const crownDefaults = [
+      { dateLabel:"Jan 1–2", title:"42nd Hyper Racing Tulsa Shootout", track:"Tulsa Expo Raceway", city:"Tulsa", state:"OK", discipline:"Micro Sprints", note:"6 Golden Drillers", nights:2 },
+      { dateLabel:"Jan 11–16", title:"41st Annual Chili Bowl Nationals", track:"Tulsa Expo Raceway", city:"Tulsa", state:"OK", discipline:"Midgets", note:"Super Bowl of Midgets", nights:6 },
       { dateLabel:"May 28–30", title:"Bob Weikert Memorial", track:"Port Royal Speedway", city:"Port Royal", state:"PA", discipline:"410 Winged", note:"$100,000-to-win", nights:3 },
       { dateLabel:"May 29", title:"79th Annual Little 500", track:"Anderson Speedway", city:"Anderson", state:"IN", discipline:"Pavement", note:"500-Lap Classic", nights:1 },
       { dateLabel:"Jun 23–26", title:"Huset's High Bank Nationals", track:"Huset's Speedway", city:"Brandon", state:"SD", discipline:"410 Winged", note:"4-Night Crown Jewel", nights:4 },
+      { dateLabel:"Jun 29–30", title:"9th Annual Driven2SaveLives BC39", track:"The Dirt Track at IMS", city:"Speedway", state:"IN", discipline:"Midgets", note:"USAC Midget Crown Jewel", nights:2 },
       { dateLabel:"Jul 14–17", title:"Kings Royal Week & Joker's Jackpot", track:"Eldora Speedway", city:"Rossburg", state:"OH", discipline:"410 Winged", note:"$1M+ Purse Week", nights:4 },
       { dateLabel:"Jul 22–31", title:"40th Annual Indiana Sprint Week", track:"9 Indiana Dirt Tracks", city:"Statewide", state:"IN", discipline:"410 Non-Wing", note:"9 Races in 10 Nights", nights:9 },
       { dateLabel:"Aug 11–14", title:"66th Annual Knoxville Nationals", track:"Knoxville Raceway", city:"Knoxville", state:"IA", discipline:"410 Winged", note:"Sprint Car Capital", nights:4 },
-      { dateLabel:"Aug 26–28", title:"73rd Gold Cup Race of Champions", track:"Silver Dollar Speedway", city:"Chico", state:"CA", discipline:"410 Winged", note:"$100,073-to-win", nights:3 },
-      { dateLabel:"Sep 2–4", title:"Skagit Nationals", track:"Skagit Speedway", city:"Alger", state:"WA", discipline:"410 Winged", note:"$126,000-to-win", nights:3 },
-      { dateLabel:"Sep 23–25", title:"45th Annual 4-Crown Nationals", track:"Eldora Speedway", city:"Rossburg", state:"OH", discipline:"410 Winged / 410 Non-Wing", note:"USAC + High Limit", nights:3 },
-      { dateLabel:"Oct 1–2", title:"65th J&S Classics National Open", track:"Williams Grove Speedway", city:"Mechanicsburg", state:"PA", discipline:"410 Winged", note:"$75,000-to-win", nights:2 },
-      { dateLabel:"Nov 3–6", title:"20th WoO World Finals", track:"The Dirt Track at Charlotte", city:"Concord", state:"NC", discipline:"410 Winged", note:"Season Finale", nights:4 },
-      { dateLabel:"Nov 4–6", title:"5th Annual Open Wheel Showdown", track:"The Bullring at LVMS", city:"Las Vegas", state:"NV", discipline:"Pavement", note:"$50,000-to-win", nights:3 }
+      { dateLabel:"Sep 23–25", title:"45th Annual 4-Crown Nationals", track:"Eldora Speedway", city:"Rossburg", state:"OH", discipline:"410 Winged / 410 Non-Wing", note:"Sprints + USAC Midgets", nights:3 },
+      { dateLabel:"Oct 14–16", title:"POWRi/NOW600 $uper $eries Triple Crown", track:"Port City Raceway", city:"Tulsa", state:"OK", discipline:"Micro Sprints", note:"3-Night Micro Finale", nights:3 },
+      { dateLabel:"Nov 27", title:"86th Annual Turkey Night Grand Prix", track:"Ventura Raceway", city:"Ventura", state:"CA", discipline:"Midgets", note:"USAC Midget Finale", nights:1 }
     ];
 
     const list = isPersonal ? groupedPicks : crownDefaults;
@@ -3785,13 +3837,13 @@
     if (brandLogoReady) ctx.drawImage(brandLogoImg, W - 186, topPad - 8, 130, 130);
 
     ctx.fillStyle = "#ffffff"; ctx.font = "800 48px system-ui, -apple-system, sans-serif";
-    ctx.fillText(isPersonal ? "My 2027 Sprint Car Lineup" : "2027 Crown Jewels Guide", 56, topPad + 108);
+    ctx.fillText(isPersonal ? "My 2027 Open Wheel Lineup" : "2027 Crown Jewels Guide", 56, topPad + 108);
 
     const uniqueStates = new Set(list.map(e => e.state).filter(s => s && s !== "TBA")).size;
-    const totalNights = isPersonal ? sortedIds.length : 529;
+    const totalNights = isPersonal ? sortedIds.length : RACES.length;
     const kpis = isPersonal
       ? [[String(list.length), "EVENT STOPS"], [String(totalNights), "RACE NIGHTS"], [String(uniqueStates), "U.S. STATES"]]
-      : [["529", "U.S. RACE NIGHTS"], ["134", "U.S. TRACKS"], ["$126K+", "TOP CONFIRMED WIN"]];
+      : [[String(RACES.length), "U.S. RACE NIGHTS"], [String(Object.keys(TRACK_COORDS).length), "U.S. TRACKS"], ["3 CLASSES", "SPRINTS • MIDGETS • MICROS"]];
 
     const kpiY = topPad + 136;
     kpis.forEach((k, i) => {
@@ -3855,11 +3907,11 @@
     const domain = getCleanDomain();
     ctx.textAlign = "center";
     ctx.fillStyle = "#ffffff"; ctx.font = "800 25px system-ui, -apple-system, sans-serif";
-    ctx.fillText(isPersonal ? "Build YOUR 2027 Sprint Car trip & map free!" : "Explore all 529 U.S. sprint car nights free!", W / 2, footerY + 38);
+    ctx.fillText(isPersonal ? "Build YOUR 2027 Sprint, Midget & Micro trip free!" : `Explore all ${RACES.length} U.S. open wheel nights free!`, W / 2, footerY + 38);
     ctx.fillStyle = "#f5b700"; ctx.font = "900 23px system-ui, -apple-system, sans-serif";
     ctx.fillText(domain ? `${CONFIG.brandName}  •  ${domain}` : `FOLLOW ${CONFIG.brandName} ON FACEBOOK`, W / 2, footerY + 74);
     ctx.fillStyle = "#93c5fd"; ctx.font = "600 17px system-ui, -apple-system, sans-serif";
-    ctx.fillText("529 U.S. Nights • 134 Tracks • Works Offline at the Track • Android & iPhone", W / 2, footerY + 104);
+    ctx.fillText(`${RACES.length} U.S. Nights • ${Object.keys(TRACK_COORDS).length} Tracks • Sprints, Midgets & Micros • Works Offline`, W / 2, footerY + 104);
 
     if (CONFIG.sponsor.active && CONFIG.sponsor.cardCredit) {
       ctx.fillStyle = "#34d399"; ctx.font = "800 18px system-ui, -apple-system, sans-serif";
@@ -3932,6 +3984,8 @@
 
   $("qc-favs").addEventListener("click", () => { onlyFavs = !onlyFavs; pageLimit = 80; render(); });
   $("qc-weekend").addEventListener("click", () => { onlyWeekend = !onlyWeekend; pageLimit = 80; render(); });
+  $("qc-midgets").addEventListener("click", () => { onlyMidgets = !onlyMidgets; if (onlyMidgets) onlyMicros = false; pageLimit = 80; render(); });
+  $("qc-micros").addEventListener("click", () => { onlyMicros = !onlyMicros; if (onlyMicros) onlyMidgets = false; pageLimit = 80; render(); });
   $("qc-crown").addEventListener("click", () => { onlyCrown = !onlyCrown; pageLimit = 80; render(); });
   $("qc-money").addEventListener("click", () => { onlyMoney = !onlyMoney; pageLimit = 80; render(); });
   $("qc-notes").addEventListener("click", () => { onlyNotes = !onlyNotes; pageLimit = 80; render(); });
@@ -3940,7 +3994,7 @@
     $("q").value = ""; $("f-state").value = ""; $("f-series").value = "";
     $("f-disc").value = ""; $("f-stream").value = ""; $("f-radius").value = ""; $("f-sort").value = "date";
     $("chk-past").checked = false;
-    activeMonth = ""; onlyCrown = false; onlyWeekend = false; onlyFavs = false; onlyMoney = false; onlyNotes = false; showPast = false;
+    activeMonth = ""; onlyCrown = false; onlyWeekend = false; onlyFavs = false; onlyMoney = false; onlyNotes = false; onlyMidgets = false; onlyMicros = false; showPast = false;
     pageLimit = 80;
     render();
   }
@@ -4090,7 +4144,7 @@
       });
 
       if (DATA_UPDATED) {
-        $("menu-version").textContent = `${RACES.length} Confirmed Nights • Updated ${DATA_UPDATED} • App v9`;
+        $("menu-version").textContent = `${RACES.length} Confirmed Nights • Updated ${DATA_UPDATED} • App v10`;
       }
       renderAnnouncements();
       syncOnboardUI();
