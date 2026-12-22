@@ -1,5 +1,5 @@
 /*! © 2026-2027 American Dirt™ (American Dirt Media). All Rights Reserved. */
-const CACHE_NAME = 'american-dirt-2027-v19';
+const CACHE_NAME = 'american-dirt-2027-v20';
 const VENDOR_CACHE = 'american-dirt-vendor-v1';
 const VENDOR_HOSTS = new Set([
   'fonts.googleapis.com',
@@ -11,10 +11,11 @@ const CORE_ASSETS = [
   './index.html',
   './races.json',
   './manifest.json',
-  './manifest.json?v=19',
+  './manifest.json?v=20',
   './logo.png',
   './icon-192.png',
   './icon-512.png',
+  './icon-maskable-512.png',
   './og-banner-1200x630.png'
 ];
 
