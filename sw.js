@@ -1,11 +1,11 @@
 /*! © 2026-2027 American Dirt™ (American Dirt Media). All Rights Reserved. */
-const CACHE_NAME = 'american-dirt-2027-v16';
+const CACHE_NAME = 'american-dirt-2027-v17';
 const CORE_ASSETS = [
   './',
   './index.html',
   './races.json',
   './manifest.json',
-  './manifest.json?v=16',
+  './manifest.json?v=17',
   './logo.png',
   './icon-192.png',
   './icon-512.png',
