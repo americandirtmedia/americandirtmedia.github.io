@@ -1,5 +1,5 @@
 /*! © 2026-2027 American Dirt™ (American Dirt Media). All Rights Reserved. */
-/* ===== TEAM GARAGE PRO v24: PROFILES, PIT VIEW, CALCULATORS, PHOTOS, PARTS, CSV IMPORT/EXPORT & CLOUD HOOK ===== */
+/* ===== TEAM GARAGE PRO v25: PROFILES, PIT VIEW, CALCULATORS, PHOTOS, PARTS, CSV IMPORT/EXPORT & CLOUD HOOK ===== */
 
 const SF_FIELDS=[
   "track","date","event","car","class","session","cond","temp",
@@ -588,7 +588,7 @@ function exportGarageCsv(){
 function renderCloudSheet(){
   const body=$("cloud-body");const cfg=CONFIG.cloudSync||{};
   if(!cfg.enabled||!cfg.url||!cfg.anonKey){
-    body.innerHTML=`<div class="sf-section"><div class="section-lbl">Local-Only Mode Active</div><p style="font-size:13px;color:var(--text-2);line-height:1.55;">All setups, profiles, photos &amp; parts counters are currently stored privately on this device ($0, zero login).<br><br>To enable multi-device crew sync with <strong>Supabase</strong>, run <code>supabase/schema.sql</code> from your v24 ZIP and set <code>CONFIG.cloudSync = { enabled: true, provider: "supabase", url, anonKey }</code> inside <code>app.js</code>.</p></div>`;
+    body.innerHTML=`<div class="sf-section"><div class="section-lbl">Local-Only Mode Active</div><p style="font-size:13px;color:var(--text-2);line-height:1.55;">All setups, profiles, photos &amp; parts counters are currently stored privately on this device ($0, zero login).<br><br>To enable multi-device crew sync with <strong>Supabase</strong>, run <code>supabase/schema.sql</code> from your v25 ZIP and set <code>CONFIG.cloudSync = { enabled: true, provider: "supabase", url, anonKey }</code> inside <code>app.js</code>.</p></div>`;
     return;
   }
   const tok=localStorage.getItem("sprint2027_cloud_token")||"";
@@ -913,6 +913,10 @@ $("garage-grid").addEventListener("click",(e)=>{
 $("garage-grid").addEventListener("keydown",(e)=>{
   if((e.key==="Enter"||e.key===" ")&&e.target.matches("[data-log-view]")){e.preventDefault();openViewSetupSheet(e.target.dataset.logView);}
 });
+
+if($("h-tool-calc"))$("h-tool-calc").addEventListener("click",()=>{calcQC();calcSpr();calcWt();calcStag();openSheet("calc-sheet");});
+if($("h-tool-parts"))$("h-tool-parts").addEventListener("click",()=>{renderPartsList();openSheet("parts-sheet");});
+if($("h-tool-profiles"))$("h-tool-profiles").addEventListener("click",()=>{renderProfilesList();openSheet("profiles-sheet");});
 
 /* Boot the entire app once BOTH app.js and garage.js are loaded! */
 boot();
