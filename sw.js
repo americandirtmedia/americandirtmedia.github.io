@@ -1,5 +1,5 @@
 /*! © 2026-2027 American Dirt™ (American Dirt Media). All Rights Reserved. */
-const CACHE_NAME = 'american-dirt-2027-v23';
+const CACHE_NAME = 'american-dirt-2027-v24';
 const VENDOR_CACHE = 'american-dirt-vendor-v1';
 const VENDOR_HOSTS = new Set([
   'fonts.googleapis.com',
@@ -9,14 +9,23 @@ const VENDOR_HOSTS = new Set([
 const CORE_ASSETS = [
   './',
   './index.html',
+  './app.css',
+  './app.css?v=24',
+  './app.js',
+  './app.js?v=24',
+  './garage.js',
+  './garage.js?v=24',
   './races.json',
   './manifest.json',
-  './manifest.json?v=23',
+  './manifest.json?v=24',
   './logo.png',
   './icon-192.png',
   './icon-512.png',
   './icon-maskable-512.png',
-  './og-banner-1200x630.png'
+  './og-banner-1200x630.png',
+  './screenshots/narrow-races.png',
+  './screenshots/narrow-garage.png',
+  './screenshots/wide-desktop.png'
 ];
 
 self.addEventListener('install', (event) => {
@@ -44,6 +53,44 @@ self.addEventListener('message', (event) => {
   }
 });
 
+// Installed-PWA Web Push notifications (activated when CONFIG.push is configured)
+self.addEventListener('push', (event) => {
+  let payload = { title: 'American Dirt™ Alert', body: 'New 2027 schedule or track update available.', url: './' };
+  try {
+    if (event.data) {
+      const parsed = event.data.json();
+      if (parsed && typeof parsed === 'object') payload = { ...payload, ...parsed };
+    }
+  } catch (e) {
+    if (event.data) payload.body = event.data.text() || payload.body;
+  }
+  event.waitUntil(
+    self.registration.showNotification(payload.title, {
+      body: payload.body,
+      icon: './icon-192.png',
+      badge: './icon-192.png',
+      data: { url: payload.url || './' }
+    })
+  );
+});
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  const targetUrl = (event.notification.data && event.notification.data.url) || './';
+  event.waitUntil(
+    clients.matchAll({ type: 'window', includeUncontrolled: true }).then((winClients) => {
+      for (const client of winClients) {
+        if ('focus' in client) {
+          client.focus();
+          if (client.navigate) client.navigate(targetUrl).catch(() => {});
+          return;
+        }
+      }
+      if (clients.openWindow) return clients.openWindow(targetUrl);
+    })
+  );
+});
+
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
@@ -69,12 +116,19 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  const isDynamicCore =
-    req.mode === 'navigate' ||
-    url.pathname.endsWith('/') ||
-    url.pathname.endsWith('/index.html') ||
-    url.pathname.endsWith('/races.json') ||
-    url.pathname.endsWith('/manifest.json');
+  const dynamicMap = {
+    '/app.css': './app.css',
+    '/app.js': './app.js',
+    '/garage.js': './garage.js',
+    '/races.json': './races.json',
+    '/manifest.json': './manifest.json',
+    '/index.html': './index.html'
+  };
+  let matchedKey = null;
+  for (const suffix in dynamicMap) {
+    if (url.pathname.endsWith(suffix)) { matchedKey = dynamicMap[suffix]; break; }
+  }
+  const isDynamicCore = req.mode === 'navigate' || url.pathname.endsWith('/') || matchedKey !== null;
 
   if (isDynamicCore) {
     event.respondWith(
@@ -82,16 +136,13 @@ self.addEventListener('fetch', (event) => {
         .then((res) => {
           if (res && res.ok) {
             const copy = res.clone();
-            let key = './index.html';
-            if (url.pathname.endsWith('/races.json')) key = './races.json';
-            else if (url.pathname.endsWith('/manifest.json')) key = './manifest.json';
+            const key = matchedKey || './index.html';
             caches.open(CACHE_NAME).then((cache) => cache.put(key, copy));
           }
           return res;
         })
         .catch(() => {
-          if (url.pathname.endsWith('/races.json')) return caches.match('./races.json');
-          if (url.pathname.endsWith('/manifest.json')) return caches.match('./manifest.json');
+          if (matchedKey) return caches.match(matchedKey);
           return caches.match('./index.html').then((cached) => cached || caches.match('./'));
         })
     );
