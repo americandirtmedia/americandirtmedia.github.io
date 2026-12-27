@@ -1,5 +1,5 @@
 /*! © 2026-2027 American Dirt™ (American Dirt Media). All Rights Reserved. */
-/* ===== TEAM GARAGE PRO v25: PROFILES, PIT VIEW, CALCULATORS, PHOTOS, PARTS, CSV IMPORT/EXPORT & CLOUD HOOK ===== */
+/* ===== TEAM GARAGE PRO v28: PROFILES, PIT VIEW, CALCULATORS, PHOTOS, PARTS, CSV IMPORT/EXPORT & CLOUD HOOK ===== */
 
 const SF_FIELDS=[
   "track","date","event","car","class","session","cond","temp",
@@ -33,6 +33,8 @@ teamLogs=teamLogs.map(migrateSetupLog);
 let __idbPromise=null;
 let __photoCounts={};
 let __pendingPhotos=[];
+let __pendingDeleteLogIds=new Set();
+let garagePageLimit=60;
 let __setupCardTheme="dark";
 let __lastSetupCardUrl="";
 let __lastSetupCardFile="setup-sheet.png";
@@ -102,6 +104,48 @@ async function refreshPhotoCounts(){
     all.forEach(p=>{if(p&&p.logId)__photoCounts[p.logId]=(__photoCounts[p.logId]||0)+1;});
   }catch(e){}
 }
+async function idbGetAllPhotos(){
+  try{
+    const db=await openGarageDB();
+    return await new Promise((res,rej)=>{
+      const tx=db.transaction("photos","readonly");
+      const req=tx.objectStore("photos").getAll();
+      req.onsuccess=()=>res((req.result||[]).filter(p=>p&&p.id&&p.logId&&p.dataUrl));
+      req.onerror=()=>rej(req.error);
+    });
+  }catch(e){return [];}
+}
+async function idbRestorePhotos(list,isMerge){
+  if(!Array.isArray(list))return;
+  const db=await openGarageDB();
+  if(!isMerge){
+    await new Promise((res,rej)=>{
+      const tx=db.transaction("photos","readwrite");
+      tx.objectStore("photos").clear();
+      tx.oncomplete=()=>res(true);
+      tx.onerror=()=>rej(tx.error);
+    });
+  }
+  const existingIds=isMerge?new Set((await idbGetAllPhotos()).map(p=>p.id)):new Set();
+  for(const p of list){
+    if(!p||!p.id||!p.logId||typeof p.dataUrl!=="string"||!/^data:image\//i.test(p.dataUrl))continue;
+    if(isMerge&&existingIds.has(p.id))continue;
+    try{await idbPutPhoto({id:String(p.id),logId:String(p.logId),dataUrl:p.dataUrl,createdAt:Number(p.createdAt)||Date.now()});}catch(e){}
+  }
+}
+async function sweepOrphanPhotos(){
+  try{
+    const all=await idbGetAllPhotos();
+    if(!all.length)return;
+    const validIds=new Set(teamLogs.map(l=>l.id));
+    for(const p of all){
+      if(!validIds.has(p.logId)&&!__pendingDeleteLogIds.has(p.logId)){
+        await idbDeletePhoto(p.id);
+      }
+    }
+  }catch(e){}
+}
+
 function compressImageFile(file){
   return new Promise((resolve,reject)=>{
     const reader=new FileReader();
@@ -128,15 +172,21 @@ function compressImageFile(file){
 function openPhotoLightbox(dataUrl){
   $("lb-img").src=dataUrl;
   $("photo-lightbox").classList.add("open");
+  if(typeof pushLightboxHistory==="function")pushLightboxHistory();
 }
-$("lb-close").addEventListener("click",()=>$("photo-lightbox").classList.remove("open"));
-$("photo-lightbox").addEventListener("click",(e)=>{if(e.target===$("photo-lightbox"))$("photo-lightbox").classList.remove("open");});
+function closePhotoLightbox(){
+  if(typeof popLightboxHistory==="function")popLightboxHistory(false);
+  else $("photo-lightbox").classList.remove("open");
+}
+$("lb-close").addEventListener("click",closePhotoLightbox);
+$("photo-lightbox").addEventListener("click",(e)=>{if(e.target===$("photo-lightbox"))closePhotoLightbox();});
 
 async function renderEditPhotoStrip(logId){
   const strip=$("sf-photo-strip");if(!strip)return;
   const saved=logId?await idbGetPhotosByLog(logId):[];
   const all=[...saved.map(p=>({...p,persisted:true})),...__pendingPhotos.map(p=>({...p,persisted:false}))];
   strip.innerHTML=all.map(p=>`<div class="photo-thumb"><img src="${p.dataUrl}" alt="Attached setup photo" data-lb-src="${p.dataUrl}"><button type="button" class="photo-del" data-del-photo="${esc(p.id)}" data-persisted="${p.persisted?"1":"0"}" aria-label="Remove photo">×</button></div>`).join("");
+  const hint=$("sf-photo-hint");if(hint){const allPh=await idbGetAllPhotos();const kb=Math.round((allPh.reduce((s,x)=>s+((x.dataUrl||"").length*0.75),0))/1024);hint.textContent=allPh.length?`${allPh.length} photo${allPh.length>1?"s":""} stored offline (~${kb>=1024?(kb/1024).toFixed(1)+" MB":kb+" KB"})`:"Auto-resized to keep offline storage light";}
 }
 
 /* ===== HELPERS ===== */
@@ -144,16 +194,22 @@ function updateGarageBadge(){
   const b=$("nav-garage-badge");
   if(b){b.textContent=String(teamLogs.length);b.classList.toggle("show",teamLogs.length>0);}
 }
-function isCoilClass(cls){return /Late Model|Modified|Micro/i.test(cls||"");}
+function isCoilClass(cls){return /Late Model|Modified|Micro|SxS|UTV|Motocross|Supercross|ATV|Quad/i.test(cls||"");}
 function syncSetupClassLabels(cls){
+  const isMx=/Motocross|Supercross/i.test(cls||"");
+  const isSxs=/SxS|UTV/i.test(cls||"");
+  const isAtv=/ATV|Quad/i.test(cls||"");
   const isCoil=isCoilClass(cls);
   const bl=$("sf-bar-lbl"),hl=$("sf-ht-lbl"),al=$("sf-aero-lbl");
-  if(bl)bl.textContent=isCoil?"Spring Rate":"Torsion Bar";
-  if(hl)hl.textContent=isCoil?"Ride Ht (in)":"Block / Ht (in)";
-  if(al)al.textContent=/Non-Wing|Midget|Silver Crown/i.test(cls)?"Nose / Aero Note":(isCoil?"Spoiler / Nose / Aero":"Wing / Slider");
+  if(bl)bl.textContent=isMx?"Fork / Clicks":(isAtv?"Shock / Spring":(isCoil?"Spring Rate":"Torsion Bar"));
+  if(hl)hl.textContent=isMx?"Sag / Ht (mm)":(isCoil?"Ride Ht (in)":"Block / Ht (in)");
+  if(al)al.textContent=isMx?"Map / Gearing":(isSxs?"Clutch / Turbo":(isAtv?"Sprocket / Jet":(/Non-Wing|Midget|Silver Crown/i.test(cls)?"Nose / Aero Note":(isCoil?"Spoiler / Nose / Aero":"Wing / Slider"))));
 }
 function mapRaceDiscToGarageClass(disc,series){
   const d=String(disc||""),s=String(series||"");
+  if(d.includes("SxS / UTV"))return "SxS / UTV";
+  if(d.includes("Motocross"))return "Motocross / Supercross";
+  if(d.includes("ATV Racing"))return "ATV / Quad";
   if(d.includes("410 Non-Wing"))return "410 Non-Wing";
   if(d.includes("410 Winged"))return "410 Winged";
   if(d.includes("Silver Crown"))return "Silver Crown";
@@ -229,6 +285,19 @@ function renderProfilesBar(){
     carProfiles.map(p=>`<button type="button" class="qchip ${aid===p.id?"active-gold":""}" data-prof-pick="${esc(p.id)}">${esc(p.name)}</button>`).join("");
 }
 
+
+function renderSetupWearList(isNewOrDup){
+  const sec=$("sf-parts-section"),box=$("sf-parts-list");if(!sec||!box)return;
+  if(!isNewOrDup||!garageParts.length){sec.style.display="none";box.innerHTML="";return;}
+  sec.style.display="block";
+  const lapVal=Math.max(1,parseInt($("sf-laps").value,10)||0);
+  box.innerHTML=garageParts.map(pt=>{
+    const defStep=pt.unit==="laps"?(lapVal||10):1;
+    const used=Number(pt.used)||0,max=Math.max(1,Number(pt.max)||15);
+    return `<div class="wear-row"><label><input type="checkbox" data-wear-id="${esc(pt.id)}"><span style="overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${esc(pt.name)} <span style="color:var(--muted);font-weight:600;font-size:11px;">(${used}/${max} ${esc(pt.unit)})</span></span></label><input type="number" min="1" step="1" value="${defStep}" data-wear-step="${esc(pt.id)}" aria-label="Increment for ${esc(pt.name)}"></div>`;
+  }).join("");
+}
+
 /* ===== SETUP EDIT SHEET ===== */
 function openSetupSheet(prefill,mode){
   const form=$("setup-form");if(form)form.reset();
@@ -251,6 +320,7 @@ function openSetupSheet(prefill,mode){
   });
   syncSetupClassLabels($("sf-class").value);
   formatGarageStagger(false);
+  renderSetupWearList(!isEdit);
   renderEditPhotoStrip(isEdit?d.id:"");
   openSheet("setup-sheet");
 }
@@ -584,11 +654,37 @@ function exportGarageCsv(){
   showToast(`Exported ${teamLogs.length} log${teamLogs.length>1?"s":""} to CSV!`);
 }
 
+
+async function parseSupabaseAuthHash(){
+  try{
+    const h=window.location.hash||"";
+    if(!h.includes("access_token="))return;
+    const cfg=CONFIG.cloudSync||{};
+    if(!cfg.enabled||!cfg.url||!cfg.anonKey)return;
+    const sp=new URLSearchParams(h.slice(1));
+    const tok=sp.get("access_token");
+    if(!tok)return;
+    localStorage.setItem("sprint2027_cloud_token",tok);
+    let uid="";
+    try{
+      const r=await fetch(`${cfg.url.replace(/\/+$/,"")}/auth/v1/user`,{headers:{apikey:cfg.anonKey,Authorization:"Bearer "+tok}});
+      if(r.ok){const u=await r.json();uid=u.id||"";if(u.email)localStorage.setItem("sprint2027_cloud_email",u.email);}
+    }catch(e){}
+    if(!uid){
+      try{const b64=tok.split(".")[1].replace(/-/g,"+").replace(/_/g,"/");const claims=JSON.parse(atob(b64));uid=claims.sub||"";}catch(e){}
+    }
+    if(uid)localStorage.setItem("sprint2027_cloud_uid",uid);
+    try{if(typeof replaceCurrentUrl==="function")replaceCurrentUrl(window.location.pathname+window.location.search);else window.history.replaceState(window.history.state,"",window.location.pathname+window.location.search);}catch(e){}
+    showToast("Signed in to Team Garage Cloud!");
+    switchTab("garage");renderCloudSheet();openSheet("cloud-sheet");
+  }catch(e){}
+}
+
 /* ===== OPTIONAL SUPABASE CLOUD SYNC ADAPTER ===== */
 function renderCloudSheet(){
   const body=$("cloud-body");const cfg=CONFIG.cloudSync||{};
   if(!cfg.enabled||!cfg.url||!cfg.anonKey){
-    body.innerHTML=`<div class="sf-section"><div class="section-lbl">Local-Only Mode Active</div><p style="font-size:13px;color:var(--text-2);line-height:1.55;">All setups, profiles, photos &amp; parts counters are currently stored privately on this device ($0, zero login).<br><br>To enable multi-device crew sync with <strong>Supabase</strong>, run <code>supabase/schema.sql</code> from your v25 ZIP and set <code>CONFIG.cloudSync = { enabled: true, provider: "supabase", url, anonKey }</code> inside <code>app.js</code>.</p></div>`;
+    body.innerHTML=`<div class="sf-section"><div class="section-lbl">Local-Only Mode Active</div><p style="font-size:13px;color:var(--text-2);line-height:1.55;">All setups, profiles, photos &amp; parts counters are currently stored privately on this device ($0, zero login).<br><br>To enable multi-device crew sync with <strong>Supabase</strong>, run <code>supabase/schema.sql</code> from your v28 ZIP and set <code>CONFIG.cloudSync = { enabled: true, provider: "supabase", url, anonKey }</code> inside <code>app.js</code>.</p></div>`;
     return;
   }
   const tok=localStorage.getItem("sprint2027_cloud_token")||"";
@@ -598,14 +694,15 @@ function renderCloudSheet(){
     :`<div class="sf-section"><div class="section-lbl">Sign In (Magic Link)</div><div style="display:flex;gap:8px;"><input type="text" id="cl-email" placeholder="team@example.com" style="flex:1;"><button type="button" class="btn btn-gold" id="cl-login">Send Link</button></div></div>`;
   if($("cl-login"))$("cl-login").onclick=async()=>{
     const email=$("cl-email").value.trim();if(!email)return;
-    try{const r=await fetch(`${cfg.url}/auth/v1/otp`,{method:"POST",headers:{"Content-Type":"application/json",apikey:cfg.anonKey},body:JSON.stringify({email})});if(!r.ok)throw new Error("HTTP "+r.status);showToast("Magic link sent to "+email);}catch(err){showToast("Cloud login failed");}
+    const redir=encodeURIComponent(getLiveSiteUrl()||CONFIG.siteUrl);
+    try{const r=await fetch(`${cfg.url.replace(/\/+$/,"")}/auth/v1/otp?redirect_to=${redir}`,{method:"POST",headers:{"Content-Type":"application/json",apikey:cfg.anonKey},body:JSON.stringify({email,create_user:true})});if(!r.ok)throw new Error("HTTP "+r.status);showToast("Magic link sent to "+email);}catch(err){showToast("Cloud login failed");}
   };
-  if($("cl-out"))$("cl-out").onclick=()=>{localStorage.removeItem("sprint2027_cloud_token");localStorage.removeItem("sprint2027_cloud_uid");renderCloudSheet();};
+  if($("cl-out"))$("cl-out").onclick=()=>{localStorage.removeItem("sprint2027_cloud_token");localStorage.removeItem("sprint2027_cloud_uid");localStorage.removeItem("sprint2027_cloud_email");renderCloudSheet();};
   if($("cl-push"))$("cl-push").onclick=async()=>{
-    try{const r=await fetch(`${cfg.url}/rest/v1/team_garage_state`,{method:"POST",headers:{"Content-Type":"application/json",apikey:cfg.anonKey,Authorization:"Bearer "+tok,Prefer:"resolution=merge-duplicates"},body:JSON.stringify({user_id:uid,updated_at:new Date().toISOString(),team_logs:teamLogs,car_profiles:carProfiles,garage_parts:garageParts,pit_notes:pitNotes,fav_tracks:[...favTracks],pick_ids:[...picks].map(i=>IDX_TO_ID[i]).filter(Boolean)})});if(!r.ok)throw new Error("HTTP "+r.status);showToast("Synced Garage to cloud!");}catch(err){showToast("Cloud push failed");}
+    try{const r=await fetch(`${cfg.url.replace(/\/+$/,"")}/rest/v1/team_garage_state`,{method:"POST",headers:{"Content-Type":"application/json",apikey:cfg.anonKey,Authorization:"Bearer "+tok,Prefer:"resolution=merge-duplicates"},body:JSON.stringify({user_id:uid,updated_at:new Date().toISOString(),team_logs:teamLogs,car_profiles:carProfiles,garage_parts:garageParts,pit_notes:pitNotes,fav_tracks:[...favTracks],pick_ids:[...picks].map(i=>IDX_TO_ID[i]).filter(Boolean)})});if(r.status===401){localStorage.removeItem("sprint2027_cloud_token");localStorage.removeItem("sprint2027_cloud_uid");renderCloudSheet();showToast("Session expired — sign in again");return;}if(!r.ok)throw new Error("HTTP "+r.status);showToast("Synced Garage to cloud!");}catch(err){showToast("Cloud push failed");}
   };
   if($("cl-pull"))$("cl-pull").onclick=async()=>{
-    try{const r=await fetch(`${cfg.url}/rest/v1/team_garage_state?user_id=eq.${encodeURIComponent(uid)}&select=*`,{headers:{apikey:cfg.anonKey,Authorization:"Bearer "+tok}});const arr=await r.json();if(!arr||!arr[0]){showToast("No cloud backup found yet");return;}const d=arr[0];if(Array.isArray(d.team_logs)){teamLogs=d.team_logs.map(migrateSetupLog);saveTeamLogs();}if(Array.isArray(d.car_profiles)){carProfiles=d.car_profiles;saveCarProfiles();}if(Array.isArray(d.garage_parts)){garageParts=d.garage_parts;saveGarageParts();}renderGarageTab();showToast("Pulled Garage from cloud!");}catch(err){showToast("Cloud pull failed");}
+    try{const r=await fetch(`${cfg.url.replace(/\/+$/,"")}/rest/v1/team_garage_state?user_id=eq.${encodeURIComponent(uid)}&select=*`,{headers:{apikey:cfg.anonKey,Authorization:"Bearer "+tok}});if(r.status===401){localStorage.removeItem("sprint2027_cloud_token");localStorage.removeItem("sprint2027_cloud_uid");renderCloudSheet();showToast("Session expired — sign in again");return;}const arr=await r.json();if(!arr||!arr[0]){showToast("No cloud backup found yet");return;}const d=arr[0];if(Array.isArray(d.team_logs)){teamLogs=d.team_logs.map(migrateSetupLog);saveTeamLogs();}if(Array.isArray(d.car_profiles)){carProfiles=d.car_profiles;saveCarProfiles();}if(Array.isArray(d.garage_parts)){garageParts=d.garage_parts;saveGarageParts();}renderGarageTab();showToast("Pulled Garage from cloud!");}catch(err){showToast("Cloud pull failed");}
   };
 }
 
@@ -626,6 +723,7 @@ function renderDetailGarageSection(trackName){
 
 /* ===== GARAGE RENDERER (Cards / By Track / Night Progression) ===== */
 async function renderGarageTab(){
+  await sweepOrphanPhotos();
   await refreshPhotoCounts();
   populateSetupTrackLists();renderProfilesBar();updateGarageBadge();
   const q=($("gq").value||"").trim().toLowerCase();
@@ -666,7 +764,7 @@ async function renderGarageTab(){
   const grid=$("garage-grid");
   if(!list.length){
     grid.innerHTML=`<div class="empty">${teamLogs.length?"No saved logs match these filters.":"<strong>Your Team Garage is empty.</strong><br>Log chassis setups (bars/springs, shocks, stagger, gears, PSI, photos) and race results for any of the "+Object.keys(TRACK_COORDS).length+" tracks—or import your existing CSV sheet."}<br><button type="button" class="btn btn-gold" style="margin-top:11px;" id="gar-empty-new">+ Log First Setup</button></div>`;
-    const en=$("gar-empty-new");if(en)en.onclick=()=>openSetupSheet(null,"new");return;
+    const en=$("gar-empty-new");if(en)en.onclick=()=>openSetupSheet(null,"new");if($("gar-load-more-wrap"))$("gar-load-more-wrap").style.display="none";return;
   }
 
   /* VIEW 2: BY TRACK SUMMARY & BEST SETUP */
@@ -681,6 +779,7 @@ async function renderGarageTab(){
       const fm=finishBadgeMeta(best.finish);
       return `<article class="gcard"><div class="gcard-top"><div class="gcard-fin ${fm.cls}"><span class="gf-lbl">BEST</span><span class="gf-val">${esc(fm.val)}</span><span class="gf-sub">${arr.length} log${arr.length>1?"s":""}</span></div><div style="min-width:0;flex:1;"><div class="rtitle">${esc(tName)}</div><div class="rtrack">Wins: ${wins} • Top 5s: ${t5} • Avg Fin: ${avg}</div><div class="rmeta">Best setup: ${esc(best.date)}${best.gear?" • Gear "+esc(best.gear):""}${best.stagger?' • Stag '+esc(best.stagger)+'"':""}${best.bestLap?" • "+esc(best.bestLap)+"s":""}</div></div></div><div class="gcard-foot"><button type="button" class="gbtn-sm" data-filter-track="${esc(tName)}">Show All (${arr.length})</button><div class="gcard-btns"><button type="button" class="gbtn-sm" data-log-view="${esc(best.id)}">View Best</button><button type="button" class="gbtn-sm" data-log-dup="${esc(best.id)}">Clone Best</button></div></div></article>`;
     }).join("");
+    if($("gar-load-more-wrap"))$("gar-load-more-wrap").style.display="none";
     return;
   }
 
@@ -700,16 +799,20 @@ async function renderGarageTab(){
       }).join("");
       return `<div style="grid-column:1 / -1;"><div class="section-lbl" style="margin-top:4px;">${esc(t0.track)} — ${esc(t0.date)} (${arr.length} session${arr.length>1?"s":""})</div><div class="prog-wrap"><table class="prog-tbl"><thead><tr><th>Field</th>${arr.map(x=>`<th>${esc(x.session||"Session")}</th>`).join("")}</tr></thead><tbody>${rowsHtml}</tbody></table></div></div>`;
     }).join("");
+    if($("gar-load-more-wrap"))$("gar-load-more-wrap").style.display="none";
     return;
   }
 
   /* VIEW 1: CARDS (clamped pit notes, read-only tap-to-view, photo count badge) */
-  grid.innerHTML=list.map(l=>{
+  const gSlice=list.slice(0,garagePageLimit);
+  grid.innerHTML=gSlice.map(l=>{
     const isCoil=isCoilClass(l.class),fm=finishBadgeMeta(l.finish),cmpOn=compareIds.includes(l.id),pCnt=__photoCounts[l.id]||0;
     const rearBar=l.rrBar||l.lrBar?`${l.lrBar||"-"} / ${l.rrBar||"-"}`:"";
     const specTiles=[{lbl:"Gear",val:l.gear},{lbl:isCoil?"LR/RR Spr":"LR/RR Bar",val:rearBar},{lbl:"Stagger",val:l.stagger?`${l.stagger}"`:""},{lbl:"LR/RR PSI",val:(l.lrPsi||l.rrPsi)?`${l.lrPsi||"-"} / ${l.rrPsi||"-"}`:""},{lbl:"Best Lap",val:l.bestLap?l.bestLap+"s":""},{lbl:"Tires",val:l.tire},{lbl:"Feel",val:l.feel},{lbl:"Heat",val:l.heat}].filter(s=>s.val).slice(0,8);
     return `<article class="gcard ${cmpOn?"cmp-on":""}" data-log-id="${esc(l.id)}"><div class="gcard-main" role="button" tabindex="0" data-log-view="${esc(l.id)}"><div class="gcard-top"><div class="gcard-fin ${fm.cls}"><span class="gf-lbl">FIN</span><span class="gf-val">${esc(fm.val)}</span><span class="gf-sub">${l.start?"St "+esc(l.start):esc(l.session||"")}</span></div><div style="min-width:0;flex:1;"><div class="rcard-kicker"><span class="rk-series">${esc(l.class||"Race Car")}</span>${l.cond?`<span class="rtag t-note">${esc(l.cond)}</span>`:""}${pCnt?`<span class="g-photo-badge">${pCnt} Photo${pCnt>1?"s":""}</span>`:""}${l.isSample?'<span class="rtag t-crown">SAMPLE</span>':""}</div><div class="rtitle">${esc(l.track)}</div><div class="rtrack">${esc(l.date)}${l.car?" • "+esc(l.car):""}</div>${l.event?`<div class="rmeta">${esc(l.event)}</div>`:""}</div></div>${specTiles.length?`<div class="gcard-specs" style="margin-top:8px;">${specTiles.map(t=>`<div class="gspec"><span>${esc(t.lbl)}</span><strong>${esc(t.val)}</strong></div>`).join("")}</div>`:""}${l.changes?`<div class="rmeta g-note-clamp" style="margin-top:6px;"><strong style="color:var(--gold-text);">Changes:</strong> ${esc(l.changes)}</div>`:""}${l.notes?`<div class="rmeta g-note-clamp" style="margin-top:3px;">${esc(l.notes)}</div>`:""}</div><div class="gcard-foot"><label class="g-cmp-lbl"><input type="checkbox" data-cmp-id="${esc(l.id)}" ${cmpOn?"checked":""}> Compare</label><div class="gcard-btns"><button type="button" class="gbtn-sm" data-log-view="${esc(l.id)}">View</button><button type="button" class="gbtn-sm" data-log-edit="${esc(l.id)}">Edit</button><button type="button" class="gbtn-sm" data-log-dup="${esc(l.id)}">Clone</button><button type="button" class="gbtn-sm" data-log-share="${esc(l.id)}">Share</button><button type="button" class="gbtn-sm danger" data-log-del="${esc(l.id)}">Del</button></div></div></article>`;
   }).join("");
+  const gWrap=$("gar-load-more-wrap"),gMore=$("gar-btn-more");
+  if(gWrap&&gMore){const rem=list.length-gSlice.length;if(rem>0){gWrap.style.display="flex";gMore.textContent=`Show ${Math.min(60,rem)} More (${rem} left)`;}else{gWrap.style.display="none";}}
 }
 
 /* ===== COMPARE DIFF SHEET (adds Event, splits Class & Car, adds units!) ===== */
@@ -763,13 +866,22 @@ function deleteSetupLogWithUndo(id){
   if($("view-setup-sheet").classList.contains("open"))closeSheet("view-setup-sheet");
   renderGarageTab();if(currentTab==="tracks")renderTracksTab();
   if($("detail-sheet").classList.contains("open")&&activeDetailTrack)renderDetailGarageSection(activeDetailTrack);
+  __pendingDeleteLogIds.add(id);
   let undone=false;
-  showToast("Deleted setup log",()=>{undone=true;teamLogs=prev;saveTeamLogs();renderGarageTab();if(currentTab==="tracks")renderTracksTab();if($("detail-sheet").classList.contains("open")&&activeDetailTrack)renderDetailGarageSection(activeDetailTrack);showToast("Restored setup log");});
-  setTimeout(()=>{if(!undone)idbDeletePhotosForLog(id);},5200);
+  showToast("Deleted setup log",()=>{undone=true;__pendingDeleteLogIds.delete(id);teamLogs=prev;saveTeamLogs();renderGarageTab();if(currentTab==="tracks")renderTracksTab();if($("detail-sheet").classList.contains("open")&&activeDetailTrack)renderDetailGarageSection(activeDetailTrack);showToast("Restored setup log");});
+  setTimeout(()=>{__pendingDeleteLogIds.delete(id);if(!undone)idbDeletePhotosForLog(id);},5200);
 }
 
 /* ===== EVENT WIRING ===== */
 $("sf-class").addEventListener("change",(e)=>syncSetupClassLabels(e.target.value));
+if($("sf-laps"))$("sf-laps").addEventListener("input",()=>{
+  const lv=Math.max(1,parseInt($("sf-laps").value,10)||0);if(!lv||!$("sf-parts-list"))return;
+  garageParts.filter(p=>p.unit==="laps").forEach(pt=>{
+    const cb=$("sf-parts-list").querySelector(`input[data-wear-id="${pt.id}"]`);
+    const st=$("sf-parts-list").querySelector(`input[data-wear-step="${pt.id}"]`);
+    if(st&&cb&&!cb.checked)st.value=String(lv);
+  });
+});
 $("sf-rrCirc").addEventListener("input",()=>formatGarageStagger(true));
 $("sf-lrCirc").addEventListener("input",()=>formatGarageStagger(true));
 $("sf-open-calc").addEventListener("click",()=>{calcQC();calcSpr();calcWt();calcStag();openSheet("calc-sheet");});
@@ -807,7 +919,7 @@ $("m-garage").addEventListener("click",()=>{closeSheet("menu-sheet");switchTab("
 
 /* Race-day forecast prefill (falls back to current weather if event date outside 16-day window) */
 $("ds-log-setup-btn").addEventListener("click",()=>{
-  const ev=activeDetailEvent;const wx=weatherCache.get(activeDetailTrack);let wxStr="";
+  const ev=activeDetailEvent;const wx=getWxData(activeDetailTrack);let wxStr="";
   if(wx&&wx.daily&&ev&&ev.startIso){
     const di=wx.daily.time.indexOf(ev.startIso);
     if(di>=0){
@@ -881,6 +993,16 @@ $("setup-form").addEventListener("submit",async(e)=>{
     for(const p of __pendingPhotos){try{await idbPutPhoto({...p,logId});}catch(err){}}
     __pendingPhotos=[];
   }
+  let wearUpdated=0;
+  if(!existingId&&$("sf-parts-list")){
+    $("sf-parts-list").querySelectorAll("input[data-wear-id]:checked").forEach(cb=>{
+      const pid=cb.dataset.wearId;const pt=garageParts.find(x=>x.id===pid);if(!pt)return;
+      const stEl=$("sf-parts-list").querySelector(`input[data-wear-step="${pid}"]`);
+      const step=Math.max(1,parseInt((stEl&&stEl.value)||"1",10)||1);
+      pt.used=(Number(pt.used)||0)+step;wearUpdated++;
+    });
+    if(wearUpdated)saveGarageParts();
+  }
   garageDefaults={...garageDefaults,carLabel:entry.car||garageDefaults.carLabel,carClass:entry.class||garageDefaults.carClass};
   saveGarageDefaults();saveTeamLogs();
   trackEvent("/event/log-setup",track,{gaEvent:"log_setup",track_name:track,car_class:entry.class||"",action:existingId?"edit":"create"});
@@ -888,10 +1010,12 @@ $("setup-form").addEventListener("submit",async(e)=>{
   if(currentTab==="garage")renderGarageTab();
   if(currentTab==="tracks")renderTracksTab();
   if($("detail-sheet").classList.contains("open")&&activeDetailTrack===track)renderDetailGarageSection(track);
-  showToast(existingId?"Setup & result updated!":`Saved setup for ${track}!`);
+  showToast(existingId?"Setup & result updated!":`Saved setup for ${track}${wearUpdated?` (+${wearUpdated} part${wearUpdated>1?"s":""} updated)`:""}!`);
 });
 
-["gq","g-track","g-car","g-class","g-cond","g-sort"].forEach(id=>{$(id).addEventListener("input",renderGarageTab);$(id).addEventListener("change",renderGarageTab);});
+["gq","g-track","g-car","g-class","g-cond","g-sort"].forEach(id=>{$(id).addEventListener("input",()=>{garagePageLimit=60;renderGarageTab();});$(id).addEventListener("change",()=>{garagePageLimit=60;renderGarageTab();});});
+if($("gar-btn-more"))$("gar-btn-more").addEventListener("click",()=>{garagePageLimit+=60;renderGarageTab();});
+if($("gar-btn-all"))$("gar-btn-all").addEventListener("click",()=>{garagePageLimit=99999;renderGarageTab();});
 $("gar-btn-reset").addEventListener("click",()=>{$("gq").value="";$("g-track").value="";$("g-car").value="";$("g-class").value="";$("g-cond").value="";$("g-sort").value="newest";renderGarageTab();});
 $("gar-btn-compare").addEventListener("click",openCompareSheet);
 $("gar-btn-cmp-clear").addEventListener("click",()=>{compareIds=[];renderGarageTab();});

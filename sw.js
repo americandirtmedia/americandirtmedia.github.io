@@ -1,38 +1,32 @@
 /*! © 2026-2027 American Dirt™ (American Dirt Media). All Rights Reserved. */
-const CACHE_NAME = 'american-dirt-2027-v25';
+const CACHE_NAME = 'american-dirt-2027-v28';
 const VENDOR_CACHE = 'american-dirt-vendor-v1';
 const VENDOR_HOSTS = new Set([
   'fonts.googleapis.com',
   'fonts.gstatic.com',
   'unpkg.com'
 ]);
-const CORE_ASSETS = [
-  './',
+
+const REQUIRED_ASSETS = [
   './index.html',
   './app.css',
-  './app.css?v=25',
   './app.js',
-  './app.js?v=25',
   './garage.js',
-  './garage.js?v=25',
   './races.json',
-  './manifest.json',
-  './manifest.json?v=25',
+  './manifest.json'
+];
+const OPTIONAL_ASSETS = [
   './logo.png',
   './icon-192.png',
-  './icon-512.png',
-  './icon-maskable-512.png',
-  './og-banner-1200x630.png',
-  './screenshots/narrow-home.png',
-  './screenshots/narrow-races.png',
-  './screenshots/narrow-garage.png',
-  './screenshots/wide-desktop.png'
+  './404.html'
 ];
 
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME)
-      .then((cache) => cache.addAll(CORE_ASSETS))
+    caches.open(CACHE_NAME).then(async (cache) => {
+      await cache.addAll(REQUIRED_ASSETS);
+      await Promise.allSettled(OPTIONAL_ASSETS.map((url) => cache.add(url)));
+    })
   );
 });
 
@@ -143,15 +137,15 @@ self.addEventListener('fetch', (event) => {
           return res;
         })
         .catch(() => {
-          if (matchedKey) return caches.match(matchedKey);
-          return caches.match('./index.html').then((cached) => cached || caches.match('./'));
+          if (matchedKey) return caches.match(matchedKey, { ignoreSearch: true });
+          return caches.match('./index.html', { ignoreSearch: true });
         })
     );
     return;
   }
 
   event.respondWith(
-    caches.match(req).then((cached) => {
+    caches.match(req, { ignoreSearch: true }).then((cached) => {
       const networkFetch = fetch(req).then((res) => {
         if (res && res.ok) {
           const copy = res.clone();

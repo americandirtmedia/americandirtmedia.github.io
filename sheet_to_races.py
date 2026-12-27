@@ -1,19 +1,20 @@
 #!/usr/bin/env python3
 """
-Google Sheet / Excel -> validated races.json builder for American Dirt™ v24.
+Google Sheet / Excel -> validated races.json builder for American Dirt™ v28.
 
 Usage:
   1. Export your Google Sheet as CSV (File -> Download -> Comma Separated Values).
   2. Run:
        python3 tools/sheet_to_races.py --input path/to/races_sheet.csv \
-         --existing races.json --output races.json --updated 2026-12-24 \
+         --existing races.json --output races.json --updated 2026-12-27 \
          --changelog "Updated 2027 schedules"
 
-Optional columns supported:
+Columns supported:
   isoDate,dateLabel,eventName,track,city,state,series,discipline,surface,
-  broadcast,note,isCrown,subClasses,id,status,watchUrl,ticketUrl,lat,lon
+  broadcast,note,isCrown,subClasses,id,status,watchUrl,ticketUrl,groupId,
+  eventTitle,lat,lon
 """
-import argparse, csv, datetime, json, os, re, sys
+import argparse, csv, datetime, json, os, re
 
 def make_stable_id(iso, track, event_name, series, used):
     ymd = iso.replace("-", "")[2:]
@@ -112,20 +113,24 @@ def main():
         status = r.get("status", "").strip().lower()
         watch_url = r.get("watchUrl", "").strip()
         ticket_url = r.get("ticketUrl", "").strip()
-        if status or watch_url or ticket_url:
+        group_id = r.get("groupId", "").strip()
+        event_title = r.get("eventTitle", "").strip()
+        if group_id or event_title:
+            entry.extend([status or "scheduled", watch_url, ticket_url, group_id, event_title])
+        elif status or watch_url or ticket_url:
             entry.extend([status or "scheduled", watch_url, ticket_url])
         out_races.append(entry)
 
     out_races.sort(key=lambda x: x[0])
     payload = {
         "copyright": base.get("copyright", "© 2026-2027 American Dirt™ (American Dirt Media). All Rights Reserved."),
-        "version": 24,
+        "version": 28,
         "updated": args.updated,
         "changelog": args.changelog or base.get("changelog", ""),
         "schema": [
             "isoDate","dateLabel","eventName","track","city","state","series",
             "discipline","surface","broadcast","note","isCrown","subClasses",
-            "id","status?","watchUrl?","ticketUrl?"
+            "id","status?","watchUrl?","ticketUrl?","groupId?","eventTitle?"
         ],
         "races": out_races,
         "trackCoords": dict(sorted(tc.items())),
