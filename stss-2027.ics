@@ -1,0 +1,314 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//American Dirt//2027 Race Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:STSS Modifieds 2027
+X-WR-CALDESC:Short Track Super Series
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ad-270312-3f72@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+STATUS:CONFIRMED
+SUMMARY:STSS Icebreaker — Selinsgrove Speedway
+LOCATION:Selinsgrove Speedway\, Selinsgrove\, PA
+DESCRIPTION:Short Track Super Series (Dirt Modifieds) | Watch: FloRacing | STSS 2027 Season Opener • Big Block Modifieds | https://americandirtmedia.github.io/?event=270312-3f72
+URL:https://americandirtmedia.github.io/?event=270312-3f72
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270313-e546@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+STATUS:CONFIRMED
+SUMMARY:STSS Speed Showcase — Port Royal Speedway
+LOCATION:Port Royal Speedway\, Port Royal\, PA
+DESCRIPTION:Short Track Super Series (Dirt Modifieds) | Watch: FloRacing | Speed Showcase • Big Block Modifieds | https://americandirtmedia.github.io/?event=270313-e546
+URL:https://americandirtmedia.github.io/?event=270313-e546
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270320-8752@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+STATUS:CONFIRMED
+SUMMARY:STSS 60 Over Special — Prelim Night — Bridgeport Motorsports Park
+LOCATION:Bridgeport Motorsports Park\, Swedesboro\, NJ
+DESCRIPTION:Short Track Super Series (Dirt Modifieds) | Watch: FloRacing | 60 Over Special Preliminary Night | https://americandirtmedia.github.io/?event=270320-8752
+URL:https://americandirtmedia.github.io/?event=270320-8752
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270321-4d5c@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+STATUS:CONFIRMED
+SUMMARY:STSS 60 Over Special — Bridgeport Motorsports Park
+LOCATION:Bridgeport Motorsports Park\, Swedesboro\, NJ
+DESCRIPTION:Short Track Super Series (Dirt Modifieds) | Watch: FloRacing | 60 Over Special Feature | https://americandirtmedia.github.io/?event=270321-4d5c
+URL:https://americandirtmedia.github.io/?event=270321-4d5c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270506-633b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+STATUS:CONFIRMED
+SUMMARY:STSS Adirondack Invasion — Airborne Park Speedway
+LOCATION:Airborne Park Speedway\, Plattsburgh\, NY
+DESCRIPTION:Short Track Super Series (Dirt Modifieds) | Watch: FloRacing | Battle of Plattsburgh (Rain date May 20) | https://americandirtmedia.github.io/?event=270506-633b
+URL:https://americandirtmedia.github.io/?event=270506-633b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270525-0134@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+STATUS:CONFIRMED
+SUMMARY:STSS Afton Action 50 — Afton Motorsports Park
+LOCATION:Afton Motorsports Park\, Afton\, NY
+DESCRIPTION:Short Track Super Series (Dirt Modifieds) | Watch: FloRacing | 50-lap Tuesday special (Rain date May 26) | https://americandirtmedia.github.io/?event=270525-0134
+URL:https://americandirtmedia.github.io/?event=270525-0134
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270620-4239@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+STATUS:CONFIRMED
+SUMMARY:STSS Slate Valley 67 — Devil's Bowl Speedway
+LOCATION:Devil's Bowl Speedway\, West Haven\, VT
+DESCRIPTION:Short Track Super Series (Dirt Modifieds) | Watch: FloRacing | 67-lap Sunday feature | https://americandirtmedia.github.io/?event=270620-4239
+URL:https://americandirtmedia.github.io/?event=270620-4239
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270630-952f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+STATUS:CONFIRMED
+SUMMARY:STSS Firecracker 50 — Fonda Speedway
+LOCATION:Fonda Speedway\, Fonda\, NY
+DESCRIPTION:Short Track Super Series (Dirt Modifieds) | Watch: FloRacing | Midweek Firecracker 50 | https://americandirtmedia.github.io/?event=270630-952f
+URL:https://americandirtmedia.github.io/?event=270630-952f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270715-1a16@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+STATUS:CONFIRMED
+SUMMARY:STSS Dave Machuga Memorial Outlaw Showdown — Outlaw Speedway
+LOCATION:Outlaw Speedway\, Dundee\, NY
+DESCRIPTION:Short Track Super Series (Dirt Modifieds) | Watch: FloRacing | Thursday Outlaw Showdown | https://americandirtmedia.github.io/?event=270715-1a16
+URL:https://americandirtmedia.github.io/?event=270715-1a16
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270720-5a2b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+STATUS:CONFIRMED
+SUMMARY:STSS King of the Valley — Lebanon Valley Speedway
+LOCATION:Lebanon Valley Speedway\, West Lebanon\, NY
+DESCRIPTION:Short Track Super Series (Dirt Modifieds) | Watch: FloRacing | King of the Valley (live schedule date\; Nov 20 release listed Aug 3) | https://americandirtmedia.github.io/?event=270720-5a2b
+URL:https://americandirtmedia.github.io/?event=270720-5a2b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270803-03c9@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270804
+STATUS:CONFIRMED
+SUMMARY:STSS Berks County Brawl — Action Track USA
+LOCATION:Action Track USA\, Kutztown\, PA
+DESCRIPTION:Short Track Super Series (Dirt Modifieds) | Watch: FloRacing | Berks County Brawl (live schedule date) | https://americandirtmedia.github.io/?event=270803-03c9
+URL:https://americandirtmedia.github.io/?event=270803-03c9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270916-ddce@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+STATUS:CONFIRMED
+SUMMARY:STSS Fonda 200 — Night 1 — Fonda Speedway
+LOCATION:Fonda Speedway\, Fonda\, NY
+DESCRIPTION:Short Track Super Series (Dirt Modifieds) | Watch: FloRacing | Fonda 200 Weekend Opener | https://americandirtmedia.github.io/?event=270916-ddce
+URL:https://americandirtmedia.github.io/?event=270916-ddce
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270917-7406@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+STATUS:CONFIRMED
+SUMMARY:STSS Fonda 200 — Night 2 — Fonda Speedway
+LOCATION:Fonda Speedway\, Fonda\, NY
+DESCRIPTION:Short Track Super Series (Dirt Modifieds) | Watch: FloRacing | Fonda 200 Qualifying & Prelims | https://americandirtmedia.github.io/?event=270917-7406
+URL:https://americandirtmedia.github.io/?event=270917-7406
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270918-c502@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+STATUS:CONFIRMED
+SUMMARY:STSS Fonda 200 — Finale — Fonda Speedway
+LOCATION:Fonda Speedway\, Fonda\, NY
+DESCRIPTION:Short Track Super Series (Dirt Modifieds) | Watch: FloRacing | 200-Lap Modified Crown Jewel (Rain date Sep 19) | https://americandirtmedia.github.io/?event=270918-c502
+URL:https://americandirtmedia.github.io/?event=270918-c502
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271008-b00d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+STATUS:CONFIRMED
+SUMMARY:Short Track SuperNationals 18 — Night 1 — Afton Motorsports Park
+LOCATION:Afton Motorsports Park\, Afton\, NY
+DESCRIPTION:Short Track Super Series (Dirt Modifieds) | Watch: FloRacing | Working Man's Race (Non-Points) | https://americandirtmedia.github.io/?event=271008-b00d
+URL:https://americandirtmedia.github.io/?event=271008-b00d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271009-b28d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+STATUS:CONFIRMED
+SUMMARY:Short Track SuperNationals 18 — Night 2 — Afton Motorsports Park
+LOCATION:Afton Motorsports Park\, Afton\, NY
+DESCRIPTION:Short Track Super Series (Dirt Modifieds) | Watch: FloRacing | Working Man's Race Finale (Non-Points\; RD Oct 10) | https://americandirtmedia.github.io/?event=271009-b28d
+URL:https://americandirtmedia.github.io/?event=271009-b28d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271015-7b40@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+STATUS:CONFIRMED
+SUMMARY:STSS Octoberfest — Night 1 — Hagerstown Speedway
+LOCATION:Hagerstown Speedway\, Hagerstown\, MD
+DESCRIPTION:Short Track Super Series (Dirt Modifieds) | Watch: FloRacing | Under the lights at Hagerstown | https://americandirtmedia.github.io/?event=271015-7b40
+URL:https://americandirtmedia.github.io/?event=271015-7b40
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271016-6d63@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+STATUS:CONFIRMED
+SUMMARY:STSS Octoberfest — Night 2 — Hagerstown Speedway
+LOCATION:Hagerstown Speedway\, Hagerstown\, MD
+DESCRIPTION:Short Track Super Series (Dirt Modifieds) | Watch: FloRacing | Octoberfest Finale (Rain date Oct 17) | https://americandirtmedia.github.io/?event=271016-6d63
+URL:https://americandirtmedia.github.io/?event=271016-6d63
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271021-709e@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271021
+DTEND;VALUE=DATE:20271022
+STATUS:CONFIRMED
+SUMMARY:STSS Hard Clay Finale — Orange County Fair Speedway
+LOCATION:Orange County Fair Speedway\, Middletown\, NY
+DESCRIPTION:Short Track Super Series (Dirt Modifieds) | Watch: FloRacing | Eastern States kickoff • Season Finale | https://americandirtmedia.github.io/?event=271021-709e
+URL:https://americandirtmedia.github.io/?event=271021-709e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

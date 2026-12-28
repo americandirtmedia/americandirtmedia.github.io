@@ -1,5 +1,5 @@
 /*! © 2026-2027 American Dirt™ (American Dirt Media). All Rights Reserved. */
-const CACHE_NAME = 'american-dirt-2027-v28';
+const CACHE_NAME = 'american-dirt-2027-v30';
 const VENDOR_CACHE = 'american-dirt-vendor-v1';
 const VENDOR_HOSTS = new Set([
   'fonts.googleapis.com',
@@ -92,7 +92,7 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(req.url);
 
-  // Stale-while-revalidate for Google Fonts & Leaflet CDN only (analytics & live APIs stay uncached)
+  // Stale-while-revalidate for Google Fonts & Leaflet CDN only
   if (url.origin !== self.location.origin) {
     if (!VENDOR_HOSTS.has(url.hostname)) return;
     event.respondWith(
@@ -111,35 +111,47 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  const dynamicMap = {
-    '/app.css': './app.css',
-    '/app.js': './app.js',
-    '/garage.js': './garage.js',
-    '/races.json': './races.json',
-    '/manifest.json': './manifest.json',
-    '/index.html': './index.html'
+  // Scope-aware matching so SEO subpages (/races/, /divisions/, /tracks/, /tools/) & /calendars/*.ics never overwrite ./index.html!
+  const scopePath = new URL(self.registration.scope).pathname;
+  const relPath = url.pathname.startsWith(scopePath) ? url.pathname.slice(scopePath.length) : url.pathname.replace(/^\/+/, '');
+  const rootCoreMap = {
+    '': './index.html',
+    'index.html': './index.html',
+    'app.css': './app.css',
+    'app.js': './app.js',
+    'garage.js': './garage.js',
+    'races.json': './races.json',
+    'manifest.json': './manifest.json'
   };
-  let matchedKey = null;
-  for (const suffix in dynamicMap) {
-    if (url.pathname.endsWith(suffix)) { matchedKey = dynamicMap[suffix]; break; }
-  }
-  const isDynamicCore = req.mode === 'navigate' || url.pathname.endsWith('/') || matchedKey !== null;
+  const matchedKey = Object.prototype.hasOwnProperty.call(rootCoreMap, relPath) ? rootCoreMap[relPath] : null;
+  const isSubPage = relPath.startsWith('races/') || relPath.startsWith('divisions/') || relPath.startsWith('tracks/') || relPath.startsWith('tools/') || relPath.startsWith('calendars/');
 
-  if (isDynamicCore) {
+  if (matchedKey !== null) {
     event.respondWith(
       fetch(req, { cache: 'no-cache' })
         .then((res) => {
           if (res && res.ok) {
             const copy = res.clone();
-            const key = matchedKey || './index.html';
-            caches.open(CACHE_NAME).then((cache) => cache.put(key, copy));
+            caches.open(CACHE_NAME).then((cache) => cache.put(matchedKey, copy));
           }
           return res;
         })
-        .catch(() => {
-          if (matchedKey) return caches.match(matchedKey, { ignoreSearch: true });
-          return caches.match('./index.html', { ignoreSearch: true });
+        .catch(() => caches.match(matchedKey, { ignoreSearch: true }))
+    );
+    return;
+  }
+
+  if (isSubPage || req.mode === 'navigate') {
+    event.respondWith(
+      fetch(req, { cache: 'no-cache' })
+        .then((res) => {
+          if (res && res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(req, copy));
+          }
+          return res;
         })
+        .catch(() => caches.match(req, { ignoreSearch: true }).then((c) => c || caches.match('./index.html', { ignoreSearch: true })))
     );
     return;
   }

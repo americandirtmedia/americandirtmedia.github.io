@@ -1,0 +1,1114 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//American Dirt//2027 Race Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:High Limit Racing 2027
+X-WR-CALDESC:High Limit 410 Winged Sprint Cars
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ad-270318-b355@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+STATUS:CONFIRMED
+SUMMARY:Blackjack Bash Season Opener — Night 1 — Las Vegas Motor Speedway
+LOCATION:Las Vegas Motor Speedway\, Las Vegas\, NV
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | NASCAR Crossover Weekend | https://americandirtmedia.github.io/?event=270318-b355
+URL:https://americandirtmedia.github.io/?event=270318-b355
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270319-35b4@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+STATUS:CONFIRMED
+SUMMARY:Blackjack Bash Season Opener — Night 2 — Las Vegas Motor Speedway
+LOCATION:Las Vegas Motor Speedway\, Las Vegas\, NV
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | NASCAR Crossover Weekend | https://americandirtmedia.github.io/?event=270319-35b4
+URL:https://americandirtmedia.github.io/?event=270319-35b4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270320-4992@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+STATUS:CONFIRMED
+SUMMARY:Blackjack Bash Season Opener — Finale — Las Vegas Motor Speedway
+LOCATION:Las Vegas Motor Speedway\, Las Vegas\, NV
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | NASCAR Crossover Weekend | https://americandirtmedia.github.io/?event=270320-4992
+URL:https://americandirtmedia.github.io/?event=270320-4992
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270325-20d3@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+STATUS:CONFIRMED
+SUMMARY:Travel + Leisure Cactus Classic — Night 1 — Central Arizona Raceway
+LOCATION:Central Arizona Raceway\, Casa Grande\, AZ
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | 3-night Arizona showcase | https://americandirtmedia.github.io/?event=270325-20d3
+URL:https://americandirtmedia.github.io/?event=270325-20d3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270326-b44a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+STATUS:CONFIRMED
+SUMMARY:Travel + Leisure Cactus Classic — Night 2 — Central Arizona Raceway
+LOCATION:Central Arizona Raceway\, Casa Grande\, AZ
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Cactus Classic Night 2 | https://americandirtmedia.github.io/?event=270326-b44a
+URL:https://americandirtmedia.github.io/?event=270326-b44a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270327-c9bb@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+STATUS:CONFIRMED
+SUMMARY:Travel + Leisure Cactus Classic — Finale — Central Arizona Raceway
+LOCATION:Central Arizona Raceway\, Casa Grande\, AZ
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Cactus Classic Finale | https://americandirtmedia.github.io/?event=270327-c9bb
+URL:https://americandirtmedia.github.io/?event=270327-c9bb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270402-6097@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+STATUS:CONFIRMED
+SUMMARY:Vado Doubleheader — Night 1 — Vado Speedway Park
+LOCATION:Vado Speedway Park\, Vado\, NM
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Expanded 2-night NM stop | https://americandirtmedia.github.io/?event=270402-6097
+URL:https://americandirtmedia.github.io/?event=270402-6097
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270403-6911@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+STATUS:CONFIRMED
+SUMMARY:Vado Doubleheader — Night 2 — Vado Speedway Park
+LOCATION:Vado Speedway Park\, Vado\, NM
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Vado Saturday finale | https://americandirtmedia.github.io/?event=270403-6911
+URL:https://americandirtmedia.github.io/?event=270403-6911
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270415-16ec@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+STATUS:CONFIRMED
+SUMMARY:Shelby County Showdown — Shelby County Speedway
+LOCATION:Shelby County Speedway\, Harlan\, IA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Midweek Series Thursday | https://americandirtmedia.github.io/?event=270415-16ec
+URL:https://americandirtmedia.github.io/?event=270415-16ec
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270416-20c2@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+STATUS:CONFIRMED
+SUMMARY:High Limit Series Debut — US-36 Raceway
+LOCATION:US-36 Raceway\, Osborn\, MO
+DESCRIPTION:High Limit Racing / POWRi 410 (410 Winged) | Watch: FloRacing | POWRi show-up points | https://americandirtmedia.github.io/?event=270416-20c2
+URL:https://americandirtmedia.github.io/?event=270416-20c2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270417-312a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+STATUS:CONFIRMED
+SUMMARY:4th Annual Diamond Classic — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:High Limit Racing / POWRi 410 (410 Winged) | Watch: FloRacing | POWRi show-up points | https://americandirtmedia.github.io/?event=270417-312a
+URL:https://americandirtmedia.github.io/?event=270417-312a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270420-75b1@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+STATUS:CONFIRMED
+SUMMARY:Spring Jackpot — Eagle Raceway
+LOCATION:Eagle Raceway\, Eagle\, NE
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Midweek Series Tuesday | https://americandirtmedia.github.io/?event=270420-75b1
+URL:https://americandirtmedia.github.io/?event=270420-75b1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270422-7ad9@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270422
+DTEND;VALUE=DATE:20270423
+STATUS:CONFIRMED
+SUMMARY:High Limit Series Return — 34 Raceway
+LOCATION:34 Raceway\, West Burlington\, IA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Midweek Series Thursday | https://americandirtmedia.github.io/?event=270422-7ad9
+URL:https://americandirtmedia.github.io/?event=270422-7ad9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270429-de99@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+STATUS:CONFIRMED
+SUMMARY:High Limit Midweek Date TBD — Venue TBD
+LOCATION:Location TBA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | 1 scheduled Midweek date TBD | https://americandirtmedia.github.io/?event=270429-de99
+URL:https://americandirtmedia.github.io/?event=270429-de99
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270501-31e8@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+STATUS:CONFIRMED
+SUMMARY:Stockyard Stampede — Texas Motor Speedway
+LOCATION:Texas Motor Speedway\, Fort Worth\, TX
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | NASCAR Crossover Weekend | https://americandirtmedia.github.io/?event=270501-31e8
+URL:https://americandirtmedia.github.io/?event=270501-31e8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270504-a4dc@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+STATUS:CONFIRMED
+SUMMARY:High Limit Midweek Date TBD — Venue TBD
+LOCATION:Location TBA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | 1 scheduled Midweek date TBD | https://americandirtmedia.github.io/?event=270504-a4dc
+URL:https://americandirtmedia.github.io/?event=270504-a4dc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270507-a4e6@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+STATUS:CONFIRMED
+SUMMARY:Kansas City Clash — Lakeside Speedway
+LOCATION:Lakeside Speedway\, Kansas City\, KS
+DESCRIPTION:High Limit Racing / POWRi 410 (410 Winged) | Watch: FloRacing | NASCAR Crossover • POWRi pts | https://americandirtmedia.github.io/?event=270507-a4e6
+URL:https://americandirtmedia.github.io/?event=270507-a4e6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270508-ec50@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+STATUS:CONFIRMED
+SUMMARY:High Limit Series Return — Lake Ozark Speedway
+LOCATION:Lake Ozark Speedway\, Eldon\, MO
+DESCRIPTION:High Limit Racing / POWRi 410 (410 Winged) | Watch: FloRacing | POWRi show-up points | https://americandirtmedia.github.io/?event=270508-ec50
+URL:https://americandirtmedia.github.io/?event=270508-ec50
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270511-a3fb@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270512
+STATUS:CONFIRMED
+SUMMARY:Duel at Davenport — Davenport Speedway
+LOCATION:Davenport Speedway\, Davenport\, IA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Midweek Series Tuesday | https://americandirtmedia.github.io/?event=270511-a3fb
+URL:https://americandirtmedia.github.io/?event=270511-a3fb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270514-0d9b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+STATUS:CONFIRMED
+SUMMARY:Rayce Rudeen Foundation Race — Night 1 — Kokomo Speedway
+LOCATION:Kokomo Speedway\, Kokomo\, IN
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Prelim night at Kokomo | https://americandirtmedia.github.io/?event=270514-0d9b
+URL:https://americandirtmedia.github.io/?event=270514-0d9b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270515-731d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+STATUS:CONFIRMED
+SUMMARY:Rayce Rudeen Foundation Race — Finale — Kokomo Speedway
+LOCATION:Kokomo Speedway\, Kokomo\, IN
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | $26\,000-to-win Saturday | https://americandirtmedia.github.io/?event=270515-731d
+URL:https://americandirtmedia.github.io/?event=270515-731d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270525-afdb@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+STATUS:CONFIRMED
+SUMMARY:High Limit Midweek at Grandview — Grandview Speedway
+LOCATION:Grandview Speedway\, Bechtelsville\, PA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | $20\,000-to-win (RD May 26) | https://americandirtmedia.github.io/?event=270525-afdb
+URL:https://americandirtmedia.github.io/?event=270525-afdb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270528-174f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+STATUS:CONFIRMED
+SUMMARY:Bob Weikert Memorial — Night 1 — Port Royal Speedway
+LOCATION:Port Royal Speedway\, Port Royal\, PA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Memorial Day Weekend opener | https://americandirtmedia.github.io/?event=270528-174f
+URL:https://americandirtmedia.github.io/?event=270528-174f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270529-5501@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+STATUS:CONFIRMED
+SUMMARY:Bob Weikert Memorial — Night 2 — Port Royal Speedway
+LOCATION:Port Royal Speedway\, Port Royal\, PA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Prelim Night 2 | https://americandirtmedia.github.io/?event=270529-5501
+URL:https://americandirtmedia.github.io/?event=270529-5501
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270530-4cc8@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+STATUS:CONFIRMED
+SUMMARY:Bob Weikert Memorial — Finale — Port Royal Speedway
+LOCATION:Port Royal Speedway\, Port Royal\, PA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | $100\,000-to-win Crown Jewel | https://americandirtmedia.github.io/?event=270530-4cc8
+URL:https://americandirtmedia.github.io/?event=270530-4cc8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270604-79ab@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+STATUS:CONFIRMED
+SUMMARY:Battle at the 'Burg — Lawrenceburg Speedway
+LOCATION:Lawrenceburg Speedway\, Lawrenceburg\, IN
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Friday Indiana showcase | https://americandirtmedia.github.io/?event=270604-79ab
+URL:https://americandirtmedia.github.io/?event=270604-79ab
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270605-9de4@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+STATUS:CONFIRMED
+SUMMARY:Mace Thomas Classic — Butler Motor Speedway
+LOCATION:Butler Motor Speedway\, Quincy\, MI
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | One night only in Michigan | https://americandirtmedia.github.io/?event=270605-9de4
+URL:https://americandirtmedia.github.io/?event=270605-9de4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270608-7f2e@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270609
+STATUS:CONFIRMED
+SUMMARY:Eagle Nationals — Eagle Raceway
+LOCATION:Eagle Raceway\, Eagle\, NE
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | $55\,555-to-win Midweek jewel | https://americandirtmedia.github.io/?event=270608-7f2e
+URL:https://americandirtmedia.github.io/?event=270608-7f2e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270610-70b5@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+STATUS:CONFIRMED
+SUMMARY:High Limit Minnesota State Debut — I-94 emr Speedway
+LOCATION:I-94 emr Speedway\, Fergus Falls\, MN
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | First-ever MN High Limit race | https://americandirtmedia.github.io/?event=270610-70b5
+URL:https://americandirtmedia.github.io/?event=270610-70b5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270611-c7b3@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+STATUS:CONFIRMED
+SUMMARY:High Limit Series Debut — Granite City Motor Park
+LOCATION:Granite City Motor Park\, Sauk Rapids\, MN
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Minnesota doubleheader | https://americandirtmedia.github.io/?event=270611-c7b3
+URL:https://americandirtmedia.github.io/?event=270611-c7b3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270612-499b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+STATUS:CONFIRMED
+SUMMARY:High Limit Series Debut — Mississippi Thunder Speedway
+LOCATION:Mississippi Thunder Speedway\, Fountain City\, WI
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Upper Midwest finale | https://americandirtmedia.github.io/?event=270612-499b
+URL:https://americandirtmedia.github.io/?event=270612-499b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270702-14d8@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+STATUS:CONFIRMED
+SUMMARY:Freedom 251 — Night 1 — Mansfield Speedway
+LOCATION:Mansfield Speedway\, Mansfield\, OH
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | $20\,000-to-win • Series Debut | https://americandirtmedia.github.io/?event=270702-14d8
+URL:https://americandirtmedia.github.io/?event=270702-14d8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270703-7c31@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+STATUS:CONFIRMED
+SUMMARY:Freedom 251 — Finale — Mansfield Speedway
+LOCATION:Mansfield Speedway\, Mansfield\, OH
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | $51\,000-to-win ($251k weekend) | https://americandirtmedia.github.io/?event=270703-7c31
+URL:https://americandirtmedia.github.io/?event=270703-7c31
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270710-6f6d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+STATUS:CONFIRMED
+SUMMARY:High Limit West Virginia State Debut — West Virginia Motor Speedway
+LOCATION:West Virginia Motor Speedway\, Mineral Wells\, WV
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | First-ever WV High Limit race | https://americandirtmedia.github.io/?event=270710-6f6d
+URL:https://americandirtmedia.github.io/?event=270710-6f6d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270712-83df@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270712
+DTEND;VALUE=DATE:20270713
+STATUS:CONFIRMED
+SUMMARY:High Limit Midweek at Fremont — Fremont Speedway
+LOCATION:Fremont Speedway\, Fremont\, OH
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Monday kickoff to Kings Royal wk | https://americandirtmedia.github.io/?event=270712-83df
+URL:https://americandirtmedia.github.io/?event=270712-83df
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270714-8135@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+STATUS:CONFIRMED
+SUMMARY:Kings Royal Week: Double Down Duel$ — Eldora Speedway
+LOCATION:Eldora Speedway\, Rossburg\, OH
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Kings Royal Week Night 1 | https://americandirtmedia.github.io/?event=270714-8135
+URL:https://americandirtmedia.github.io/?event=270714-8135
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270715-10e7@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+STATUS:CONFIRMED
+SUMMARY:Kings Royal Week: Joker's Jackpot — Eldora Speedway
+LOCATION:Eldora Speedway\, Rossburg\, OH
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | $100\,000-to-win Thursday | https://americandirtmedia.github.io/?event=270715-10e7
+URL:https://americandirtmedia.github.io/?event=270715-10e7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270720-cb59@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+STATUS:CONFIRMED
+SUMMARY:Don Martin Memorial Silver Cup XXXVI — Lernerville Speedway
+LOCATION:Lernerville Speedway\, Sarver\, PA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | $25\,000-to-win Midweek classic | https://americandirtmedia.github.io/?event=270720-cb59
+URL:https://americandirtmedia.github.io/?event=270720-cb59
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270722-6bbc@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+STATUS:CONFIRMED
+SUMMARY:High Limit Series Debut — Selinsgrove Speedway
+LOCATION:Selinsgrove Speedway\, Selinsgrove\, PA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Midweek Series Thursday | https://americandirtmedia.github.io/?event=270722-6bbc
+URL:https://americandirtmedia.github.io/?event=270722-6bbc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270723-fe00@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+STATUS:CONFIRMED
+SUMMARY:High Limit Summer Doubleheader — Night 1 — Port Royal Speedway
+LOCATION:Port Royal Speedway\, Port Royal\, PA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | 2 nights at The Speed Palace | https://americandirtmedia.github.io/?event=270723-fe00
+URL:https://americandirtmedia.github.io/?event=270723-fe00
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270724-986e@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+STATUS:CONFIRMED
+SUMMARY:High Limit Summer Doubleheader — Night 2 — Port Royal Speedway
+LOCATION:Port Royal Speedway\, Port Royal\, PA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Port Royal Saturday finale | https://americandirtmedia.github.io/?event=270724-986e
+URL:https://americandirtmedia.github.io/?event=270724-986e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270727-b8b4@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270727
+DTEND;VALUE=DATE:20270728
+STATUS:CONFIRMED
+SUMMARY:High Limit Midweek Return — Bridgeport Motorsports Park
+LOCATION:Bridgeport Motorsports Park\, Swedesboro\, NJ
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Midweek Series Tuesday | https://americandirtmedia.github.io/?event=270727-b8b4
+URL:https://americandirtmedia.github.io/?event=270727-b8b4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270818-46e9@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+STATUS:CONFIRMED
+SUMMARY:West Coast Swing Opener — Santa Maria Speedway
+LOCATION:Santa Maria Speedway\, Nipomo\, CA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | 12-race West Coast kickoff | https://americandirtmedia.github.io/?event=270818-46e9
+URL:https://americandirtmedia.github.io/?event=270818-46e9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270819-981f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+STATUS:CONFIRMED
+SUMMARY:Thursday Night Thunderbowl — Thunderbowl Raceway
+LOCATION:Thunderbowl Raceway\, Tulare\, CA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | One night only in Tulare | https://americandirtmedia.github.io/?event=270819-981f
+URL:https://americandirtmedia.github.io/?event=270819-981f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270820-65a1@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+STATUS:CONFIRMED
+SUMMARY:Gold Rush Classic — Placerville Speedway
+LOCATION:Placerville Speedway\, Placerville\, CA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | High-banked CA bullring | https://americandirtmedia.github.io/?event=270820-65a1
+URL:https://americandirtmedia.github.io/?event=270820-65a1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270821-ad4d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+STATUS:CONFIRMED
+SUMMARY:Calistoga Doubleheader — Night 1 — Calistoga Speedway
+LOCATION:Calistoga Speedway\, Calistoga\, CA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Historic half-mile return | https://americandirtmedia.github.io/?event=270821-ad4d
+URL:https://americandirtmedia.github.io/?event=270821-ad4d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270822-7c2a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+STATUS:CONFIRMED
+SUMMARY:Calistoga Doubleheader — Night 2 — Calistoga Speedway
+LOCATION:Calistoga Speedway\, Calistoga\, CA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Calistoga Sunday finale | https://americandirtmedia.github.io/?event=270822-7c2a
+URL:https://americandirtmedia.github.io/?event=270822-7c2a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270826-ce4a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270826
+DTEND;VALUE=DATE:20270827
+STATUS:CONFIRMED
+SUMMARY:73rd Gold Cup Race of Champions — Prelim 1 — Silver Dollar Speedway
+LOCATION:Silver Dollar Speedway\, Chico\, CA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Gold Cup Prelim Night 1 • w/ NARC King of the West | https://americandirtmedia.github.io/?event=270826-ce4a
+URL:https://americandirtmedia.github.io/?event=270826-ce4a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270827-6c42@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+STATUS:CONFIRMED
+SUMMARY:73rd Gold Cup Race of Champions — Prelim 2 — Silver Dollar Speedway
+LOCATION:Silver Dollar Speedway\, Chico\, CA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Gold Cup Prelim Night 2 • w/ NARC King of the West | https://americandirtmedia.github.io/?event=270827-6c42
+URL:https://americandirtmedia.github.io/?event=270827-6c42
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270828-5fd4@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+STATUS:CONFIRMED
+SUMMARY:73rd Gold Cup Race of Champions — Finale — Silver Dollar Speedway
+LOCATION:Silver Dollar Speedway\, Chico\, CA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | $100\,073-to-win Crown Jewel • w/ NARC King of the West | https://americandirtmedia.github.io/?event=270828-5fd4
+URL:https://americandirtmedia.github.io/?event=270828-5fd4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270830-da02@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270830
+DTEND;VALUE=DATE:20270831
+STATUS:CONFIRMED
+SUMMARY:Showdown on the River — Douglas County Dirt Track
+LOCATION:Douglas County Dirt Track\, Roseburg\, OR
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Midweek Oregon stop | https://americandirtmedia.github.io/?event=270830-da02
+URL:https://americandirtmedia.github.io/?event=270830-da02
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270902-45bf@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+STATUS:CONFIRMED
+SUMMARY:Skagit Nationals — Prelim Night 1 — Skagit Speedway
+LOCATION:Skagit Speedway\, Alger\, WA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Skagit Nationals opener | https://americandirtmedia.github.io/?event=270902-45bf
+URL:https://americandirtmedia.github.io/?event=270902-45bf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270903-71da@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+STATUS:CONFIRMED
+SUMMARY:Skagit Nationals — Prelim Night 2 — Skagit Speedway
+LOCATION:Skagit Speedway\, Alger\, WA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Skagit Prelim Night 2 | https://americandirtmedia.github.io/?event=270903-71da
+URL:https://americandirtmedia.github.io/?event=270903-71da
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270904-3d2d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+STATUS:CONFIRMED
+SUMMARY:Skagit Nationals — Finale — Skagit Speedway
+LOCATION:Skagit Speedway\, Alger\, WA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | $126\,000-to-win Crown Jewel | https://americandirtmedia.github.io/?event=270904-3d2d
+URL:https://americandirtmedia.github.io/?event=270904-3d2d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270909-e683@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+STATUS:CONFIRMED
+SUMMARY:Tuscarora 50 — Night 1 — Port Royal Speedway
+LOCATION:Port Royal Speedway\, Port Royal\, PA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Juniata County Fair opener | https://americandirtmedia.github.io/?event=270909-e683
+URL:https://americandirtmedia.github.io/?event=270909-e683
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270910-3438@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+STATUS:CONFIRMED
+SUMMARY:Tuscarora 50 — Night Before the 50 — Port Royal Speedway
+LOCATION:Port Royal Speedway\, Port Royal\, PA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Tuscarora Night 2 | https://americandirtmedia.github.io/?event=270910-3438
+URL:https://americandirtmedia.github.io/?event=270910-3438
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270911-b0af@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+STATUS:CONFIRMED
+SUMMARY:Tuscarora 50 — Finale — Port Royal Speedway
+LOCATION:Port Royal Speedway\, Port Royal\, PA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | $60\,000-to-win Crown Jewel | https://americandirtmedia.github.io/?event=270911-b0af
+URL:https://americandirtmedia.github.io/?event=270911-b0af
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270917-1740@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+STATUS:CONFIRMED
+SUMMARY:Commonwealth Clash — Night 1 — Lernerville Speedway
+LOCATION:Lernerville Speedway\, Sarver\, PA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Expanded back to 2-day show | https://americandirtmedia.github.io/?event=270917-1740
+URL:https://americandirtmedia.github.io/?event=270917-1740
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270918-15ee@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+STATUS:CONFIRMED
+SUMMARY:Commonwealth Clash — Night 2 — Lernerville Speedway
+LOCATION:Lernerville Speedway\, Sarver\, PA
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Commonwealth Clash Finale | https://americandirtmedia.github.io/?event=270918-15ee
+URL:https://americandirtmedia.github.io/?event=270918-15ee
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270922-5496@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+STATUS:CONFIRMED
+SUMMARY:Midweek Mayhem — Kokomo Speedway
+LOCATION:Kokomo Speedway\, Kokomo\, IN
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | Wednesday warm-up to 4-Crown | https://americandirtmedia.github.io/?event=270922-5496
+URL:https://americandirtmedia.github.io/?event=270922-5496
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270924-03ce@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+STATUS:CONFIRMED
+SUMMARY:45th 4-Crown Nationals — Night 2 — Eldora Speedway
+LOCATION:Eldora Speedway\, Rossburg\, OH
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | High Limit 410 + USAC Midgets | https://americandirtmedia.github.io/?event=270924-03ce
+URL:https://americandirtmedia.github.io/?event=270924-03ce
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270925-e0d9@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+STATUS:CONFIRMED
+SUMMARY:45th Annual 4-Crown Nationals — Finale — Eldora Speedway
+LOCATION:Eldora Speedway\, Rossburg\, OH
+DESCRIPTION:High Limit Racing & USAC National (410 Winged / 410 Non-Wing) | Watch: FloRacing | HL 410 + USAC ($15k) + Midget/SC | https://americandirtmedia.github.io/?event=270925-e0d9
+URL:https://americandirtmedia.github.io/?event=270925-e0d9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271001-88ce@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+STATUS:CONFIRMED
+SUMMARY:High Limit at Lake Ozark — Lake Ozark Speedway
+LOCATION:Lake Ozark Speedway\, Eldon\, MO
+DESCRIPTION:High Limit Racing / POWRi 410 (410 Winged) | Watch: FloRacing | POWRi show-up points | https://americandirtmedia.github.io/?event=271001-88ce
+URL:https://americandirtmedia.github.io/?event=271001-88ce
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271002-d483@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+STATUS:CONFIRMED
+SUMMARY:Heartland of America Showdown — Lakeside Speedway
+LOCATION:Lakeside Speedway\, Kansas City\, KS
+DESCRIPTION:High Limit Racing / POWRi 410 (410 Winged) | Watch: FloRacing | NASCAR Crossover • POWRi pts | https://americandirtmedia.github.io/?event=271002-d483
+URL:https://americandirtmedia.github.io/?event=271002-d483
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271007-11e3@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+STATUS:CONFIRMED
+SUMMARY:17th Hockett / McMillin Memorial — Night 1 — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:High Limit / POWRi 410 / POWRi WAR (410 Winged / 410 Non-Wing) | Watch: FloRacing | Winged + Non-Wing Night 1 | https://americandirtmedia.github.io/?event=271007-11e3
+URL:https://americandirtmedia.github.io/?event=271007-11e3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271008-8ca2@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+STATUS:CONFIRMED
+SUMMARY:17th Hockett / McMillin Memorial — Night 2 — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:High Limit / POWRi 410 / POWRi WAR (410 Winged / 410 Non-Wing) | Watch: FloRacing | Winged + Non-Wing Night 2 | https://americandirtmedia.github.io/?event=271008-8ca2
+URL:https://americandirtmedia.github.io/?event=271008-8ca2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271009-e290@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+STATUS:CONFIRMED
+SUMMARY:17th Hockett / McMillin Memorial — Finale — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:High Limit / POWRi 410 / POWRi WAR (410 Winged / 410 Non-Wing) | Watch: FloRacing | $25\,000-to-win Saturday | https://americandirtmedia.github.io/?event=271009-e290
+URL:https://americandirtmedia.github.io/?event=271009-e290
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271015-d362@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+STATUS:CONFIRMED
+SUMMARY:All-In Championship Weekend — Night 1 — Texas Motor Speedway
+LOCATION:Texas Motor Speedway\, Fort Worth\, TX
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | High Limit Finale opener | https://americandirtmedia.github.io/?event=271015-d362
+URL:https://americandirtmedia.github.io/?event=271015-d362
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271016-98c0@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+STATUS:CONFIRMED
+SUMMARY:All-In Championship Weekend — Finale — Texas Motor Speedway
+LOCATION:Texas Motor Speedway\, Fort Worth\, TX
+DESCRIPTION:High Limit Racing (410 Winged) | Watch: FloRacing | High Limit Season Finale | https://americandirtmedia.github.io/?event=271016-98c0
+URL:https://americandirtmedia.github.io/?event=271016-98c0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,298 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//American Dirt//2027 Race Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ANEC National Enduro 2027
+X-WR-CALDESC:American National Enduro Championship
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ad-270206-5ef1@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+STATUS:CONFIRMED
+SUMMARY:ANEC Rd 1: Barnwell Mountain National Enduro — Day 1 — Barnwell Mountain Recreation Area
+LOCATION:Barnwell Mountain Recreation Area\, Gilmer\, TX
+DESCRIPTION:American National Enduro (ANEC) (Motocross) | American National Enduro Championship (formerly NEPG) | https://americandirtmedia.github.io/?event=270206-5ef1
+URL:https://americandirtmedia.github.io/?event=270206-5ef1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270207-5697@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+STATUS:CONFIRMED
+SUMMARY:ANEC Rd 1: Barnwell Mountain National Enduro — Day 2 — Barnwell Mountain Recreation Area
+LOCATION:Barnwell Mountain Recreation Area\, Gilmer\, TX
+DESCRIPTION:American National Enduro (ANEC) (Motocross) | American National Enduro Championship (formerly NEPG) | https://americandirtmedia.github.io/?event=270207-5697
+URL:https://americandirtmedia.github.io/?event=270207-5697
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270424-9dc0@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+STATUS:CONFIRMED
+SUMMARY:ANEC Rd 2: Farm 14 National Enduro — Day 1 — Farm 14
+LOCATION:Farm 14\, Centreville\, MS
+DESCRIPTION:American National Enduro (ANEC) (Motocross) | American National Enduro Championship (formerly NEPG) | https://americandirtmedia.github.io/?event=270424-9dc0
+URL:https://americandirtmedia.github.io/?event=270424-9dc0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270425-a2c2@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+STATUS:CONFIRMED
+SUMMARY:ANEC Rd 2: Farm 14 National Enduro — Day 2 — Farm 14
+LOCATION:Farm 14\, Centreville\, MS
+DESCRIPTION:American National Enduro (ANEC) (Motocross) | American National Enduro Championship (formerly NEPG) | https://americandirtmedia.github.io/?event=270425-a2c2
+URL:https://americandirtmedia.github.io/?event=270425-a2c2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270515-b56f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+STATUS:CONFIRMED
+SUMMARY:ANEC Rd 3: Iron Horse National Enduro — Day 1 — Iron Horse (Donalds SC)
+LOCATION:Iron Horse (Donalds SC)\, Donalds\, SC
+DESCRIPTION:American National Enduro (ANEC) (Motocross) | American National Enduro Championship (formerly NEPG) | https://americandirtmedia.github.io/?event=270515-b56f
+URL:https://americandirtmedia.github.io/?event=270515-b56f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270516-ee63@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+STATUS:CONFIRMED
+SUMMARY:ANEC Rd 3: Iron Horse National Enduro — Day 2 — Iron Horse (Donalds SC)
+LOCATION:Iron Horse (Donalds SC)\, Donalds\, SC
+DESCRIPTION:American National Enduro (ANEC) (Motocross) | American National Enduro Championship (formerly NEPG) | https://americandirtmedia.github.io/?event=270516-ee63
+URL:https://americandirtmedia.github.io/?event=270516-ee63
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270529-3e43@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+STATUS:CONFIRMED
+SUMMARY:ANEC Rd 4: Cherokee National Enduro — Day 1 — Cherokee (Greensboro GA)
+LOCATION:Cherokee (Greensboro GA)\, Greensboro\, GA
+DESCRIPTION:American National Enduro (ANEC) (Motocross) | American National Enduro Championship (formerly NEPG) | https://americandirtmedia.github.io/?event=270529-3e43
+URL:https://americandirtmedia.github.io/?event=270529-3e43
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270530-430e@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+STATUS:CONFIRMED
+SUMMARY:ANEC Rd 4: Cherokee National Enduro — Day 2 — Cherokee (Greensboro GA)
+LOCATION:Cherokee (Greensboro GA)\, Greensboro\, GA
+DESCRIPTION:American National Enduro (ANEC) (Motocross) | American National Enduro Championship (formerly NEPG) | https://americandirtmedia.github.io/?event=270530-430e
+URL:https://americandirtmedia.github.io/?event=270530-430e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270619-3dab@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+STATUS:CONFIRMED
+SUMMARY:ANEC Rd 5: Burning Rock National Enduro — Day 1 — Burning Rock Outdoor Adventure Park
+LOCATION:Burning Rock Outdoor Adventure Park\, Sophia\, WV
+DESCRIPTION:American National Enduro (ANEC) (Motocross) | American National Enduro Championship (formerly NEPG) | https://americandirtmedia.github.io/?event=270619-3dab
+URL:https://americandirtmedia.github.io/?event=270619-3dab
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270620-99f0@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+STATUS:CONFIRMED
+SUMMARY:ANEC Rd 5: Burning Rock National Enduro — Day 2 — Burning Rock Outdoor Adventure Park
+LOCATION:Burning Rock Outdoor Adventure Park\, Sophia\, WV
+DESCRIPTION:American National Enduro (ANEC) (Motocross) | American National Enduro Championship (formerly NEPG) | https://americandirtmedia.github.io/?event=270620-99f0
+URL:https://americandirtmedia.github.io/?event=270620-99f0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270724-dc36@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+STATUS:CONFIRMED
+SUMMARY:ANEC Rd 6: Rattlesnake at Rock Run National Enduro — Day 1 — Rock Run Recreation Area
+LOCATION:Rock Run Recreation Area\, Patton\, PA
+DESCRIPTION:American National Enduro (ANEC) (Motocross) | American National Enduro Championship (formerly NEPG) | https://americandirtmedia.github.io/?event=270724-dc36
+URL:https://americandirtmedia.github.io/?event=270724-dc36
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270725-74a6@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+STATUS:CONFIRMED
+SUMMARY:ANEC Rd 6: Rattlesnake at Rock Run National Enduro — Day 2 — Rock Run Recreation Area
+LOCATION:Rock Run Recreation Area\, Patton\, PA
+DESCRIPTION:American National Enduro (ANEC) (Motocross) | American National Enduro Championship (formerly NEPG) | https://americandirtmedia.github.io/?event=270725-74a6
+URL:https://americandirtmedia.github.io/?event=270725-74a6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270814-508a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+STATUS:CONFIRMED
+SUMMARY:ANEC Rd 7: Barbed Wire National Enduro — Day 1 — Barbed Wire (Pine City NY)
+LOCATION:Barbed Wire (Pine City NY)\, Pine City\, NY
+DESCRIPTION:American National Enduro (ANEC) (Motocross) | American National Enduro Championship (formerly NEPG) | https://americandirtmedia.github.io/?event=270814-508a
+URL:https://americandirtmedia.github.io/?event=270814-508a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270815-5a13@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+STATUS:CONFIRMED
+SUMMARY:ANEC Rd 7: Barbed Wire National Enduro — Day 2 — Barbed Wire (Pine City NY)
+LOCATION:Barbed Wire (Pine City NY)\, Pine City\, NY
+DESCRIPTION:American National Enduro (ANEC) (Motocross) | American National Enduro Championship (formerly NEPG) | https://americandirtmedia.github.io/?event=270815-5a13
+URL:https://americandirtmedia.github.io/?event=270815-5a13
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270828-8f83@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+STATUS:CONFIRMED
+SUMMARY:ANEC Rd 8: Bear Ridge National Enduro — Day 1 — Bear Ridge (Hancock NY)
+LOCATION:Bear Ridge (Hancock NY)\, Hancock\, NY
+DESCRIPTION:American National Enduro (ANEC) (Motocross) | American National Enduro Championship (formerly NEPG) | https://americandirtmedia.github.io/?event=270828-8f83
+URL:https://americandirtmedia.github.io/?event=270828-8f83
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270829-89ca@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+STATUS:CONFIRMED
+SUMMARY:ANEC Rd 8: Bear Ridge National Enduro — Day 2 — Bear Ridge (Hancock NY)
+LOCATION:Bear Ridge (Hancock NY)\, Hancock\, NY
+DESCRIPTION:American National Enduro (ANEC) (Motocross) | American National Enduro Championship (formerly NEPG) | https://americandirtmedia.github.io/?event=270829-89ca
+URL:https://americandirtmedia.github.io/?event=270829-89ca
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271030-ed14@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+STATUS:CONFIRMED
+SUMMARY:ANEC Rd 9: Bob Reese Memorial National Enduro — Day 1 — Bob Reese Memorial (Geneseo IL)
+LOCATION:Bob Reese Memorial (Geneseo IL)\, Geneseo\, IL
+DESCRIPTION:American National Enduro (ANEC) (Motocross) | American National Enduro Championship (formerly NEPG) | https://americandirtmedia.github.io/?event=271030-ed14
+URL:https://americandirtmedia.github.io/?event=271030-ed14
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271031-fe2c@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+STATUS:CONFIRMED
+SUMMARY:ANEC Rd 9: Bob Reese Memorial National Enduro — Day 2 — Bob Reese Memorial (Geneseo IL)
+LOCATION:Bob Reese Memorial (Geneseo IL)\, Geneseo\, IL
+DESCRIPTION:American National Enduro (ANEC) (Motocross) | American National Enduro Championship (formerly NEPG) | https://americandirtmedia.github.io/?event=271031-fe2c
+URL:https://americandirtmedia.github.io/?event=271031-fe2c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

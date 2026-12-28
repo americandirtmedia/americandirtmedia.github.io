@@ -1,0 +1,2138 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//American Dirt//2027 Race Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:All SxS / UTV 2027
+X-WR-CALDESC:Short course\, desert\, ULTRA4 & Baja SxS/UTV
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ad-270108-ed24@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 1 — Rigs & Ruts Classic (Day 1) — Honolulu Hills Raceway
+LOCATION:Honolulu Hills Raceway\, Taft\, CA
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270108-ed24
+URL:https://americandirtmedia.github.io/?event=270108-ed24
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270109-12da@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 1 — Rigs & Ruts Classic (Day 2) — Honolulu Hills Raceway
+LOCATION:Honolulu Hills Raceway\, Taft\, CA
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270109-12da
+URL:https://americandirtmedia.github.io/?event=270109-12da
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270110-919f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 1 — Rigs & Ruts Classic (Day 3) — Honolulu Hills Raceway
+LOCATION:Honolulu Hills Raceway\, Taft\, CA
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270110-919f
+URL:https://americandirtmedia.github.io/?event=270110-919f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270113-c81a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+STATUS:CONFIRMED
+SUMMARY:BITD / AORC: The Parker 400 (Start / Tech) — Parker Desert Course
+LOCATION:Parker Desert Course\, Parker\, AZ
+DESCRIPTION:Best in the Desert (AORC) (SxS / UTV) | AORC Round 1 • Desert UTV/SxS & Unlimited Trucks | https://americandirtmedia.github.io/?event=270113-c81a
+URL:https://americandirtmedia.github.io/?event=270113-c81a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270117-6ca4@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+STATUS:CONFIRMED
+SUMMARY:BITD / AORC: The Parker 400 (Race Finale) — Parker Desert Course
+LOCATION:Parker Desert Course\, Parker\, AZ
+DESCRIPTION:Best in the Desert (AORC) (SxS / UTV) | AORC Round 1 • Desert UTV/SxS & Unlimited Trucks | https://americandirtmedia.github.io/?event=270117-6ca4
+URL:https://americandirtmedia.github.io/?event=270117-6ca4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270121-06bc@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+STATUS:CONFIRMED
+SUMMARY:ULTRA4: King of the Hammers 2027 — Opener — Johnson Valley OHV (KOH)
+LOCATION:Johnson Valley OHV (KOH)\, Johnson Valley\, CA
+DESCRIPTION:ULTRA4 USA (SxS / UTV) | ULTRA4 4400\, Desert & Pro SxS/UTV • King of the Motos | https://americandirtmedia.github.io/?event=270121-06bc
+URL:https://americandirtmedia.github.io/?event=270121-06bc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270122-704d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 2 — Shorty's Breakout GP (Day 1) — Shorty's Sports Park
+LOCATION:Shorty's Sports Park\, Blythe\, CA
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270122-704d
+URL:https://americandirtmedia.github.io/?event=270122-704d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270123-e946@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 2 — Shorty's Breakout GP (Day 2) — Shorty's Sports Park
+LOCATION:Shorty's Sports Park\, Blythe\, CA
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270123-e946
+URL:https://americandirtmedia.github.io/?event=270123-e946
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270124-1718@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 2 — Shorty's Breakout GP (Day 3) — Shorty's Sports Park
+LOCATION:Shorty's Sports Park\, Blythe\, CA
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270124-1718
+URL:https://americandirtmedia.github.io/?event=270124-1718
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270206-1348@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+STATUS:CONFIRMED
+SUMMARY:ULTRA4: King of the Hammers 2027 — Finals — Johnson Valley OHV (KOH)
+LOCATION:Johnson Valley OHV (KOH)\, Johnson Valley\, CA
+DESCRIPTION:ULTRA4 USA (SxS / UTV) | ULTRA4 4400\, Desert & Pro SxS/UTV • King of the Motos | https://americandirtmedia.github.io/?event=270206-1348
+URL:https://americandirtmedia.github.io/?event=270206-1348
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270212-f55b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 3 — Primm Desert GP (Day 1) — Primm Race Track
+LOCATION:Primm Race Track\, Primm\, NV
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270212-f55b
+URL:https://americandirtmedia.github.io/?event=270212-f55b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270213-577f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 3 — Primm Desert GP (Day 2) — Primm Race Track
+LOCATION:Primm Race Track\, Primm\, NV
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270213-577f
+URL:https://americandirtmedia.github.io/?event=270213-577f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270214-f6a7@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270214
+DTEND;VALUE=DATE:20270215
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 3 — Primm Desert GP (Day 3) — Primm Race Track
+LOCATION:Primm Race Track\, Primm\, NV
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270214-f6a7
+URL:https://americandirtmedia.github.io/?event=270214-f6a7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270219-f902@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+STATUS:CONFIRMED
+SUMMARY:Texas Outlaw SXS Opener — Start — Eagles Canyon Raceway
+LOCATION:Eagles Canyon Raceway\, Decatur\, TX
+DESCRIPTION:Texas Outlaw SXS Series (SxS / UTV) | Short-course SxS/UTV opener | https://americandirtmedia.github.io/?event=270219-f902
+URL:https://americandirtmedia.github.io/?event=270219-f902
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270221-66da@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+STATUS:CONFIRMED
+SUMMARY:Texas Outlaw SXS Opener — Finale — Eagles Canyon Raceway
+LOCATION:Eagles Canyon Raceway\, Decatur\, TX
+DESCRIPTION:Texas Outlaw SXS Series (SxS / UTV) | Short-course SxS/UTV opener | https://americandirtmedia.github.io/?event=270221-66da
+URL:https://americandirtmedia.github.io/?event=270221-66da
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270226-783c@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+STATUS:CONFIRMED
+SUMMARY:Outlaw South Opener — Start — Iron Mountain Resort
+LOCATION:Iron Mountain Resort\, Dahlonega\, GA
+DESCRIPTION:Outlaw South SXS Series (SxS / UTV) | Short-course SxS/UTV Southeast opener | https://americandirtmedia.github.io/?event=270226-783c
+URL:https://americandirtmedia.github.io/?event=270226-783c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270228-f7bd@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+STATUS:CONFIRMED
+SUMMARY:Outlaw South Opener — Finale — Iron Mountain Resort
+LOCATION:Iron Mountain Resort\, Dahlonega\, GA
+DESCRIPTION:Outlaw South SXS Series (SxS / UTV) | Short-course SxS/UTV Southeast opener | https://americandirtmedia.github.io/?event=270228-f7bd
+URL:https://americandirtmedia.github.io/?event=270228-f7bd
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270303-9a55@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+STATUS:CONFIRMED
+SUMMARY:BITD / AORC: BFGoodrich Tires Mint 400 (Start / Tech) — Primm Race Track
+LOCATION:Primm Race Track\, Las Vegas\, NV
+DESCRIPTION:Best in the Desert (AORC) (SxS / UTV) | AORC Round 2 • Great American Off-Road Race (SxS/UTV) | https://americandirtmedia.github.io/?event=270303-9a55
+URL:https://americandirtmedia.github.io/?event=270303-9a55
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270307-c82e@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+STATUS:CONFIRMED
+SUMMARY:BITD / AORC: BFGoodrich Tires Mint 400 (Race Finale) — Primm Race Track
+LOCATION:Primm Race Track\, Las Vegas\, NV
+DESCRIPTION:Best in the Desert (AORC) (SxS / UTV) | AORC Round 2 • Great American Off-Road Race (SxS/UTV) | https://americandirtmedia.github.io/?event=270307-c82e
+URL:https://americandirtmedia.github.io/?event=270307-c82e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270312-0d70@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+STATUS:CONFIRMED
+SUMMARY:Outlaw Central Rd 1 — Start — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:Outlaw Central SXS Series (SxS / UTV) | Short-course SxS/UTV Midwest opener | https://americandirtmedia.github.io/?event=270312-0d70
+URL:https://americandirtmedia.github.io/?event=270312-0d70
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270312-d130@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 4 — Island Invasion GP (Day 1) — Island Track (Lake Havasu)
+LOCATION:Island Track (Lake Havasu)\, Lake Havasu City\, AZ
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270312-d130
+URL:https://americandirtmedia.github.io/?event=270312-d130
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270313-9619@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 4 — Island Invasion GP (Day 2) — Island Track (Lake Havasu)
+LOCATION:Island Track (Lake Havasu)\, Lake Havasu City\, AZ
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270313-9619
+URL:https://americandirtmedia.github.io/?event=270313-9619
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270314-0736@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+STATUS:CONFIRMED
+SUMMARY:Outlaw Central Rd 1 — Finale — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:Outlaw Central SXS Series (SxS / UTV) | Short-course SxS/UTV Midwest opener | https://americandirtmedia.github.io/?event=270314-0736
+URL:https://americandirtmedia.github.io/?event=270314-0736
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270314-431c@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 4 — Island Invasion GP (Day 3) — Island Track (Lake Havasu)
+LOCATION:Island Track (Lake Havasu)\, Lake Havasu City\, AZ
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270314-431c
+URL:https://americandirtmedia.github.io/?event=270314-431c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270317-9de0@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270317
+DTEND;VALUE=DATE:20270318
+STATUS:CONFIRMED
+SUMMARY:40th SCORE Baja 250 — Qualifying / Reg — Mexicali Desert Course
+LOCATION:Mexicali Desert Course\, Mexicali\, BC
+DESCRIPTION:SCORE World Desert Championship (SxS / UTV / Motocross / ATV Racing) | Moved from San Felipe to Mexicali • ~250-mi loop • UTV/Moto/Quad | https://americandirtmedia.github.io/?event=270317-9de0
+URL:https://americandirtmedia.github.io/?event=270317-9de0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270319-cab3@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+STATUS:CONFIRMED
+SUMMARY:Texas Outlaw SXS — Rd 2 — Start — Eagles Canyon Raceway
+LOCATION:Eagles Canyon Raceway\, Decatur\, TX
+DESCRIPTION:Texas Outlaw SXS Series (SxS / UTV) | Texas short-course SxS/UTV | https://americandirtmedia.github.io/?event=270319-cab3
+URL:https://americandirtmedia.github.io/?event=270319-cab3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270321-e161@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+STATUS:CONFIRMED
+SUMMARY:40th SCORE Baja 250 — Main Race / Finish — Mexicali Desert Course
+LOCATION:Mexicali Desert Course\, Mexicali\, BC
+DESCRIPTION:SCORE World Desert Championship (SxS / UTV / Motocross / ATV Racing) | Moved from San Felipe to Mexicali • ~250-mi loop • UTV/Moto/Quad | https://americandirtmedia.github.io/?event=270321-e161
+URL:https://americandirtmedia.github.io/?event=270321-e161
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270321-0eaf@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+STATUS:CONFIRMED
+SUMMARY:Texas Outlaw SXS — Rd 2 — Finale — Eagles Canyon Raceway
+LOCATION:Eagles Canyon Raceway\, Decatur\, TX
+DESCRIPTION:Texas Outlaw SXS Series (SxS / UTV) | Texas short-course SxS/UTV | https://americandirtmedia.github.io/?event=270321-0eaf
+URL:https://americandirtmedia.github.io/?event=270321-0eaf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270331-9068@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+STATUS:CONFIRMED
+SUMMARY:High Lifter Mud Nationals — Opening — Sabine ATV Park
+LOCATION:Sabine ATV Park\, Burkeville\, TX
+DESCRIPTION:High Lifter Mud Nationals (SxS / UTV / ATV Racing) | 24th Annual • Mudda Cross\, Bad2DaBone\, ATV/UTV short course & Poker Run | https://americandirtmedia.github.io/?event=270331-9068
+URL:https://americandirtmedia.github.io/?event=270331-9068
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270404-8ae1@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+STATUS:CONFIRMED
+SUMMARY:High Lifter Mud Nationals — Finale — Sabine ATV Park
+LOCATION:Sabine ATV Park\, Burkeville\, TX
+DESCRIPTION:High Lifter Mud Nationals (SxS / UTV / ATV Racing) | 24th Annual • Mudda Cross\, Bad2DaBone\, ATV/UTV short course & Poker Run | https://americandirtmedia.github.io/?event=270404-8ae1
+URL:https://americandirtmedia.github.io/?event=270404-8ae1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270409-eb6b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+STATUS:CONFIRMED
+SUMMARY:ULTRA4: Clash at Crossbar Ranch — Opener — Crossbar Ranch
+LOCATION:Crossbar Ranch\, Davis\, OK
+DESCRIPTION:ULTRA4 USA (SxS / UTV) | ULTRA4 Central Region • 4400 & UTV/SxS | https://americandirtmedia.github.io/?event=270409-eb6b
+URL:https://americandirtmedia.github.io/?event=270409-eb6b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270409-c158@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 5 — La Paz Desert Showdown (Day 1) — La Paz County Fairgrounds
+LOCATION:La Paz County Fairgrounds\, Parker\, AZ
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270409-c158
+URL:https://americandirtmedia.github.io/?event=270409-c158
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270410-3c15@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+STATUS:CONFIRMED
+SUMMARY:ULTRA4: Clash at Crossbar Ranch — Finals — Crossbar Ranch
+LOCATION:Crossbar Ranch\, Davis\, OK
+DESCRIPTION:ULTRA4 USA (SxS / UTV) | ULTRA4 Central Region • 4400 & UTV/SxS | https://americandirtmedia.github.io/?event=270410-3c15
+URL:https://americandirtmedia.github.io/?event=270410-3c15
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270410-6e2c@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 5 — La Paz Desert Showdown (Day 2) — La Paz County Fairgrounds
+LOCATION:La Paz County Fairgrounds\, Parker\, AZ
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270410-6e2c
+URL:https://americandirtmedia.github.io/?event=270410-6e2c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270411-9e2a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 5 — La Paz Desert Showdown (Day 3) — La Paz County Fairgrounds
+LOCATION:La Paz County Fairgrounds\, Parker\, AZ
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270411-9e2a
+URL:https://americandirtmedia.github.io/?event=270411-9e2a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270416-9373@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+STATUS:CONFIRMED
+SUMMARY:NORES 12 Hours of TexPlex — Start — TexPlex Park (Branson MO)
+LOCATION:TexPlex Park (Branson MO)\, Branson\, MO
+DESCRIPTION:NORES by Outlaw Series (SxS / UTV / ATV Racing / Motocross) | Endurance off-road (verify exact classes) | https://americandirtmedia.github.io/?event=270416-9373
+URL:https://americandirtmedia.github.io/?event=270416-9373
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270418-d039@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+STATUS:CONFIRMED
+SUMMARY:NORES 12 Hours of TexPlex — Finish — TexPlex Park (Branson MO)
+LOCATION:TexPlex Park (Branson MO)\, Branson\, MO
+DESCRIPTION:NORES by Outlaw Series (SxS / UTV / ATV Racing / Motocross) | Endurance off-road (verify exact classes) | https://americandirtmedia.github.io/?event=270418-d039
+URL:https://americandirtmedia.github.io/?event=270418-d039
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270421-368e@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+STATUS:CONFIRMED
+SUMMARY:BITD / AORC: Silver State 300 (Start / Tech) — Tonopah (Silver State 300)
+LOCATION:Tonopah (Silver State 300)\, Tonopah\, NV
+DESCRIPTION:Best in the Desert (AORC) (SxS / UTV) | AORC Round 3 • 300-Mile Point-to-Point UTV/Truck | https://americandirtmedia.github.io/?event=270421-368e
+URL:https://americandirtmedia.github.io/?event=270421-368e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270423-1560@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+STATUS:CONFIRMED
+SUMMARY:Outlaw SXS Shared Round (TX/Central/South) — Start — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:Outlaw SXS (TX / Central / South) (SxS / UTV) | Co-sanctioned Texas\, Central & South short-course round | https://americandirtmedia.github.io/?event=270423-1560
+URL:https://americandirtmedia.github.io/?event=270423-1560
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270425-a8e1@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+STATUS:CONFIRMED
+SUMMARY:BITD / AORC: Silver State 300 (Race Finale) — Tonopah (Silver State 300)
+LOCATION:Tonopah (Silver State 300)\, Tonopah\, NV
+DESCRIPTION:Best in the Desert (AORC) (SxS / UTV) | AORC Round 3 • 300-Mile Point-to-Point UTV/Truck | https://americandirtmedia.github.io/?event=270425-a8e1
+URL:https://americandirtmedia.github.io/?event=270425-a8e1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270425-6860@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+STATUS:CONFIRMED
+SUMMARY:Outlaw SXS Shared Round (TX/Central/South) — Finale — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:Outlaw SXS (TX / Central / South) (SxS / UTV) | Co-sanctioned Texas\, Central & South short-course round | https://americandirtmedia.github.io/?event=270425-6860
+URL:https://americandirtmedia.github.io/?event=270425-6860
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270430-aaf7@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+STATUS:CONFIRMED
+SUMMARY:ULTRA4: Rausch Creek Rumble — Opener — Rausch Creek Off-Road Park
+LOCATION:Rausch Creek Off-Road Park\, Pine Grove\, PA
+DESCRIPTION:ULTRA4 USA (SxS / UTV) | ULTRA4 East Region • 4400 & UTV/SxS | https://americandirtmedia.github.io/?event=270430-aaf7
+URL:https://americandirtmedia.github.io/?event=270430-aaf7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270501-c5c1@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+STATUS:CONFIRMED
+SUMMARY:ULTRA4: Rausch Creek Rumble — Finals — Rausch Creek Off-Road Park
+LOCATION:Rausch Creek Off-Road Park\, Pine Grove\, PA
+DESCRIPTION:ULTRA4 USA (SxS / UTV) | ULTRA4 East Region • 4400 & UTV/SxS | https://americandirtmedia.github.io/?event=270501-c5c1
+URL:https://americandirtmedia.github.io/?event=270501-c5c1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270507-109d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Show-Me Off-Road Shootout — Day 1 — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Season Opener • Pro/Sportsman SxS & Pro Trucks | https://americandirtmedia.github.io/?event=270507-109d
+URL:https://americandirtmedia.github.io/?event=270507-109d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270507-92cf@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 6 — Northwest Legends GP (Day 1) — Washougal MX Park
+LOCATION:Washougal MX Park\, Washougal\, WA
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270507-92cf
+URL:https://americandirtmedia.github.io/?event=270507-92cf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270508-cf59@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Show-Me Off-Road Shootout — Day 2 — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Season Opener • Pro/Sportsman SxS & Pro Trucks | https://americandirtmedia.github.io/?event=270508-cf59
+URL:https://americandirtmedia.github.io/?event=270508-cf59
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270508-d6e4@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 6 — Northwest Legends GP (Day 2) — Washougal MX Park
+LOCATION:Washougal MX Park\, Washougal\, WA
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270508-d6e4
+URL:https://americandirtmedia.github.io/?event=270508-d6e4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270509-6cb9@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Show-Me Off-Road Shootout — Day 3 — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Season Opener • Pro/Sportsman SxS & Pro Trucks | https://americandirtmedia.github.io/?event=270509-6cb9
+URL:https://americandirtmedia.github.io/?event=270509-6cb9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270509-7ce8@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 6 — Northwest Legends GP (Day 3) — Washougal MX Park
+LOCATION:Washougal MX Park\, Washougal\, WA
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270509-7ce8
+URL:https://americandirtmedia.github.io/?event=270509-7ce8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270521-89d7@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+STATUS:CONFIRMED
+SUMMARY:ULTRA4: West Region Round 1 TBD — Opener — Venue TBD
+LOCATION:Location TBA
+DESCRIPTION:ULTRA4 USA (SxS / UTV) | ULTRA4 West Region • 4400 & UTV/SxS | https://americandirtmedia.github.io/?event=270521-89d7
+URL:https://americandirtmedia.github.io/?event=270521-89d7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270522-d244@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+STATUS:CONFIRMED
+SUMMARY:ULTRA4: West Region Round 1 TBD — Finals — Venue TBD
+LOCATION:Location TBA
+DESCRIPTION:ULTRA4 USA (SxS / UTV) | ULTRA4 West Region • 4400 & UTV/SxS | https://americandirtmedia.github.io/?event=270522-d244
+URL:https://americandirtmedia.github.io/?event=270522-d244
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270528-2d71@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+STATUS:CONFIRMED
+SUMMARY:Outlaw SXS Triple Crown — Start — Eagles Canyon Raceway
+LOCATION:Eagles Canyon Raceway\, Decatur\, TX
+DESCRIPTION:Outlaw SXS (TX / Central / South) (SxS / UTV) | Co-sanctioned Triple Crown Race | https://americandirtmedia.github.io/?event=270528-2d71
+URL:https://americandirtmedia.github.io/?event=270528-2d71
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270530-8c26@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+STATUS:CONFIRMED
+SUMMARY:Outlaw SXS Triple Crown — Finale — Eagles Canyon Raceway
+LOCATION:Eagles Canyon Raceway\, Decatur\, TX
+DESCRIPTION:Outlaw SXS (TX / Central / South) (SxS / UTV) | Co-sanctioned Triple Crown Race | https://americandirtmedia.github.io/?event=270530-8c26
+URL:https://americandirtmedia.github.io/?event=270530-8c26
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270602-176b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270603
+STATUS:CONFIRMED
+SUMMARY:59th SCORE Baja 500 — Qualifying / Reg — Ensenada Desert Course
+LOCATION:Ensenada Desert Course\, Ensenada\, BC
+DESCRIPTION:SCORE World Desert Championship (SxS / UTV / Motocross / ATV Racing) | ~500-mi loop • Trophy Truck\, SxS/UTV\, Moto & ATV | https://americandirtmedia.github.io/?event=270602-176b
+URL:https://americandirtmedia.github.io/?event=270602-176b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270604-a5a8@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Antigo Off-Road National — Day 1 — Langlade County Motorplex
+LOCATION:Langlade County Motorplex\, Antigo\, WI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270604-a5a8
+URL:https://americandirtmedia.github.io/?event=270604-a5a8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270605-b1bb@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Antigo Off-Road National — Day 2 — Langlade County Motorplex
+LOCATION:Langlade County Motorplex\, Antigo\, WI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270605-b1bb
+URL:https://americandirtmedia.github.io/?event=270605-b1bb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270606-dc91@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Antigo Off-Road National — Day 3 — Langlade County Motorplex
+LOCATION:Langlade County Motorplex\, Antigo\, WI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270606-dc91
+URL:https://americandirtmedia.github.io/?event=270606-dc91
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270606-7a7a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+STATUS:CONFIRMED
+SUMMARY:59th SCORE Baja 500 — Main Race / Finish — Ensenada Desert Course
+LOCATION:Ensenada Desert Course\, Ensenada\, BC
+DESCRIPTION:SCORE World Desert Championship (SxS / UTV / Motocross / ATV Racing) | ~500-mi loop • Trophy Truck\, SxS/UTV\, Moto & ATV | https://americandirtmedia.github.io/?event=270606-7a7a
+URL:https://americandirtmedia.github.io/?event=270606-7a7a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270611-9201@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+STATUS:CONFIRMED
+SUMMARY:NORES Throttlefest — Start — Famous Reading Outdoors (Darkwater)
+LOCATION:Famous Reading Outdoors (Darkwater)\, St. Clair\, PA
+DESCRIPTION:NORES by Outlaw Series (SxS / UTV / ATV Racing / Motocross) | MC\, ATV & SxS Endurance Festival | https://americandirtmedia.github.io/?event=270611-9201
+URL:https://americandirtmedia.github.io/?event=270611-9201
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270611-c790@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 7 — Talladega Ridges Grand Prix (Day 1) — Glen Helen Raceway
+LOCATION:Glen Helen Raceway\, Devore\, CA
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270611-c790
+URL:https://americandirtmedia.github.io/?event=270611-c790
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270612-ad1a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 7 — Talladega Ridges Grand Prix (Day 2) — Glen Helen Raceway
+LOCATION:Glen Helen Raceway\, Devore\, CA
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270612-ad1a
+URL:https://americandirtmedia.github.io/?event=270612-ad1a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270613-0011@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+STATUS:CONFIRMED
+SUMMARY:NORES Throttlefest — Finish — Famous Reading Outdoors (Darkwater)
+LOCATION:Famous Reading Outdoors (Darkwater)\, St. Clair\, PA
+DESCRIPTION:NORES by Outlaw Series (SxS / UTV / ATV Racing / Motocross) | MC\, ATV & SxS Endurance Festival | https://americandirtmedia.github.io/?event=270613-0011
+URL:https://americandirtmedia.github.io/?event=270613-0011
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270613-8e90@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 7 — Talladega Ridges Grand Prix (Day 3) — Glen Helen Raceway
+LOCATION:Glen Helen Raceway\, Devore\, CA
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270613-8e90
+URL:https://americandirtmedia.github.io/?event=270613-8e90
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270618-e167@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Forest County Potawatomi Brush Run — Day 1 — Crandon International Raceway
+LOCATION:Crandon International Raceway\, Crandon\, WI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270618-e167
+URL:https://americandirtmedia.github.io/?event=270618-e167
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270619-5762@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Forest County Potawatomi Brush Run — Day 2 — Crandon International Raceway
+LOCATION:Crandon International Raceway\, Crandon\, WI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270619-5762
+URL:https://americandirtmedia.github.io/?event=270619-5762
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270620-c95b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Forest County Potawatomi Brush Run — Day 3 — Crandon International Raceway
+LOCATION:Crandon International Raceway\, Crandon\, WI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270620-c95b
+URL:https://americandirtmedia.github.io/?event=270620-c95b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270625-9767@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+STATUS:CONFIRMED
+SUMMARY:Outlaw TX / South — Venue TBD — Start — Venue TBD
+LOCATION:Location TBA
+DESCRIPTION:Outlaw SXS (TX / South) (SxS / UTV) | Location TBD • Jun 25–26 TX / Jun 25–27 South | https://americandirtmedia.github.io/?event=270625-9767
+URL:https://americandirtmedia.github.io/?event=270625-9767
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270625-41d1@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+STATUS:CONFIRMED
+SUMMARY:ULTRA4: Black Hills Summer National — Opener — Sturgis Off-Road (Black Hills)
+LOCATION:Sturgis Off-Road (Black Hills)\, Sturgis\, SD
+DESCRIPTION:ULTRA4 USA (SxS / UTV) | ULTRA4 West/Central/East Combined • UTV/SxS | https://americandirtmedia.github.io/?event=270625-41d1
+URL:https://americandirtmedia.github.io/?event=270625-41d1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270626-1f78@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+STATUS:CONFIRMED
+SUMMARY:ULTRA4: Black Hills Summer National — Finals — Sturgis Off-Road (Black Hills)
+LOCATION:Sturgis Off-Road (Black Hills)\, Sturgis\, SD
+DESCRIPTION:ULTRA4 USA (SxS / UTV) | ULTRA4 West/Central/East Combined • UTV/SxS | https://americandirtmedia.github.io/?event=270626-1f78
+URL:https://americandirtmedia.github.io/?event=270626-1f78
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270627-d3f0@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+STATUS:CONFIRMED
+SUMMARY:Outlaw TX / South — Venue TBD — Finale — Venue TBD
+LOCATION:Location TBA
+DESCRIPTION:Outlaw SXS (TX / South) (SxS / UTV) | Location TBD • Jun 25–26 TX / Jun 25–27 South | https://americandirtmedia.github.io/?event=270627-d3f0
+URL:https://americandirtmedia.github.io/?event=270627-d3f0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270716-20cf@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+STATUS:CONFIRMED
+SUMMARY:NORES 24 Hour — Start — Famous Reading Outdoors (Darkwater)
+LOCATION:Famous Reading Outdoors (Darkwater)\, Darkwater\, PA
+DESCRIPTION:NORES by Outlaw Series (SxS / UTV / ATV Racing / Motocross) | 24-Hour Off-Road Endurance Race | https://americandirtmedia.github.io/?event=270716-20cf
+URL:https://americandirtmedia.github.io/?event=270716-20cf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270718-81fd@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+STATUS:CONFIRMED
+SUMMARY:NORES 24 Hour — Finish — Famous Reading Outdoors (Darkwater)
+LOCATION:Famous Reading Outdoors (Darkwater)\, Darkwater\, PA
+DESCRIPTION:NORES by Outlaw Series (SxS / UTV / ATV Racing / Motocross) | 24-Hour Off-Road Endurance Race | https://americandirtmedia.github.io/?event=270718-81fd
+URL:https://americandirtmedia.github.io/?event=270718-81fd
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270722-8ff1@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: ERX Off-Road National — Day 1 — ERX Motor Park
+LOCATION:ERX Motor Park\, Elk River\, MN
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270722-8ff1
+URL:https://americandirtmedia.github.io/?event=270722-8ff1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270723-56d8@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: ERX Off-Road National — Day 2 — ERX Motor Park
+LOCATION:ERX Motor Park\, Elk River\, MN
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270723-56d8
+URL:https://americandirtmedia.github.io/?event=270723-56d8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270724-03f0@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: ERX Off-Road National — Day 3 — ERX Motor Park
+LOCATION:ERX Motor Park\, Elk River\, MN
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270724-03f0
+URL:https://americandirtmedia.github.io/?event=270724-03f0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270728-8575@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+STATUS:CONFIRMED
+SUMMARY:BITD / AORC: Vegas to Reno Legends Rally (Start / Tech) — Reno (Vegas to Reno)
+LOCATION:Reno (Vegas to Reno)\, Reno\, NV
+DESCRIPTION:Best in the Desert (AORC) (SxS / UTV) | Multi-day rally event • UTV/SxS & Trucks | https://americandirtmedia.github.io/?event=270728-8575
+URL:https://americandirtmedia.github.io/?event=270728-8575
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270730-a101@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+STATUS:CONFIRMED
+SUMMARY:Outlaw Central Rd 4 — Venue TBD — Start — Venue TBD
+LOCATION:Location TBA
+DESCRIPTION:Outlaw Central SXS Series (SxS / UTV) | Round 4 location TBD | https://americandirtmedia.github.io/?event=270730-a101
+URL:https://americandirtmedia.github.io/?event=270730-a101
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270730-0a4d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+STATUS:CONFIRMED
+SUMMARY:ULTRA4: Southern Mountain Melee — Opener — Stevenson Off-Road Park
+LOCATION:Stevenson Off-Road Park\, Stevenson\, AL
+DESCRIPTION:ULTRA4 USA (SxS / UTV) | ULTRA4 East Region • 4400 & UTV/SxS | https://americandirtmedia.github.io/?event=270730-0a4d
+URL:https://americandirtmedia.github.io/?event=270730-0a4d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270731-eff2@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+STATUS:CONFIRMED
+SUMMARY:BITD / AORC: Vegas to Reno Legends Rally (Race Finale) — Reno (Vegas to Reno)
+LOCATION:Reno (Vegas to Reno)\, Reno\, NV
+DESCRIPTION:Best in the Desert (AORC) (SxS / UTV) | Multi-day rally event • UTV/SxS & Trucks | https://americandirtmedia.github.io/?event=270731-eff2
+URL:https://americandirtmedia.github.io/?event=270731-eff2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270731-bda4@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+STATUS:CONFIRMED
+SUMMARY:ULTRA4: Southern Mountain Melee — Finals — Stevenson Off-Road Park
+LOCATION:Stevenson Off-Road Park\, Stevenson\, AL
+DESCRIPTION:ULTRA4 USA (SxS / UTV) | ULTRA4 East Region • 4400 & UTV/SxS | https://americandirtmedia.github.io/?event=270731-bda4
+URL:https://americandirtmedia.github.io/?event=270731-bda4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270801-312d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+STATUS:CONFIRMED
+SUMMARY:Outlaw Central Rd 4 — Venue TBD — Finale — Venue TBD
+LOCATION:Location TBA
+DESCRIPTION:Outlaw Central SXS Series (SxS / UTV) | Round 4 location TBD | https://americandirtmedia.github.io/?event=270801-312d
+URL:https://americandirtmedia.github.io/?event=270801-312d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270811-75ef@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+STATUS:CONFIRMED
+SUMMARY:BITD / AORC: Vegas to Reno (Start / Tech) — Reno (Vegas to Reno)
+LOCATION:Reno (Vegas to Reno)\, Reno\, NV
+DESCRIPTION:Best in the Desert (AORC) (SxS / UTV) | AORC Round 4 • Longest Off-Road Race in the U.S. | https://americandirtmedia.github.io/?event=270811-75ef
+URL:https://americandirtmedia.github.io/?event=270811-75ef
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270813-686b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Off-Road Rumble in the UP — Day 1 — Bark River International Raceway
+LOCATION:Bark River International Raceway\, Bark River\, MI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270813-686b
+URL:https://americandirtmedia.github.io/?event=270813-686b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270813-cf3c@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+STATUS:CONFIRMED
+SUMMARY:Outlaw South — Dahlonega — Start — Iron Mountain Resort
+LOCATION:Iron Mountain Resort\, Dahlonega\, GA
+DESCRIPTION:Outlaw South SXS Series (SxS / UTV) | Short-course SxS/UTV | https://americandirtmedia.github.io/?event=270813-cf3c
+URL:https://americandirtmedia.github.io/?event=270813-cf3c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270814-b1bc@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Off-Road Rumble in the UP — Day 2 — Bark River International Raceway
+LOCATION:Bark River International Raceway\, Bark River\, MI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270814-b1bc
+URL:https://americandirtmedia.github.io/?event=270814-b1bc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270815-2417@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Off-Road Rumble in the UP — Day 3 — Bark River International Raceway
+LOCATION:Bark River International Raceway\, Bark River\, MI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270815-2417
+URL:https://americandirtmedia.github.io/?event=270815-2417
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270815-37e6@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+STATUS:CONFIRMED
+SUMMARY:BITD / AORC: Vegas to Reno (Race Finale) — Reno (Vegas to Reno)
+LOCATION:Reno (Vegas to Reno)\, Reno\, NV
+DESCRIPTION:Best in the Desert (AORC) (SxS / UTV) | AORC Round 4 • Longest Off-Road Race in the U.S. | https://americandirtmedia.github.io/?event=270815-37e6
+URL:https://americandirtmedia.github.io/?event=270815-37e6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270815-c637@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+STATUS:CONFIRMED
+SUMMARY:Outlaw South — Dahlonega — Finale — Iron Mountain Resort
+LOCATION:Iron Mountain Resort\, Dahlonega\, GA
+DESCRIPTION:Outlaw South SXS Series (SxS / UTV) | Short-course SxS/UTV | https://americandirtmedia.github.io/?event=270815-c637
+URL:https://americandirtmedia.github.io/?event=270815-c637
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270820-1097@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+STATUS:CONFIRMED
+SUMMARY:Outlaw Central Rd 5 — Venue TBD — Start — Venue TBD
+LOCATION:Location TBA
+DESCRIPTION:Outlaw Central SXS Series (SxS / UTV) | Round 5 location TBD | https://americandirtmedia.github.io/?event=270820-1097
+URL:https://americandirtmedia.github.io/?event=270820-1097
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270822-48b6@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+STATUS:CONFIRMED
+SUMMARY:Outlaw Central Rd 5 — Venue TBD — Finale — Venue TBD
+LOCATION:Location TBA
+DESCRIPTION:Outlaw Central SXS Series (SxS / UTV) | Round 5 location TBD | https://americandirtmedia.github.io/?event=270822-48b6
+URL:https://americandirtmedia.github.io/?event=270822-48b6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270903-015d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Polaris World Championships — Day 1 — Crandon International Raceway
+LOCATION:Crandon International Raceway\, Crandon\, WI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Crandon World Championship Weekend • Pro SxS & Trucks | https://americandirtmedia.github.io/?event=270903-015d
+URL:https://americandirtmedia.github.io/?event=270903-015d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270903-007f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+STATUS:CONFIRMED
+SUMMARY:NORES Hillbilly Paydayz — Start — Famous Reading Outdoors (Darkwater)
+LOCATION:Famous Reading Outdoors (Darkwater)\, Darkwater\, PA
+DESCRIPTION:NORES by Outlaw Series (SxS / UTV / ATV Racing / Motocross) | Endurance off-road racing | https://americandirtmedia.github.io/?event=270903-007f
+URL:https://americandirtmedia.github.io/?event=270903-007f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270903-f16c@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+STATUS:CONFIRMED
+SUMMARY:ULTRA4: Crandon Championships — Opener — Crandon International Raceway
+LOCATION:Crandon International Raceway\, Crandon\, WI
+DESCRIPTION:ULTRA4 USA (SxS / UTV) | ULTRA4 Central Region • Labor Day Weekend | https://americandirtmedia.github.io/?event=270903-f16c
+URL:https://americandirtmedia.github.io/?event=270903-f16c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270904-e841@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Polaris World Championships — Day 2 — Crandon International Raceway
+LOCATION:Crandon International Raceway\, Crandon\, WI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Crandon World Championship Weekend • Pro SxS & Trucks | https://americandirtmedia.github.io/?event=270904-e841
+URL:https://americandirtmedia.github.io/?event=270904-e841
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270905-1753@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+STATUS:CONFIRMED
+SUMMARY:NORES Hillbilly Paydayz — Finish — Famous Reading Outdoors (Darkwater)
+LOCATION:Famous Reading Outdoors (Darkwater)\, Darkwater\, PA
+DESCRIPTION:NORES by Outlaw Series (SxS / UTV / ATV Racing / Motocross) | Endurance off-road racing | https://americandirtmedia.github.io/?event=270905-1753
+URL:https://americandirtmedia.github.io/?event=270905-1753
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270905-8080@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+STATUS:CONFIRMED
+SUMMARY:ULTRA4: Crandon Championships — Finals — Crandon International Raceway
+LOCATION:Crandon International Raceway\, Crandon\, WI
+DESCRIPTION:ULTRA4 USA (SxS / UTV) | ULTRA4 Central Region • Labor Day Weekend | https://americandirtmedia.github.io/?event=270905-8080
+URL:https://americandirtmedia.github.io/?event=270905-8080
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270908-b10a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270909
+STATUS:CONFIRMED
+SUMMARY:8th SCORE Baja 400 — Qualifying / Reg — Ensenada Desert Course
+LOCATION:Ensenada Desert Course\, Ensenada\, BC
+DESCRIPTION:SCORE World Desert Championship (SxS / UTV / Motocross / ATV Racing) | ~400-mi loop • Trophy Truck\, SxS/UTV\, Moto & ATV | https://americandirtmedia.github.io/?event=270908-b10a
+URL:https://americandirtmedia.github.io/?event=270908-b10a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270910-a870@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+STATUS:CONFIRMED
+SUMMARY:Outlaw SXS w/ Lifted Truck Nationals — Start — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:Outlaw SXS (TX / Central) (SxS / UTV) | Co-sanctioned w/ Lifted Truck Nationals | https://americandirtmedia.github.io/?event=270910-a870
+URL:https://americandirtmedia.github.io/?event=270910-a870
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270912-96b5@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+STATUS:CONFIRMED
+SUMMARY:Outlaw SXS w/ Lifted Truck Nationals — Finale — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:Outlaw SXS (TX / Central) (SxS / UTV) | Co-sanctioned w/ Lifted Truck Nationals | https://americandirtmedia.github.io/?event=270912-96b5
+URL:https://americandirtmedia.github.io/?event=270912-96b5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270912-4702@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+STATUS:CONFIRMED
+SUMMARY:8th SCORE Baja 400 — Main Race / Finish — Ensenada Desert Course
+LOCATION:Ensenada Desert Course\, Ensenada\, BC
+DESCRIPTION:SCORE World Desert Championship (SxS / UTV / Motocross / ATV Racing) | ~400-mi loop • Trophy Truck\, SxS/UTV\, Moto & ATV | https://americandirtmedia.github.io/?event=270912-4702
+URL:https://americandirtmedia.github.io/?event=270912-4702
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270917-95bf@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+STATUS:CONFIRMED
+SUMMARY:ULTRA4: Nor Cal Stampede — Opener — Prairie City SVRA (Nor Cal)
+LOCATION:Prairie City SVRA (Nor Cal)\, Rancho Cordova\, CA
+DESCRIPTION:ULTRA4 USA (SxS / UTV) | ULTRA4 West Region • 4400 & UTV/SxS | https://americandirtmedia.github.io/?event=270917-95bf
+URL:https://americandirtmedia.github.io/?event=270917-95bf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270918-e62e@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+STATUS:CONFIRMED
+SUMMARY:ULTRA4: Nor Cal Stampede — Finals — Prairie City SVRA (Nor Cal)
+LOCATION:Prairie City SVRA (Nor Cal)\, Rancho Cordova\, CA
+DESCRIPTION:ULTRA4 USA (SxS / UTV) | ULTRA4 West Region • 4400 & UTV/SxS | https://americandirtmedia.github.io/?event=270918-e62e
+URL:https://americandirtmedia.github.io/?event=270918-e62e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270924-77a9@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 8 — Rabbit Run GP (Day 1) — Bunkerhill MX
+LOCATION:Bunkerhill MX\, Delta\, UT
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270924-77a9
+URL:https://americandirtmedia.github.io/?event=270924-77a9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270925-b9d0@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 8 — Rabbit Run GP (Day 2) — Bunkerhill MX
+LOCATION:Bunkerhill MX\, Delta\, UT
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270925-b9d0
+URL:https://americandirtmedia.github.io/?event=270925-b9d0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270926-9a6c@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 8 — Rabbit Run GP (Day 3) — Bunkerhill MX
+LOCATION:Bunkerhill MX\, Delta\, UT
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=270926-9a6c
+URL:https://americandirtmedia.github.io/?event=270926-9a6c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271001-7f26@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+STATUS:CONFIRMED
+SUMMARY:NORES Traction — 12 Hrs of Iron Mountain — Start — Iron Mountain Resort
+LOCATION:Iron Mountain Resort\, Dahlonega\, GA
+DESCRIPTION:NORES by Outlaw Series (SxS / UTV / ATV Racing / Motocross) | Gold Rush 12-Hour Endurance | https://americandirtmedia.github.io/?event=271001-7f26
+URL:https://americandirtmedia.github.io/?event=271001-7f26
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271001-36b8@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+STATUS:CONFIRMED
+SUMMARY:Outlaw South — Dahlonega Fall — Start — Iron Mountain Resort
+LOCATION:Iron Mountain Resort\, Dahlonega\, GA
+DESCRIPTION:Outlaw South SXS Series (SxS / UTV) | Short-course SxS/UTV | https://americandirtmedia.github.io/?event=271001-36b8
+URL:https://americandirtmedia.github.io/?event=271001-36b8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271003-283c@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+STATUS:CONFIRMED
+SUMMARY:NORES Traction — 12 Hrs of Iron Mountain — Finish — Iron Mountain Resort
+LOCATION:Iron Mountain Resort\, Dahlonega\, GA
+DESCRIPTION:NORES by Outlaw Series (SxS / UTV / ATV Racing / Motocross) | Gold Rush 12-Hour Endurance | https://americandirtmedia.github.io/?event=271003-283c
+URL:https://americandirtmedia.github.io/?event=271003-283c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271003-708c@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+STATUS:CONFIRMED
+SUMMARY:Outlaw South — Dahlonega Fall — Finale — Iron Mountain Resort
+LOCATION:Iron Mountain Resort\, Dahlonega\, GA
+DESCRIPTION:Outlaw South SXS Series (SxS / UTV) | Short-course SxS/UTV | https://americandirtmedia.github.io/?event=271003-708c
+URL:https://americandirtmedia.github.io/?event=271003-708c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271008-9d04@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Glen Helen Off-Road National — Day 1 — Glen Helen Raceway
+LOCATION:Glen Helen Raceway\, Devore\, CA
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | West Coast Short-Course SxS/UTV & Trucks | https://americandirtmedia.github.io/?event=271008-9d04
+URL:https://americandirtmedia.github.io/?event=271008-9d04
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271008-a068@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 9 — Operation Desert Grand Prix (Day 1) — 29 Palms Motorsports Complex
+LOCATION:29 Palms Motorsports Complex\, Twentynine Palms\, CA
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=271008-a068
+URL:https://americandirtmedia.github.io/?event=271008-a068
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271009-c672@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Glen Helen Off-Road National — Day 2 — Glen Helen Raceway
+LOCATION:Glen Helen Raceway\, Devore\, CA
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | West Coast Short-Course SxS/UTV & Trucks | https://americandirtmedia.github.io/?event=271009-c672
+URL:https://americandirtmedia.github.io/?event=271009-c672
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271009-45e5@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 9 — Operation Desert Grand Prix (Day 2) — 29 Palms Motorsports Complex
+LOCATION:29 Palms Motorsports Complex\, Twentynine Palms\, CA
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=271009-45e5
+URL:https://americandirtmedia.github.io/?event=271009-45e5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271010-7ee4@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 9 — Operation Desert Grand Prix (Day 3) — 29 Palms Motorsports Complex
+LOCATION:29 Palms Motorsports Complex\, Twentynine Palms\, CA
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=271010-7ee4
+URL:https://americandirtmedia.github.io/?event=271010-7ee4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271013-315a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271013
+DTEND;VALUE=DATE:20271014
+STATUS:CONFIRMED
+SUMMARY:BITD / AORC: Laughlin Desert Classic (Start / Tech) — Laughlin Desert Course
+LOCATION:Laughlin Desert Course\, Laughlin\, NV
+DESCRIPTION:Best in the Desert (AORC) (SxS / UTV) | AORC Round 5 • High-Speed Desert UTV/SxS | https://americandirtmedia.github.io/?event=271013-315a
+URL:https://americandirtmedia.github.io/?event=271013-315a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271014-68a3@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+STATUS:CONFIRMED
+SUMMARY:ULTRA4: Ultra4 USA Nationals — Opener — The Dukes (Hazard KY)
+LOCATION:The Dukes (Hazard KY)\, Hazard\, KY
+DESCRIPTION:ULTRA4 USA (SxS / UTV) | ULTRA4 National Championship • 4400 & UTV/SxS | https://americandirtmedia.github.io/?event=271014-68a3
+URL:https://americandirtmedia.github.io/?event=271014-68a3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271015-9a64@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+STATUS:CONFIRMED
+SUMMARY:Outlaw Central Rd 7 — Start — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:Outlaw Central SXS Series (SxS / UTV) | Short-course SxS/UTV | https://americandirtmedia.github.io/?event=271015-9a64
+URL:https://americandirtmedia.github.io/?event=271015-9a64
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271017-2aef@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+STATUS:CONFIRMED
+SUMMARY:BITD / AORC: Laughlin Desert Classic (Race Finale) — Laughlin Desert Course
+LOCATION:Laughlin Desert Course\, Laughlin\, NV
+DESCRIPTION:Best in the Desert (AORC) (SxS / UTV) | AORC Round 5 • High-Speed Desert UTV/SxS | https://americandirtmedia.github.io/?event=271017-2aef
+URL:https://americandirtmedia.github.io/?event=271017-2aef
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271017-8229@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+STATUS:CONFIRMED
+SUMMARY:Outlaw Central Rd 7 — Finale — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:Outlaw Central SXS Series (SxS / UTV) | Short-course SxS/UTV | https://americandirtmedia.github.io/?event=271017-8229
+URL:https://americandirtmedia.github.io/?event=271017-8229
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271017-92c2@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271017
+DTEND;VALUE=DATE:20271018
+STATUS:CONFIRMED
+SUMMARY:ULTRA4: Ultra4 USA Nationals — Finals — The Dukes (Hazard KY)
+LOCATION:The Dukes (Hazard KY)\, Hazard\, KY
+DESCRIPTION:ULTRA4 USA (SxS / UTV) | ULTRA4 National Championship • 4400 & UTV/SxS | https://americandirtmedia.github.io/?event=271017-92c2
+URL:https://americandirtmedia.github.io/?event=271017-92c2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271029-8a84@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+STATUS:CONFIRMED
+SUMMARY:NORES 300 / Dirtstock — Start — Famous Reading Outdoors (Darkwater)
+LOCATION:Famous Reading Outdoors (Darkwater)\, Darkwater\, PA
+DESCRIPTION:NORES by Outlaw Series (SxS / UTV / ATV Racing / Motocross) | Season Finale Endurance 300 | https://americandirtmedia.github.io/?event=271029-8a84
+URL:https://americandirtmedia.github.io/?event=271029-8a84
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271031-e182@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+STATUS:CONFIRMED
+SUMMARY:NORES 300 / Dirtstock — Finish — Famous Reading Outdoors (Darkwater)
+LOCATION:Famous Reading Outdoors (Darkwater)\, Darkwater\, PA
+DESCRIPTION:NORES by Outlaw Series (SxS / UTV / ATV Racing / Motocross) | Season Finale Endurance 300 | https://americandirtmedia.github.io/?event=271031-e182
+URL:https://americandirtmedia.github.io/?event=271031-e182
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271105-4e23@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 10 — Primm Season Finale (Day 1) — Primm Race Track
+LOCATION:Primm Race Track\, Primm\, NV
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=271105-4e23
+URL:https://americandirtmedia.github.io/?event=271105-4e23
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271106-9ec2@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 10 — Primm Season Finale (Day 2) — Primm Race Track
+LOCATION:Primm Race Track\, Primm\, NV
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=271106-9ec2
+URL:https://americandirtmedia.github.io/?event=271106-9ec2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271107-6efb@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+STATUS:CONFIRMED
+SUMMARY:WORCS Rd 10 — Primm Season Finale (Day 3) — Primm Race Track
+LOCATION:Primm Race Track\, Primm\, NV
+DESCRIPTION:WORCS Racing (SxS / UTV / ATV Racing / Motocross) | WORCS Off-Road • Pro/Am SxS\, ATV & MC classes | https://americandirtmedia.github.io/?event=271107-6efb
+URL:https://americandirtmedia.github.io/?event=271107-6efb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271112-a5ce@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271112
+DTEND;VALUE=DATE:20271113
+STATUS:CONFIRMED
+SUMMARY:Texas Outlaw SXS — Fall Finale — Start — Eagles Canyon Raceway
+LOCATION:Eagles Canyon Raceway\, Decatur\, TX
+DESCRIPTION:Texas Outlaw SXS Series (SxS / UTV) | Texas short-course SxS/UTV | https://americandirtmedia.github.io/?event=271112-a5ce
+URL:https://americandirtmedia.github.io/?event=271112-a5ce
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271114-5270@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+STATUS:CONFIRMED
+SUMMARY:60th SCORE Baja 1000 — Qualifying / Reg — Ensenada Desert Course
+LOCATION:Ensenada Desert Course\, Ensenada\, BC
+DESCRIPTION:SCORE World Desert Championship (SxS / UTV / Motocross / ATV Racing) | Peninsula Run (~1\,000 mi) • End TBA • UTV/Moto/ATV | https://americandirtmedia.github.io/?event=271114-5270
+URL:https://americandirtmedia.github.io/?event=271114-5270
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271114-e30e@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+STATUS:CONFIRMED
+SUMMARY:Texas Outlaw SXS — Fall Finale — Finale — Eagles Canyon Raceway
+LOCATION:Eagles Canyon Raceway\, Decatur\, TX
+DESCRIPTION:Texas Outlaw SXS Series (SxS / UTV) | Texas short-course SxS/UTV | https://americandirtmedia.github.io/?event=271114-e30e
+URL:https://americandirtmedia.github.io/?event=271114-e30e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271120-ed22@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+STATUS:CONFIRMED
+SUMMARY:60th SCORE Baja 1000 — Main Race / Finish — Ensenada Desert Course
+LOCATION:Ensenada Desert Course\, Ensenada\, BC
+DESCRIPTION:SCORE World Desert Championship (SxS / UTV / Motocross / ATV Racing) | Peninsula Run (~1\,000 mi) • End TBA • UTV/Moto/ATV | https://americandirtmedia.github.io/?event=271120-ed22
+URL:https://americandirtmedia.github.io/?event=271120-ed22
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271201-b101@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20271202
+STATUS:CONFIRMED
+SUMMARY:BITD / AORC: UTV World Championship (Start / Tech) — Venue TBA
+LOCATION:Location TBA
+DESCRIPTION:Best in the Desert (AORC) (SxS / UTV) | AORC Round 6 • Premier UTV/SxS Championship | https://americandirtmedia.github.io/?event=271201-b101
+URL:https://americandirtmedia.github.io/?event=271201-b101
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271203-2fb6@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271203
+DTEND;VALUE=DATE:20271204
+STATUS:CONFIRMED
+SUMMARY:Outlaw SXS $200K+ National Championship — Start — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:Outlaw SXS (TX / Central / South) (SxS / UTV) | $200K+ National Championship Cup | https://americandirtmedia.github.io/?event=271203-2fb6
+URL:https://americandirtmedia.github.io/?event=271203-2fb6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271205-e314@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+STATUS:CONFIRMED
+SUMMARY:BITD / AORC: UTV World Championship (Race Finale) — Venue TBA
+LOCATION:Location TBA
+DESCRIPTION:Best in the Desert (AORC) (SxS / UTV) | AORC Round 6 • Premier UTV/SxS Championship | https://americandirtmedia.github.io/?event=271205-e314
+URL:https://americandirtmedia.github.io/?event=271205-e314
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271205-ef9b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+STATUS:CONFIRMED
+SUMMARY:Outlaw SXS $200K+ National Championship — Finale — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:Outlaw SXS (TX / Central / South) (SxS / UTV) | $200K+ National Championship Cup | https://americandirtmedia.github.io/?event=271205-ef9b
+URL:https://americandirtmedia.github.io/?event=271205-ef9b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

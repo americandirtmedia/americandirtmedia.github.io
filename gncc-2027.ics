@@ -1,0 +1,426 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//American Dirt//2027 Race Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:GNCC Racing 2027
+X-WR-CALDESC:13-Round ATV & Bike Cross Country
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ad-270227-f652@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 1 — Talladega (Pro/Am ATV) — Talladega Superspeedway (GNCC)
+LOCATION:Talladega Superspeedway (GNCC)\, Lincoln\, AL
+DESCRIPTION:GNCC Racing (ATV Racing / Motocross) | Watch: GNCC LIVE | Season Opener • Sat Pro/Youth ATV • Sun Pro/Youth Bike | https://americandirtmedia.github.io/?event=270227-f652
+URL:https://americandirtmedia.github.io/?event=270227-f652
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270228-4bf7@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 1 — Talladega (Pro/Am Bike) — Talladega Superspeedway (GNCC)
+LOCATION:Talladega Superspeedway (GNCC)\, Lincoln\, AL
+DESCRIPTION:GNCC Racing (Motocross / ATV Racing) | Watch: GNCC LIVE | Season Opener • Sat Pro/Youth ATV • Sun Pro/Youth Bike | https://americandirtmedia.github.io/?event=270228-4bf7
+URL:https://americandirtmedia.github.io/?event=270228-4bf7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270306-1714@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 2 — Wild Boar (Pro/Am ATV) — Hog Waller
+LOCATION:Hog Waller\, Palatka\, FL
+DESCRIPTION:GNCC Racing (ATV Racing / Motocross) | Watch: GNCC LIVE | Sat Pro ATV • Sun Pro Bike Cross Country | https://americandirtmedia.github.io/?event=270306-1714
+URL:https://americandirtmedia.github.io/?event=270306-1714
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270307-74be@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 2 — Wild Boar (Pro/Am Bike) — Hog Waller
+LOCATION:Hog Waller\, Palatka\, FL
+DESCRIPTION:GNCC Racing (Motocross / ATV Racing) | Watch: GNCC LIVE | Sat Pro ATV • Sun Pro Bike Cross Country | https://americandirtmedia.github.io/?event=270307-74be
+URL:https://americandirtmedia.github.io/?event=270307-74be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270320-3993@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 3 — Camp Coker Bullet (Pro/Am ATV) — Moree's Sportsman's Preserve
+LOCATION:Moree's Sportsman's Preserve\, Society Hill\, SC
+DESCRIPTION:GNCC Racing (ATV Racing / Motocross) | Watch: GNCC LIVE | Sat Pro ATV • Sun Pro Bike Cross Country | https://americandirtmedia.github.io/?event=270320-3993
+URL:https://americandirtmedia.github.io/?event=270320-3993
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270321-5402@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 3 — Camp Coker Bullet (Pro/Am Bike) — Moree's Sportsman's Preserve
+LOCATION:Moree's Sportsman's Preserve\, Society Hill\, SC
+DESCRIPTION:GNCC Racing (Motocross / ATV Racing) | Watch: GNCC LIVE | Sat Pro ATV • Sun Pro Bike Cross Country | https://americandirtmedia.github.io/?event=270321-5402
+URL:https://americandirtmedia.github.io/?event=270321-5402
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270403-e192@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 4 — Big Buck (Pro/Am ATV) — Big Buck (Union SC)
+LOCATION:Big Buck (Union SC)\, Union\, SC
+DESCRIPTION:GNCC Racing (ATV Racing / Motocross) | Watch: GNCC LIVE | Sat Pro ATV • Sun Pro Bike Cross Country | https://americandirtmedia.github.io/?event=270403-e192
+URL:https://americandirtmedia.github.io/?event=270403-e192
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270404-c208@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 4 — Big Buck (Pro/Am Bike) — Big Buck (Union SC)
+LOCATION:Big Buck (Union SC)\, Union\, SC
+DESCRIPTION:GNCC Racing (Motocross / ATV Racing) | Watch: GNCC LIVE | Sat Pro ATV • Sun Pro Bike Cross Country | https://americandirtmedia.github.io/?event=270404-c208
+URL:https://americandirtmedia.github.io/?event=270404-c208
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270417-e979@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 5 — The Dukes (Pro/Am ATV) — The Dukes (Hazard KY)
+LOCATION:The Dukes (Hazard KY)\, Hazard\, KY
+DESCRIPTION:GNCC Racing (ATV Racing / Motocross) | Watch: GNCC LIVE | Sat Pro ATV • Sun Pro Bike Cross Country | https://americandirtmedia.github.io/?event=270417-e979
+URL:https://americandirtmedia.github.io/?event=270417-e979
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270418-aabc@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 5 — The Dukes (Pro/Am Bike) — The Dukes (Hazard KY)
+LOCATION:The Dukes (Hazard KY)\, Hazard\, KY
+DESCRIPTION:GNCC Racing (Motocross / ATV Racing) | Watch: GNCC LIVE | Sat Pro ATV • Sun Pro Bike Cross Country | https://americandirtmedia.github.io/?event=270418-aabc
+URL:https://americandirtmedia.github.io/?event=270418-aabc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270501-12fc@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 6 — Hoosier (Pro/Am ATV) — Ironman Raceway
+LOCATION:Ironman Raceway\, Crawfordsville\, IN
+DESCRIPTION:GNCC Racing (ATV Racing / Motocross) | Watch: GNCC LIVE | Sat Pro ATV • Sun Pro Bike Cross Country | https://americandirtmedia.github.io/?event=270501-12fc
+URL:https://americandirtmedia.github.io/?event=270501-12fc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270502-6c90@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 6 — Hoosier (Pro/Am Bike) — Ironman Raceway
+LOCATION:Ironman Raceway\, Crawfordsville\, IN
+DESCRIPTION:GNCC Racing (Motocross / ATV Racing) | Watch: GNCC LIVE | Sat Pro ATV • Sun Pro Bike Cross Country | https://americandirtmedia.github.io/?event=270502-6c90
+URL:https://americandirtmedia.github.io/?event=270502-6c90
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270522-a68d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 7 — Buckwheat 100 (Pro/Am ATV) — Buckwheat 100 (Newburg WV)
+LOCATION:Buckwheat 100 (Newburg WV)\, Newburg\, WV
+DESCRIPTION:GNCC Racing (ATV Racing / Motocross) | Watch: GNCC LIVE | Sat Youth/AM/Pro ATV • Sun Youth/AM/Pro Bike | https://americandirtmedia.github.io/?event=270522-a68d
+URL:https://americandirtmedia.github.io/?event=270522-a68d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270523-c47b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 7 — Buckwheat 100 (Pro/Am Bike) — Buckwheat 100 (Newburg WV)
+LOCATION:Buckwheat 100 (Newburg WV)\, Newburg\, WV
+DESCRIPTION:GNCC Racing (Motocross / ATV Racing) | Watch: GNCC LIVE | Sat Youth/AM/Pro ATV • Sun Youth/AM/Pro Bike | https://americandirtmedia.github.io/?event=270523-c47b
+URL:https://americandirtmedia.github.io/?event=270523-c47b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270605-d55a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 8 — Watkins Glen (Pro/Am ATV) — Watkins Glen International (GNCC)
+LOCATION:Watkins Glen International (GNCC)\, Watkins Glen\, NY
+DESCRIPTION:GNCC Racing (ATV Racing / Motocross) | Watch: GNCC LIVE | Sat Pro ATV • Sun Pro Bike Cross Country | https://americandirtmedia.github.io/?event=270605-d55a
+URL:https://americandirtmedia.github.io/?event=270605-d55a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270606-8319@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 8 — Watkins Glen (Pro/Am Bike) — Watkins Glen International (GNCC)
+LOCATION:Watkins Glen International (GNCC)\, Watkins Glen\, NY
+DESCRIPTION:GNCC Racing (Motocross / ATV Racing) | Watch: GNCC LIVE | Sat Pro ATV • Sun Pro Bike Cross Country | https://americandirtmedia.github.io/?event=270606-8319
+URL:https://americandirtmedia.github.io/?event=270606-8319
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270626-8d93@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 9 — Snowshoe (Pro/Am ATV) — Snowshoe Mountain Resort
+LOCATION:Snowshoe Mountain Resort\, Snowshoe\, WV
+DESCRIPTION:GNCC Racing (ATV Racing / Motocross) | Watch: GNCC LIVE | Blackwater/Mountain Classic • No Micros | https://americandirtmedia.github.io/?event=270626-8d93
+URL:https://americandirtmedia.github.io/?event=270626-8d93
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270627-8a5b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 9 — Snowshoe (Pro/Am Bike) — Snowshoe Mountain Resort
+LOCATION:Snowshoe Mountain Resort\, Snowshoe\, WV
+DESCRIPTION:GNCC Racing (Motocross / ATV Racing) | Watch: GNCC LIVE | Blackwater/Mountain Classic • No Micros | https://americandirtmedia.github.io/?event=270627-8a5b
+URL:https://americandirtmedia.github.io/?event=270627-8a5b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270710-c5ad@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 10 — The John Penton (Pro/Am ATV) — Sunday Creek Raceway
+LOCATION:Sunday Creek Raceway\, Millfield\, OH
+DESCRIPTION:GNCC Racing (ATV Racing / Motocross) | Watch: GNCC LIVE | Sat Pro ATV • Sun Pro Bike Cross Country | https://americandirtmedia.github.io/?event=270710-c5ad
+URL:https://americandirtmedia.github.io/?event=270710-c5ad
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270711-c546@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 10 — The John Penton (Pro/Am Bike) — Sunday Creek Raceway
+LOCATION:Sunday Creek Raceway\, Millfield\, OH
+DESCRIPTION:GNCC Racing (Motocross / ATV Racing) | Watch: GNCC LIVE | Sat Pro ATV • Sun Pro Bike Cross Country | https://americandirtmedia.github.io/?event=270711-c546
+URL:https://americandirtmedia.github.io/?event=270711-c546
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270925-8457@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 11 — Round 11 TBA (Pro/Am ATV) — Venue TBA
+LOCATION:Location TBA
+DESCRIPTION:GNCC Racing (ATV Racing / Motocross) | Watch: GNCC LIVE | Venue TBA (ATV & Bike Cross Country) | https://americandirtmedia.github.io/?event=270925-8457
+URL:https://americandirtmedia.github.io/?event=270925-8457
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270926-3e8b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 11 — Round 11 TBA (Pro/Am Bike) — Venue TBA
+LOCATION:Location TBA
+DESCRIPTION:GNCC Racing (Motocross / ATV Racing) | Watch: GNCC LIVE | Venue TBA (ATV & Bike Cross Country) | https://americandirtmedia.github.io/?event=270926-3e8b
+URL:https://americandirtmedia.github.io/?event=270926-3e8b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271009-c07f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 12 — Mason-Dixon (Pro/Am ATV) — High Point Raceway
+LOCATION:High Point Raceway\, Mt. Morris\, PA
+DESCRIPTION:GNCC Racing (ATV Racing / Motocross) | Watch: GNCC LIVE | Sat Pro ATV • Sun Pro Bike Cross Country | https://americandirtmedia.github.io/?event=271009-c07f
+URL:https://americandirtmedia.github.io/?event=271009-c07f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271010-cb22@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 12 — Mason-Dixon (Pro/Am Bike) — High Point Raceway
+LOCATION:High Point Raceway\, Mt. Morris\, PA
+DESCRIPTION:GNCC Racing (Motocross / ATV Racing) | Watch: GNCC LIVE | Sat Pro ATV • Sun Pro Bike Cross Country | https://americandirtmedia.github.io/?event=271010-cb22
+URL:https://americandirtmedia.github.io/?event=271010-cb22
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271023-4897@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 13 — Ironman GNCC Finale (Pro/Am ATV) — Ironman Raceway
+LOCATION:Ironman Raceway\, Crawfordsville\, IN
+DESCRIPTION:GNCC Racing (ATV Racing / Motocross) | Watch: GNCC LIVE | Season Finale • Sat ATV • Sun Bike | https://americandirtmedia.github.io/?event=271023-4897
+URL:https://americandirtmedia.github.io/?event=271023-4897
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271024-0840@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+STATUS:CONFIRMED
+SUMMARY:GNCC Rd 13 — Ironman GNCC Finale (Pro/Am Bike) — Ironman Raceway
+LOCATION:Ironman Raceway\, Crawfordsville\, IN
+DESCRIPTION:GNCC Racing (Motocross / ATV Racing) | Watch: GNCC LIVE | Season Finale • Sat ATV • Sun Bike | https://americandirtmedia.github.io/?event=271024-0840
+URL:https://americandirtmedia.github.io/?event=271024-0840
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

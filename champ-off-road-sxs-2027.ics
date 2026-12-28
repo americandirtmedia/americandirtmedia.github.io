@@ -1,0 +1,314 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//American Dirt//2027 Race Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Champ Off-Road SxS 2027
+X-WR-CALDESC:AMSOIL Championship Off-Road (SxS/UTV)
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ad-270507-109d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Show-Me Off-Road Shootout — Day 1 — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Season Opener • Pro/Sportsman SxS & Pro Trucks | https://americandirtmedia.github.io/?event=270507-109d
+URL:https://americandirtmedia.github.io/?event=270507-109d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270508-cf59@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Show-Me Off-Road Shootout — Day 2 — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Season Opener • Pro/Sportsman SxS & Pro Trucks | https://americandirtmedia.github.io/?event=270508-cf59
+URL:https://americandirtmedia.github.io/?event=270508-cf59
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270509-6cb9@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Show-Me Off-Road Shootout — Day 3 — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Season Opener • Pro/Sportsman SxS & Pro Trucks | https://americandirtmedia.github.io/?event=270509-6cb9
+URL:https://americandirtmedia.github.io/?event=270509-6cb9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270604-a5a8@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Antigo Off-Road National — Day 1 — Langlade County Motorplex
+LOCATION:Langlade County Motorplex\, Antigo\, WI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270604-a5a8
+URL:https://americandirtmedia.github.io/?event=270604-a5a8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270605-b1bb@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Antigo Off-Road National — Day 2 — Langlade County Motorplex
+LOCATION:Langlade County Motorplex\, Antigo\, WI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270605-b1bb
+URL:https://americandirtmedia.github.io/?event=270605-b1bb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270606-dc91@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Antigo Off-Road National — Day 3 — Langlade County Motorplex
+LOCATION:Langlade County Motorplex\, Antigo\, WI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270606-dc91
+URL:https://americandirtmedia.github.io/?event=270606-dc91
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270618-e167@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Forest County Potawatomi Brush Run — Day 1 — Crandon International Raceway
+LOCATION:Crandon International Raceway\, Crandon\, WI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270618-e167
+URL:https://americandirtmedia.github.io/?event=270618-e167
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270619-5762@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Forest County Potawatomi Brush Run — Day 2 — Crandon International Raceway
+LOCATION:Crandon International Raceway\, Crandon\, WI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270619-5762
+URL:https://americandirtmedia.github.io/?event=270619-5762
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270620-c95b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Forest County Potawatomi Brush Run — Day 3 — Crandon International Raceway
+LOCATION:Crandon International Raceway\, Crandon\, WI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270620-c95b
+URL:https://americandirtmedia.github.io/?event=270620-c95b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270722-8ff1@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: ERX Off-Road National — Day 1 — ERX Motor Park
+LOCATION:ERX Motor Park\, Elk River\, MN
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270722-8ff1
+URL:https://americandirtmedia.github.io/?event=270722-8ff1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270723-56d8@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: ERX Off-Road National — Day 2 — ERX Motor Park
+LOCATION:ERX Motor Park\, Elk River\, MN
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270723-56d8
+URL:https://americandirtmedia.github.io/?event=270723-56d8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270724-03f0@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: ERX Off-Road National — Day 3 — ERX Motor Park
+LOCATION:ERX Motor Park\, Elk River\, MN
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270724-03f0
+URL:https://americandirtmedia.github.io/?event=270724-03f0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270813-686b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Off-Road Rumble in the UP — Day 1 — Bark River International Raceway
+LOCATION:Bark River International Raceway\, Bark River\, MI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270813-686b
+URL:https://americandirtmedia.github.io/?event=270813-686b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270814-b1bc@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Off-Road Rumble in the UP — Day 2 — Bark River International Raceway
+LOCATION:Bark River International Raceway\, Bark River\, MI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270814-b1bc
+URL:https://americandirtmedia.github.io/?event=270814-b1bc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270815-2417@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Off-Road Rumble in the UP — Day 3 — Bark River International Raceway
+LOCATION:Bark River International Raceway\, Bark River\, MI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Short-Course SxS/UTV & Pro Trucks | https://americandirtmedia.github.io/?event=270815-2417
+URL:https://americandirtmedia.github.io/?event=270815-2417
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270903-015d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Polaris World Championships — Day 1 — Crandon International Raceway
+LOCATION:Crandon International Raceway\, Crandon\, WI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Crandon World Championship Weekend • Pro SxS & Trucks | https://americandirtmedia.github.io/?event=270903-015d
+URL:https://americandirtmedia.github.io/?event=270903-015d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270904-e841@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Polaris World Championships — Day 2 — Crandon International Raceway
+LOCATION:Crandon International Raceway\, Crandon\, WI
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | Crandon World Championship Weekend • Pro SxS & Trucks | https://americandirtmedia.github.io/?event=270904-e841
+URL:https://americandirtmedia.github.io/?event=270904-e841
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271008-9d04@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Glen Helen Off-Road National — Day 1 — Glen Helen Raceway
+LOCATION:Glen Helen Raceway\, Devore\, CA
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | West Coast Short-Course SxS/UTV & Trucks | https://americandirtmedia.github.io/?event=271008-9d04
+URL:https://americandirtmedia.github.io/?event=271008-9d04
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271009-c672@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+STATUS:CONFIRMED
+SUMMARY:Champ Off-Road: Glen Helen Off-Road National — Day 2 — Glen Helen Raceway
+LOCATION:Glen Helen Raceway\, Devore\, CA
+DESCRIPTION:AMSOIL Championship Off-Road (SxS / UTV) | Watch: FloRacing / FOX Sports | West Coast Short-Course SxS/UTV & Trucks | https://americandirtmedia.github.io/?event=271009-c672
+URL:https://americandirtmedia.github.io/?event=271009-c672
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

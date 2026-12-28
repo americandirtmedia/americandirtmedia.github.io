@@ -1,0 +1,1370 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//American Dirt//2027 Race Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WoO Sprint Cars 2027
+X-WR-CALDESC:World of Outlaws 410 Winged Sprint Cars
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ad-270210-115d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270210
+DTEND;VALUE=DATE:20270211
+STATUS:CONFIRMED
+SUMMARY:56th DIRTcar Nationals — Season Opener Night 1 — Volusia Speedway Park
+LOCATION:Volusia Speedway Park\, Barberville\, FL
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | WoO 2027 Season Opener | https://americandirtmedia.github.io/?event=270210-115d
+URL:https://americandirtmedia.github.io/?event=270210-115d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270211-e1de@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+STATUS:CONFIRMED
+SUMMARY:56th DIRTcar Nationals — Night 2 — Volusia Speedway Park
+LOCATION:Volusia Speedway Park\, Barberville\, FL
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | DIRTcar Nationals Night 2 | https://americandirtmedia.github.io/?event=270211-e1de
+URL:https://americandirtmedia.github.io/?event=270211-e1de
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270212-d03b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+STATUS:CONFIRMED
+SUMMARY:56th DIRTcar Nationals — Night 3 — Volusia Speedway Park
+LOCATION:Volusia Speedway Park\, Barberville\, FL
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | DIRTcar Nationals Night 3 | https://americandirtmedia.github.io/?event=270212-d03b
+URL:https://americandirtmedia.github.io/?event=270212-d03b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270213-9980@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+STATUS:CONFIRMED
+SUMMARY:56th DIRTcar Nationals — Big Gator Championship — Volusia Speedway Park
+LOCATION:Volusia Speedway Park\, Barberville\, FL
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Big Gator Championship Finale | https://americandirtmedia.github.io/?event=270213-9980
+URL:https://americandirtmedia.github.io/?event=270213-9980
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270307-278d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+STATUS:CONFIRMED
+SUMMARY:Bike Week Jamboree — Night 1 — Volusia Speedway Park
+LOCATION:Volusia Speedway Park\, Barberville\, FL
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Sunday Bike Week | https://americandirtmedia.github.io/?event=270307-278d
+URL:https://americandirtmedia.github.io/?event=270307-278d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270308-5820@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+STATUS:CONFIRMED
+SUMMARY:Bike Week Jamboree — Night 2 — Volusia Speedway Park
+LOCATION:Volusia Speedway Park\, Barberville\, FL
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Monday Bike Week finale | https://americandirtmedia.github.io/?event=270308-5820
+URL:https://americandirtmedia.github.io/?event=270308-5820
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270312-8e04@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+STATUS:CONFIRMED
+SUMMARY:Crossroads Classic — Texarkana 67 Speedway
+LOCATION:Texarkana 67 Speedway\, Texarkana\, AR
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Spring stop in Arkansas | https://americandirtmedia.github.io/?event=270312-8e04
+URL:https://americandirtmedia.github.io/?event=270312-8e04
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270313-1065@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+STATUS:CONFIRMED
+SUMMARY:Crawfish Cup (WoO Track Debut) — Boothill Speedway
+LOCATION:Boothill Speedway\, Greenwood\, LA
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | First WoO LA visit since 2021 | https://americandirtmedia.github.io/?event=270313-1065
+URL:https://americandirtmedia.github.io/?event=270313-1065
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270319-a220@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270319
+DTEND;VALUE=DATE:20270320
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws Track Debut — RPM Speedway
+LOCATION:RPM Speedway\, Crandall\, TX
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Debut Texas dirt oval | https://americandirtmedia.github.io/?event=270319-a220
+URL:https://americandirtmedia.github.io/?event=270319-a220
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270320-656a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws Texas Swing — Kennedale Speedway Park
+LOCATION:Kennedale Speedway Park\, Kennedale\, TX
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Saturday night in Texas | https://americandirtmedia.github.io/?event=270320-656a
+URL:https://americandirtmedia.github.io/?event=270320-656a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270402-d12b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+STATUS:CONFIRMED
+SUMMARY:Creekadega 40 — Creek County Speedway
+LOCATION:Creek County Speedway\, Sapulpa\, OK
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Friday Oklahoma bullring | https://americandirtmedia.github.io/?event=270402-d12b
+URL:https://americandirtmedia.github.io/?event=270402-d12b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270403-fa73@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+STATUS:CONFIRMED
+SUMMARY:Tallgrass Tussle — 81 Speedway
+LOCATION:81 Speedway\, Park City\, KS
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Only 2027 Kansas WoO stop | https://americandirtmedia.github.io/?event=270403-fa73
+URL:https://americandirtmedia.github.io/?event=270403-fa73
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270409-7032@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+STATUS:CONFIRMED
+SUMMARY:Federated Auto Parts Spring Classic — Night 1 — I-55 Raceway Park
+LOCATION:I-55 Raceway Park\, Pevely\, MO
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | High-banked MO opener | https://americandirtmedia.github.io/?event=270409-7032
+URL:https://americandirtmedia.github.io/?event=270409-7032
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270410-edef@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+STATUS:CONFIRMED
+SUMMARY:Federated Auto Parts Spring Classic — Night 2 — I-55 Raceway Park
+LOCATION:I-55 Raceway Park\, Pevely\, MO
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Spring Classic Saturday | https://americandirtmedia.github.io/?event=270410-edef
+URL:https://americandirtmedia.github.io/?event=270410-edef
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270416-ed93@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws at Jacksonville — Jacksonville Speedway
+LOCATION:Jacksonville Speedway\, Jacksonville\, IL
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Friday night bullring | https://americandirtmedia.github.io/?event=270416-ed93
+URL:https://americandirtmedia.github.io/?event=270416-ed93
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270417-c3af@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws at Haubstadt — Tri-State Speedway
+LOCATION:Tri-State Speedway\, Haubstadt\, IN
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Southern Indiana bullring | https://americandirtmedia.github.io/?event=270417-c3af
+URL:https://americandirtmedia.github.io/?event=270417-c3af
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270423-d8e0@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+STATUS:CONFIRMED
+SUMMARY:Premier Chevy Dealers Clash — Night 1 — Knoxville Raceway
+LOCATION:Knoxville Raceway\, Knoxville\, IA
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Spring WoO visit Night 1 | https://americandirtmedia.github.io/?event=270423-d8e0
+URL:https://americandirtmedia.github.io/?event=270423-d8e0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270424-125e@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+STATUS:CONFIRMED
+SUMMARY:Premier Chevy Dealers Clash — Night 2 — Knoxville Raceway
+LOCATION:Knoxville Raceway\, Knoxville\, IA
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Spring WoO visit Finale | https://americandirtmedia.github.io/?event=270424-125e
+URL:https://americandirtmedia.github.io/?event=270424-125e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270430-1b4d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+STATUS:CONFIRMED
+SUMMARY:WoO Return to Deer Creek — Deer Creek Speedway
+LOCATION:Deer Creek Speedway\, Spring Valley\, MN
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | First visit in a decade | https://americandirtmedia.github.io/?event=270430-1b4d
+URL:https://americandirtmedia.github.io/?event=270430-1b4d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270501-4908@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws at Ogilvie — Ogilvie Raceway
+LOCATION:Ogilvie Raceway\, Ogilvie\, MN
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Minnesota weekend finale | https://americandirtmedia.github.io/?event=270501-4908
+URL:https://americandirtmedia.github.io/?event=270501-4908
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270507-87a5@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws at Attica — Attica Raceway Park
+LOCATION:Attica Raceway Park\, Attica\, OH
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Friday night in Ohio | https://americandirtmedia.github.io/?event=270507-87a5
+URL:https://americandirtmedia.github.io/?event=270507-87a5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270508-90bd@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+STATUS:CONFIRMED
+SUMMARY:Hartford Hustle — Sharon Speedway
+LOCATION:Sharon Speedway\, Hartford\, OH
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Saturday in Eastern Ohio | https://americandirtmedia.github.io/?event=270508-90bd
+URL:https://americandirtmedia.github.io/?event=270508-90bd
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270512-3cbc@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270513
+STATUS:CONFIRMED
+SUMMARY:Gettysburg Clash — Lincoln Speedway
+LOCATION:Lincoln Speedway\, Abbottstown\, PA
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | $12\,000-to-win vs PA Posse | https://americandirtmedia.github.io/?event=270512-3cbc
+URL:https://americandirtmedia.github.io/?event=270512-3cbc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270514-2b37@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+STATUS:CONFIRMED
+SUMMARY:HVAC Distributors Morgan Cup — Night 1 — Williams Grove Speedway
+LOCATION:Williams Grove Speedway\, Mechanicsburg\, PA
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Outlaws vs. PA Posse | https://americandirtmedia.github.io/?event=270514-2b37
+URL:https://americandirtmedia.github.io/?event=270514-2b37
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270515-43cb@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+STATUS:CONFIRMED
+SUMMARY:HVAC Distributors Morgan Cup — Finale — Williams Grove Speedway
+LOCATION:Williams Grove Speedway\, Mechanicsburg\, PA
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Morgan Cup Championship | https://americandirtmedia.github.io/?event=270515-43cb
+URL:https://americandirtmedia.github.io/?event=270515-43cb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270521-5bf2@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+STATUS:CONFIRMED
+SUMMARY:#LetsRaceTwo — Night 1 — Eldora Speedway
+LOCATION:Eldora Speedway\, Rossburg\, OH
+DESCRIPTION:World of Outlaws & USAC National (410 Winged / 410 Non-Wing) | Watch: DIRTVision / FloRacing | Doubleheader: Winged + Non-Wing | https://americandirtmedia.github.io/?event=270521-5bf2
+URL:https://americandirtmedia.github.io/?event=270521-5bf2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270522-3d29@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+STATUS:CONFIRMED
+SUMMARY:#LetsRaceTwo — Night 2 — Eldora Speedway
+LOCATION:Eldora Speedway\, Rossburg\, OH
+DESCRIPTION:World of Outlaws & USAC National (410 Winged / 410 Non-Wing) | Watch: DIRTVision / FloRacing | Doubleheader Finale | https://americandirtmedia.github.io/?event=270522-3d29
+URL:https://americandirtmedia.github.io/?event=270522-3d29
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270529-2947@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+STATUS:CONFIRMED
+SUMMARY:Stars & Stripes Salute — Knoxville Raceway
+LOCATION:Knoxville Raceway\, Knoxville\, IA
+DESCRIPTION:World of Outlaws (410 Winged / 410 Non-Wing / 360 / 305) | Watch: DIRTVision | WoO + 360s + 410 Non-Wing | https://americandirtmedia.github.io/?event=270529-2947
+URL:https://americandirtmedia.github.io/?event=270529-2947
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270530-2b78@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+STATUS:CONFIRMED
+SUMMARY:NW Tire Stars & Stripes Salute — Huset's Speedway
+LOCATION:Huset's Speedway\, Brandon\, SD
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | $20\,000-to-win Sunday | https://americandirtmedia.github.io/?event=270530-2b78
+URL:https://americandirtmedia.github.io/?event=270530-2b78
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270604-b121@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws Track Debut — Outagamie Speedway
+LOCATION:Outagamie Speedway\, Seymour\, WI
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | New Wisconsin venue | https://americandirtmedia.github.io/?event=270604-b121
+URL:https://americandirtmedia.github.io/?event=270604-b121
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270605-d0bf@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws at Plymouth — Plymouth Dirt Track
+LOCATION:Plymouth Dirt Track\, Plymouth\, WI
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Wisconsin tripleheader | https://americandirtmedia.github.io/?event=270605-d0bf
+URL:https://americandirtmedia.github.io/?event=270605-d0bf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270606-f000@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270606
+DTEND;VALUE=DATE:20270607
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws at Angell Park — Angell Park Speedway
+LOCATION:Angell Park Speedway\, Sun Prairie\, WI
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Sunday Wisconsin finale | https://americandirtmedia.github.io/?event=270606-f000
+URL:https://americandirtmedia.github.io/?event=270606-f000
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270611-471c@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270612
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws at River Cities — River Cities Speedway
+LOCATION:River Cities Speedway\, Grand Forks\, ND
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Northern Tour Night 1 | https://americandirtmedia.github.io/?event=270611-471c
+URL:https://americandirtmedia.github.io/?event=270611-471c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270613-6b89@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws at Nodak — Nodak Speedway
+LOCATION:Nodak Speedway\, Minot\, ND
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Sunday in North Dakota | https://americandirtmedia.github.io/?event=270613-6b89
+URL:https://americandirtmedia.github.io/?event=270613-6b89
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270618-7050@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+STATUS:CONFIRMED
+SUMMARY:Premier Chevy Dealers Clash — Night 3 — Knoxville Raceway
+LOCATION:Knoxville Raceway\, Knoxville\, IA
+DESCRIPTION:World of Outlaws (410 Winged / 360 / 305) | Watch: DIRTVision | WoO + Pro Sprints | https://americandirtmedia.github.io/?event=270618-7050
+URL:https://americandirtmedia.github.io/?event=270618-7050
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270619-0c52@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+STATUS:CONFIRMED
+SUMMARY:Premier Chevy Dealers Clash — Night 4 — Knoxville Raceway
+LOCATION:Knoxville Raceway\, Knoxville\, IA
+DESCRIPTION:World of Outlaws (410 Winged / 410 Non-Wing / 360 / 305) | Watch: DIRTVision | WoO + 360s + 410 Non-Wing | https://americandirtmedia.github.io/?event=270619-0c52
+URL:https://americandirtmedia.github.io/?event=270619-0c52
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270623-d8aa@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+STATUS:CONFIRMED
+SUMMARY:Hefty Seed Huset's Hustle — Prelim — Huset's Speedway
+LOCATION:Huset's Speedway\, Brandon\, SD
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | High Bank Nationals Week Night 1 | https://americandirtmedia.github.io/?event=270623-d8aa
+URL:https://americandirtmedia.github.io/?event=270623-d8aa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270624-426b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+STATUS:CONFIRMED
+SUMMARY:BillionAuto.com High Bank Nationals — Prelim — Huset's Speedway
+LOCATION:Huset's Speedway\, Brandon\, SD
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | High Bank Nationals Week Night 2 | https://americandirtmedia.github.io/?event=270624-426b
+URL:https://americandirtmedia.github.io/?event=270624-426b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270625-ba14@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+STATUS:CONFIRMED
+SUMMARY:Hefty Seed Huset's Hustle — Finale — Huset's Speedway
+LOCATION:Huset's Speedway\, Brandon\, SD
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | 2027 purse TBA (2026: $150k win) | https://americandirtmedia.github.io/?event=270625-ba14
+URL:https://americandirtmedia.github.io/?event=270625-ba14
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270626-9604@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+STATUS:CONFIRMED
+SUMMARY:BillionAuto.com Huset's High Bank Nationals — Huset's Speedway
+LOCATION:Huset's Speedway\, Brandon\, SD
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | 2027 purse TBA (2026: $300k win) | https://americandirtmedia.github.io/?event=270626-9604
+URL:https://americandirtmedia.github.io/?event=270626-9604
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270702-dbf7@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+STATUS:CONFIRMED
+SUMMARY:13th WoO Independence Spectacular — Night 1 — Cedar Lake Speedway
+LOCATION:Cedar Lake Speedway\, New Richmond\, WI
+DESCRIPTION:World of Outlaws (410 Winged / 360 / 305) | Watch: DIRTVision | WoO + UMSS Winged Sprints | https://americandirtmedia.github.io/?event=270702-dbf7
+URL:https://americandirtmedia.github.io/?event=270702-dbf7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270703-22a1@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+STATUS:CONFIRMED
+SUMMARY:13th WoO Independence Spectacular — Night 2 — Cedar Lake Speedway
+LOCATION:Cedar Lake Speedway\, New Richmond\, WI
+DESCRIPTION:World of Outlaws (410 Winged / 360 / 305) | Watch: DIRTVision | WoO + UMSS + Fireworks | https://americandirtmedia.github.io/?event=270703-22a1
+URL:https://americandirtmedia.github.io/?event=270703-22a1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270709-8b4e@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws at Wilmot — Night 1 — Wilmot Raceway
+LOCATION:Wilmot Raceway\, Wilmot\, WI
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | 2-night Wisconsin stand | https://americandirtmedia.github.io/?event=270709-8b4e
+URL:https://americandirtmedia.github.io/?event=270709-8b4e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270710-24de@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws at Wilmot — Night 2 — Wilmot Raceway
+LOCATION:Wilmot Raceway\, Wilmot\, WI
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Wilmot Saturday finale | https://americandirtmedia.github.io/?event=270710-24de
+URL:https://americandirtmedia.github.io/?event=270710-24de
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270713-59c7@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+STATUS:CONFIRMED
+SUMMARY:Ohio Logistics Brad Doty Classic — Attica Raceway Park
+LOCATION:Attica Raceway Park\, Attica\, OH
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Historic Tuesday Ohio classic | https://americandirtmedia.github.io/?event=270713-59c7
+URL:https://americandirtmedia.github.io/?event=270713-59c7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270716-775f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+STATUS:CONFIRMED
+SUMMARY:Kings Royal Week: The Knight Before — Eldora Speedway
+LOCATION:Eldora Speedway\, Rossburg\, OH
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Kings Royal Week Night 3 | https://americandirtmedia.github.io/?event=270716-775f
+URL:https://americandirtmedia.github.io/?event=270716-775f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270717-0762@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+STATUS:CONFIRMED
+SUMMARY:44th Annual Kings Royal — Eldora Speedway
+LOCATION:Eldora Speedway\, Rossburg\, OH
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | $1M+ week ($200k-to-win) | https://americandirtmedia.github.io/?event=270717-0762
+URL:https://americandirtmedia.github.io/?event=270717-0762
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270720-ca24@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270720
+DTEND;VALUE=DATE:20270721
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws — Six Nations Showdown — Ohsweken Speedway
+LOCATION:Ohsweken Speedway\, Ohsweken\, ON
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Tuesday Ontario 410 Winged stop (85-night tour) | https://americandirtmedia.github.io/?event=270720-ca24
+URL:https://americandirtmedia.github.io/?event=270720-ca24
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270722-dab5@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws — Cornwall Debut — Cornwall Motor Speedway
+LOCATION:Cornwall Motor Speedway\, Cornwall\, ON
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Thursday Ontario stop (85-night tour) | https://americandirtmedia.github.io/?event=270722-dab5
+URL:https://americandirtmedia.github.io/?event=270722-dab5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270724-d5c9@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+STATUS:CONFIRMED
+SUMMARY:Empire State Challenge — Night 1 — Weedsport Speedway
+LOCATION:Weedsport Speedway\, Weedsport\, NY
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | $12\,000-to-win Night 1 | https://americandirtmedia.github.io/?event=270724-d5c9
+URL:https://americandirtmedia.github.io/?event=270724-d5c9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270725-a858@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+STATUS:CONFIRMED
+SUMMARY:Empire State Challenge — Night 2 — Weedsport Speedway
+LOCATION:Weedsport Speedway\, Weedsport\, NY
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | New York Sunday finale | https://americandirtmedia.github.io/?event=270725-a858
+URL:https://americandirtmedia.github.io/?event=270725-a858
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270729-59f6@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+STATUS:CONFIRMED
+SUMMARY:Bricker's Bash — BAPS Motor Speedway
+LOCATION:BAPS Motor Speedway\, York Haven\, PA
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | $12\,000-to-win | https://americandirtmedia.github.io/?event=270729-59f6
+URL:https://americandirtmedia.github.io/?event=270729-59f6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270730-c805@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+STATUS:CONFIRMED
+SUMMARY:C&D Rigging Summer Nationals — Night 1 — Williams Grove Speedway
+LOCATION:Williams Grove Speedway\, Mechanicsburg\, PA
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | PA Posse mid-summer clash | https://americandirtmedia.github.io/?event=270730-c805
+URL:https://americandirtmedia.github.io/?event=270730-c805
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270731-6458@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+STATUS:CONFIRMED
+SUMMARY:C&D Rigging Summer Nationals — Finale — Williams Grove Speedway
+LOCATION:Williams Grove Speedway\, Mechanicsburg\, PA
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Summer Nationals Finale | https://americandirtmedia.github.io/?event=270731-6458
+URL:https://americandirtmedia.github.io/?event=270731-6458
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270806-6365@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+STATUS:CONFIRMED
+SUMMARY:Night Before the Ironman — I-55 Raceway Park
+LOCATION:I-55 Raceway Park\, Pevely\, MO
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Ironman weekend opener | https://americandirtmedia.github.io/?event=270806-6365
+URL:https://americandirtmedia.github.io/?event=270806-6365
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270807-fdcf@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+STATUS:CONFIRMED
+SUMMARY:Ironman 55 — I-55 Raceway Park
+LOCATION:I-55 Raceway Park\, Pevely\, MO
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | 55-lap bullring marathon | https://americandirtmedia.github.io/?event=270807-fdcf
+URL:https://americandirtmedia.github.io/?event=270807-fdcf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270811-7dd4@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270811
+DTEND;VALUE=DATE:20270812
+STATUS:CONFIRMED
+SUMMARY:66th Knoxville Nationals: BRANDT Qual Night #1 — Knoxville Raceway
+LOCATION:Knoxville Raceway\, Knoxville\, IA
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Nationals Qualifying Night #1 | https://americandirtmedia.github.io/?event=270811-7dd4
+URL:https://americandirtmedia.github.io/?event=270811-7dd4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270812-96cd@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+STATUS:CONFIRMED
+SUMMARY:66th Knoxville Nationals: Toyota Qual Night #2 — Knoxville Raceway
+LOCATION:Knoxville Raceway\, Knoxville\, IA
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Nationals Qualifying Night #2 | https://americandirtmedia.github.io/?event=270812-96cd
+URL:https://americandirtmedia.github.io/?event=270812-96cd
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270813-bc79@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+STATUS:CONFIRMED
+SUMMARY:66th Knoxville Nationals: FVP Hard Knox Night — Knoxville Raceway
+LOCATION:Knoxville Raceway\, Knoxville\, IA
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Hard Knox Night #3 | https://americandirtmedia.github.io/?event=270813-bc79
+URL:https://americandirtmedia.github.io/?event=270813-bc79
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270814-2963@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+STATUS:CONFIRMED
+SUMMARY:66th Annual Knoxville Nationals Championship — Knoxville Raceway
+LOCATION:Knoxville Raceway\, Knoxville\, IA
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | 2027 purse TBA (2026: $200k/$1.18M) | https://americandirtmedia.github.io/?event=270814-2963
+URL:https://americandirtmedia.github.io/?event=270814-2963
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270820-6ca6@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270820
+DTEND;VALUE=DATE:20270821
+STATUS:CONFIRMED
+SUMMARY:49th FENDT Jackson Nationals — Night 1 — Jackson Motorplex
+LOCATION:Jackson Motorplex\, Jackson\, MN
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Tweeter Memorial Friday | https://americandirtmedia.github.io/?event=270820-6ca6
+URL:https://americandirtmedia.github.io/?event=270820-6ca6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270821-868a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+STATUS:CONFIRMED
+SUMMARY:49th FENDT Jackson Nationals — Finale — Jackson Motorplex
+LOCATION:Jackson Motorplex\, Jackson\, MN
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Jackson Nationals Finale | https://americandirtmedia.github.io/?event=270821-868a
+URL:https://americandirtmedia.github.io/?event=270821-868a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270827-2315@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws Northern Swing — River Cities Speedway
+LOCATION:River Cities Speedway\, Grand Forks\, ND
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Friday night in ND | https://americandirtmedia.github.io/?event=270827-2315
+URL:https://americandirtmedia.github.io/?event=270827-2315
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270828-f493@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws at West Fargo — Fix It Forward Speedway
+LOCATION:Fix It Forward Speedway\, West Fargo\, ND
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Saturday in North Dakota | https://americandirtmedia.github.io/?event=270828-f493
+URL:https://americandirtmedia.github.io/?event=270828-f493
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270903-196f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+STATUS:CONFIRMED
+SUMMARY:L.G. Everist Huset's Shootout — Night 1 — Huset's Speedway
+LOCATION:Huset's Speedway\, Brandon\, SD
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Labor Day 3-night stand | https://americandirtmedia.github.io/?event=270903-196f
+URL:https://americandirtmedia.github.io/?event=270903-196f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270904-7332@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+STATUS:CONFIRMED
+SUMMARY:L.G. Everist Huset's Shootout — Night 2 — Huset's Speedway
+LOCATION:Huset's Speedway\, Brandon\, SD
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Huset's Shootout Night 2 | https://americandirtmedia.github.io/?event=270904-7332
+URL:https://americandirtmedia.github.io/?event=270904-7332
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270905-3cc3@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+STATUS:CONFIRMED
+SUMMARY:L.G. Everist Huset's Shootout — Finale — Huset's Speedway
+LOCATION:Huset's Speedway\, Brandon\, SD
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Labor Day Finale | https://americandirtmedia.github.io/?event=270905-3cc3
+URL:https://americandirtmedia.github.io/?event=270905-3cc3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270910-fdc0@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270911
+STATUS:CONFIRMED
+SUMMARY:WoO September TBA — Night 1 — Venue TBA
+LOCATION:Location TBA
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Possible West Coast swing | https://americandirtmedia.github.io/?event=270910-fdc0
+URL:https://americandirtmedia.github.io/?event=270910-fdc0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270911-82cc@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+STATUS:CONFIRMED
+SUMMARY:WoO September TBA — Night 2 — Venue TBA
+LOCATION:Location TBA
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Possible West Coast swing | https://americandirtmedia.github.io/?event=270911-82cc
+URL:https://americandirtmedia.github.io/?event=270911-82cc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270917-ed2d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+STATUS:CONFIRMED
+SUMMARY:WoO September TBA — Night 1 — Venue TBA
+LOCATION:Location TBA
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Ahead of Tulare swing | https://americandirtmedia.github.io/?event=270917-ed2d
+URL:https://americandirtmedia.github.io/?event=270917-ed2d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270918-fa50@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+STATUS:CONFIRMED
+SUMMARY:WoO September TBA — Night 2 — Venue TBA
+LOCATION:Location TBA
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Ahead of Tulare swing | https://americandirtmedia.github.io/?event=270918-fa50
+URL:https://americandirtmedia.github.io/?event=270918-fa50
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270924-ae9e@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+STATUS:CONFIRMED
+SUMMARY:Dennis Roth Classic — Night 1 — Thunderbowl Raceway
+LOCATION:Thunderbowl Raceway\, Tulare\, CA
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | California opener • w/ NARC King of the West | https://americandirtmedia.github.io/?event=270924-ae9e
+URL:https://americandirtmedia.github.io/?event=270924-ae9e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270925-b733@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+STATUS:CONFIRMED
+SUMMARY:Dennis Roth Classic — Finale — Thunderbowl Raceway
+LOCATION:Thunderbowl Raceway\, Tulare\, CA
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | $83\,000-to-win Crown Jewel • w/ NARC King of the West | https://americandirtmedia.github.io/?event=270925-b733
+URL:https://americandirtmedia.github.io/?event=270925-b733
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271001-cc37@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+STATUS:CONFIRMED
+SUMMARY:65th J&S Classics National Open — Prelim — Williams Grove Speedway
+LOCATION:Williams Grove Speedway\, Mechanicsburg\, PA
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | PA Posse vs. Outlaws Prelim | https://americandirtmedia.github.io/?event=271001-cc37
+URL:https://americandirtmedia.github.io/?event=271001-cc37
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271002-5703@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+STATUS:CONFIRMED
+SUMMARY:65th Annual J&S Classics National Open — Williams Grove Speedway
+LOCATION:Williams Grove Speedway\, Mechanicsburg\, PA
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | $75\,000-to-win Crown Jewel | https://americandirtmedia.github.io/?event=271002-5703
+URL:https://americandirtmedia.github.io/?event=271002-5703
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271008-c029@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+STATUS:CONFIRMED
+SUMMARY:Buckeye Brawl — Round 1 — Mansfield Speedway
+LOCATION:Mansfield Speedway\, Mansfield\, OH
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Friday night in Ohio | https://americandirtmedia.github.io/?event=271008-c029
+URL:https://americandirtmedia.github.io/?event=271008-c029
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271009-eddb@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws at Sharon — Sharon Speedway
+LOCATION:Sharon Speedway\, Hartford\, OH
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Saturday Ohio finale | https://americandirtmedia.github.io/?event=271009-eddb
+URL:https://americandirtmedia.github.io/?event=271009-eddb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271015-9adf@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws at Lincoln Park — Lincoln Park Speedway
+LOCATION:Lincoln Park Speedway\, Putnamville\, IN
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Friday Indiana bullring | https://americandirtmedia.github.io/?event=271015-9adf
+URL:https://americandirtmedia.github.io/?event=271015-9adf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271016-ba94@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws at Belle-Clair — Belle-Clair Fairgrounds
+LOCATION:Belle-Clair Fairgrounds\, Belleville\, IL
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Saturday Illinois bullring | https://americandirtmedia.github.io/?event=271016-ba94
+URL:https://americandirtmedia.github.io/?event=271016-ba94
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271022-9156@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271022
+DTEND;VALUE=DATE:20271023
+STATUS:CONFIRMED
+SUMMARY:Jason Johnson Classic — Texarkana 67 Speedway
+LOCATION:Texarkana 67 Speedway\, Texarkana\, AR
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Presented by FK Rod Ends | https://americandirtmedia.github.io/?event=271022-9156
+URL:https://americandirtmedia.github.io/?event=271022-9156
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271023-610a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+STATUS:CONFIRMED
+SUMMARY:40th Annual Short Track Nationals — Texarkana 67 Speedway
+LOCATION:Texarkana 67 Speedway\, Texarkana\, AR
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | Historic 40th STN | https://americandirtmedia.github.io/?event=271023-610a
+URL:https://americandirtmedia.github.io/?event=271023-610a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271103-736c@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+STATUS:CONFIRMED
+SUMMARY:20th World of Outlaws World Finals — Qual Night — The Dirt Track at Charlotte
+LOCATION:The Dirt Track at Charlotte\, Concord\, NC
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | World Finals Qualifying | https://americandirtmedia.github.io/?event=271103-736c
+URL:https://americandirtmedia.github.io/?event=271103-736c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271104-c7ec@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+STATUS:CONFIRMED
+SUMMARY:20th World of Outlaws World Finals — Night 2 — The Dirt Track at Charlotte
+LOCATION:The Dirt Track at Charlotte\, Concord\, NC
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | World Finals Feature #1 | https://americandirtmedia.github.io/?event=271104-c7ec
+URL:https://americandirtmedia.github.io/?event=271104-c7ec
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271105-bbeb@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+STATUS:CONFIRMED
+SUMMARY:20th World of Outlaws World Finals — Night 3 — The Dirt Track at Charlotte
+LOCATION:The Dirt Track at Charlotte\, Concord\, NC
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | World Finals Feature #2 | https://americandirtmedia.github.io/?event=271105-bbeb
+URL:https://americandirtmedia.github.io/?event=271105-bbeb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271106-171e@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+STATUS:CONFIRMED
+SUMMARY:20th World of Outlaws World Finals — Finale — The Dirt Track at Charlotte
+LOCATION:The Dirt Track at Charlotte\, Concord\, NC
+DESCRIPTION:World of Outlaws (410 Winged) | Watch: DIRTVision | WoO Championship Finale | https://americandirtmedia.github.io/?event=271106-171e
+URL:https://americandirtmedia.github.io/?event=271106-171e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

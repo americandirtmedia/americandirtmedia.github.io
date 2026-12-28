@@ -1,0 +1,18 @@
+name = "american-dirt-push"
+main = "push-worker.js"
+compatibility_date = "2026-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+ALLOWED_ORIGIN = "https://americandirtmedia.github.io"
+VAPID_SUBJECT = "mailto:AmericanDirtMedia@gmail.com"
+
+# Create KV via: npx wrangler kv namespace create SUBS_KV
+[[kv_namespaces]]
+binding = "SUBS_KV"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+
+# Store secrets securely (never commit values):
+#   npx wrangler secret put VAPID_PUBLIC_KEY
+#   npx wrangler secret put VAPID_PRIVATE_KEY
+#   npx wrangler secret put ADMIN_SECRET

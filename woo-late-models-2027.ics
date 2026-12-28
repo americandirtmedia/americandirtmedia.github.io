@@ -1,0 +1,762 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//American Dirt//2027 Race Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:WoO Late Models 2027
+X-WR-CALDESC:World of Outlaws Late Model Series
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ad-270128-8088@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270128
+DTEND;VALUE=DATE:20270129
+STATUS:CONFIRMED
+SUMMARY:8th World of Outlaws Sunshine Nationals — Night 1 — Volusia Speedway Park
+LOCATION:Volusia Speedway Park\, Barberville\, FL
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | Late Model Palooza • w/ 604 & 602 Late Models | https://americandirtmedia.github.io/?event=270128-8088
+URL:https://americandirtmedia.github.io/?event=270128-8088
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270129-05c4@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270130
+STATUS:CONFIRMED
+SUMMARY:8th World of Outlaws Sunshine Nationals — Night 2 — Volusia Speedway Park
+LOCATION:Volusia Speedway Park\, Barberville\, FL
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | WoO Late Models + Crate Racin' USA 604 & 602 | https://americandirtmedia.github.io/?event=270129-05c4
+URL:https://americandirtmedia.github.io/?event=270129-05c4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270130-8f11@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+STATUS:CONFIRMED
+SUMMARY:8th World of Outlaws Sunshine Nationals — Finale — Volusia Speedway Park
+LOCATION:Volusia Speedway Park\, Barberville\, FL
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | Sunshine Nationals Championship Night | https://americandirtmedia.github.io/?event=270130-8f11
+URL:https://americandirtmedia.github.io/?event=270130-8f11
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270205-ef7b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270206
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws Swamp Cabbage 100 — Night 1 — Hendry County Motorsports Park
+LOCATION:Hendry County Motorsports Park\, Clewiston\, FL
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | Florida Swing Night 1 | https://americandirtmedia.github.io/?event=270205-ef7b
+URL:https://americandirtmedia.github.io/?event=270205-ef7b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270206-be75@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+STATUS:CONFIRMED
+SUMMARY:World of Outlaws Swamp Cabbage 100 — Finale — Hendry County Motorsports Park
+LOCATION:Hendry County Motorsports Park\, Clewiston\, FL
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | Swamp Cabbage 100 Finale | https://americandirtmedia.github.io/?event=270206-be75
+URL:https://americandirtmedia.github.io/?event=270206-be75
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270212-8c15@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270213
+STATUS:CONFIRMED
+SUMMARY:WoO Late Models Gulf Coast Winter Nationals — Night 1 — Southern Raceway
+LOCATION:Southern Raceway\, Milton\, FL
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | Series Track Debut Weekend | https://americandirtmedia.github.io/?event=270212-8c15
+URL:https://americandirtmedia.github.io/?event=270212-8c15
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270213-2761@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+STATUS:CONFIRMED
+SUMMARY:WoO Late Models Gulf Coast Winter Nationals — Finale — Southern Raceway
+LOCATION:Southern Raceway\, Milton\, FL
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | Gulf Coast Winter Nationals Finale | https://americandirtmedia.github.io/?event=270213-2761
+URL:https://americandirtmedia.github.io/?event=270213-2761
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270218-ee68@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+STATUS:CONFIRMED
+SUMMARY:56th DIRTcar Nationals — WoO Late Models Night 1 — Volusia Speedway Park
+LOCATION:Volusia Speedway Park\, Barberville\, FL
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | Big Gator Championship Week | https://americandirtmedia.github.io/?event=270218-ee68
+URL:https://americandirtmedia.github.io/?event=270218-ee68
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270219-e08f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+STATUS:CONFIRMED
+SUMMARY:56th DIRTcar Nationals — WoO Late Models Night 2 — Volusia Speedway Park
+LOCATION:Volusia Speedway Park\, Barberville\, FL
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | DIRTcar Nationals Late Models | https://americandirtmedia.github.io/?event=270219-e08f
+URL:https://americandirtmedia.github.io/?event=270219-e08f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270220-75a2@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+STATUS:CONFIRMED
+SUMMARY:56th DIRTcar Nationals — WoO Late Models Big Gator Finale — Volusia Speedway Park
+LOCATION:Volusia Speedway Park\, Barberville\, FL
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | Late Model Big Gator Championship | https://americandirtmedia.github.io/?event=270220-75a2
+URL:https://americandirtmedia.github.io/?event=270220-75a2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270409-718a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+STATUS:CONFIRMED
+SUMMARY:Illini 100 — Night 1 — Farmer City Raceway
+LOCATION:Farmer City Raceway\, Farmer City\, IL
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | Historic Illini 100 opener | https://americandirtmedia.github.io/?event=270409-718a
+URL:https://americandirtmedia.github.io/?event=270409-718a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270410-0359@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+STATUS:CONFIRMED
+SUMMARY:Illini 100 — Finale — Farmer City Raceway
+LOCATION:Farmer City Raceway\, Farmer City\, IL
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | Illini 100 Championship Night | https://americandirtmedia.github.io/?event=270410-0359
+URL:https://americandirtmedia.github.io/?event=270410-0359
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270416-5974@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+STATUS:CONFIRMED
+SUMMARY:Bayou Classic — Night 1 — Boothill Speedway
+LOCATION:Boothill Speedway\, Greenwood\, LA
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | Louisiana 2-night showcase | https://americandirtmedia.github.io/?event=270416-5974
+URL:https://americandirtmedia.github.io/?event=270416-5974
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270417-7fac@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+STATUS:CONFIRMED
+SUMMARY:Bayou Classic — Finale — Boothill Speedway
+LOCATION:Boothill Speedway\, Greenwood\, LA
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | $40\,000-to-win Saturday | https://americandirtmedia.github.io/?event=270417-7fac
+URL:https://americandirtmedia.github.io/?event=270417-7fac
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270501-cbd7@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+STATUS:CONFIRMED
+SUMMARY:Billy Clanton Classic — Senoia Raceway
+LOCATION:Senoia Raceway\, Senoia\, GA
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | $20\,000-to-win • $81k purse | https://americandirtmedia.github.io/?event=270501-cbd7
+URL:https://americandirtmedia.github.io/?event=270501-cbd7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270514-a87f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+STATUS:CONFIRMED
+SUMMARY:Battle of the Eastern Door — Mohawk International Raceway
+LOCATION:Mohawk International Raceway\, Akwesasne\, NY
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | $20\,000-to-win • Series Debut | https://americandirtmedia.github.io/?event=270514-a87f
+URL:https://americandirtmedia.github.io/?event=270514-a87f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270515-9975@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+STATUS:CONFIRMED
+SUMMARY:WoO Late Models at Can-Am — Can-Am Speedway
+LOCATION:Can-Am Speedway\, LaFargeville\, NY
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | $20\,000-to-win • Series Debut | https://americandirtmedia.github.io/?event=270515-9975
+URL:https://americandirtmedia.github.io/?event=270515-9975
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270516-e843@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+STATUS:CONFIRMED
+SUMMARY:WoO Late Models at Weedsport — Weedsport Speedway
+LOCATION:Weedsport Speedway\, Weedsport\, NY
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | $20\,000-to-win • First visit since 2016 | https://americandirtmedia.github.io/?event=270516-e843
+URL:https://americandirtmedia.github.io/?event=270516-e843
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270518-8760@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270519
+STATUS:CONFIRMED
+SUMMARY:WoO Late Models at Stateline — Stateline Speedway
+LOCATION:Stateline Speedway\, Busti\, NY
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | $20\,000-to-win Tuesday | https://americandirtmedia.github.io/?event=270518-8760
+URL:https://americandirtmedia.github.io/?event=270518-8760
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270520-9ff2@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+STATUS:CONFIRMED
+SUMMARY:WoO Late Models at Bedford — Bedford Speedway
+LOCATION:Bedford Speedway\, Bedford\, PA
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | $20\,000-to-win Thursday | https://americandirtmedia.github.io/?event=270520-9ff2
+URL:https://americandirtmedia.github.io/?event=270520-9ff2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270521-c2f7@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+STATUS:CONFIRMED
+SUMMARY:WoO Late Models at Marion Center — Marion Center Raceway
+LOCATION:Marion Center Raceway\, Marion Center\, PA
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | $20\,000-to-win Friday | https://americandirtmedia.github.io/?event=270521-c2f7
+URL:https://americandirtmedia.github.io/?event=270521-c2f7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270522-160c@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+STATUS:CONFIRMED
+SUMMARY:WoO Late Models at PPMS — Pittsburgh's PA Motor Speedway
+LOCATION:Pittsburgh's PA Motor Speedway\, Imperial\, PA
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | $20\,000-to-win • First visit since 2007 | https://americandirtmedia.github.io/?event=270522-160c
+URL:https://americandirtmedia.github.io/?event=270522-160c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270523-7a28@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+STATUS:CONFIRMED
+SUMMARY:WoO Late Models at West Virginia Motor Speedway — West Virginia Motor Speedway
+LOCATION:West Virginia Motor Speedway\, Mineral Wells\, WV
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | $20\,000-to-win • 8-race swing finale | https://americandirtmedia.github.io/?event=270523-7a28
+URL:https://americandirtmedia.github.io/?event=270523-7a28
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270604-7ba2@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+STATUS:CONFIRMED
+SUMMARY:WoO Late Models at Mansfield — Night 1 — Mansfield Speedway
+LOCATION:Mansfield Speedway\, Mansfield\, OH
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | Ohio doubleheader Night 1 | https://americandirtmedia.github.io/?event=270604-7ba2
+URL:https://americandirtmedia.github.io/?event=270604-7ba2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270605-08cc@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+STATUS:CONFIRMED
+SUMMARY:WoO Late Models at Mansfield — Night 2 — Mansfield Speedway
+LOCATION:Mansfield Speedway\, Mansfield\, OH
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | Ohio doubleheader Finale | https://americandirtmedia.github.io/?event=270605-08cc
+URL:https://americandirtmedia.github.io/?event=270605-08cc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270703-920f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+STATUS:CONFIRMED
+SUMMARY:Magic City Showdown — Night 1 — Nodak Speedway
+LOCATION:Nodak Speedway\, Minot\, ND
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | 4th of July North Dakota doubleheader | https://americandirtmedia.github.io/?event=270703-920f
+URL:https://americandirtmedia.github.io/?event=270703-920f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270704-a73f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+STATUS:CONFIRMED
+SUMMARY:Magic City Showdown — Night 2 — Nodak Speedway
+LOCATION:Nodak Speedway\, Minot\, ND
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | Magic City Showdown Finale | https://americandirtmedia.github.io/?event=270704-a73f
+URL:https://americandirtmedia.github.io/?event=270704-a73f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270707-2961@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+STATUS:CONFIRMED
+SUMMARY:WoO Late Models at North Central — North Central Speedway
+LOCATION:North Central Speedway\, Brainerd\, MN
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | First WoO Late Model visit since 2012 | https://americandirtmedia.github.io/?event=270707-2961
+URL:https://americandirtmedia.github.io/?event=270707-2961
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270709-3245@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+STATUS:CONFIRMED
+SUMMARY:WoO Late Models at Mississippi Thunder — Night 1 — Mississippi Thunder Speedway
+LOCATION:Mississippi Thunder Speedway\, Fountain City\, WI
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | Wisconsin 2-night stand | https://americandirtmedia.github.io/?event=270709-3245
+URL:https://americandirtmedia.github.io/?event=270709-3245
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270710-fe00@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+STATUS:CONFIRMED
+SUMMARY:WoO Late Models at Mississippi Thunder — Night 2 — Mississippi Thunder Speedway
+LOCATION:Mississippi Thunder Speedway\, Fountain City\, WI
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | Mississippi Thunder Finale | https://americandirtmedia.github.io/?event=270710-fe00
+URL:https://americandirtmedia.github.io/?event=270710-fe00
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270730-0dfb@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+STATUS:CONFIRMED
+SUMMARY:37th Annual Prairie Dirt Classic — Prelim Night — Fairbury Speedway
+LOCATION:Fairbury Speedway\, Fairbury\, IL
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | FALS Prairie Dirt Classic Showdown Features | https://americandirtmedia.github.io/?event=270730-0dfb
+URL:https://americandirtmedia.github.io/?event=270730-0dfb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270731-8d79@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+STATUS:CONFIRMED
+SUMMARY:37th Annual Prairie Dirt Classic — Finale — Fairbury Speedway
+LOCATION:Fairbury Speedway\, Fairbury\, IL
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | $50\,000-to-win Crown Jewel | https://americandirtmedia.github.io/?event=270731-8d79
+URL:https://americandirtmedia.github.io/?event=270731-8d79
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270805-f469@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+STATUS:CONFIRMED
+SUMMARY:40th Annual USA Nationals — Night 1 — Cedar Lake Speedway
+LOCATION:Cedar Lake Speedway\, New Richmond\, WI
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | $40\,000-to-win Thursday Opener | https://americandirtmedia.github.io/?event=270805-f469
+URL:https://americandirtmedia.github.io/?event=270805-f469
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270806-aea2@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270807
+STATUS:CONFIRMED
+SUMMARY:40th Annual USA Nationals — Night 2 — Cedar Lake Speedway
+LOCATION:Cedar Lake Speedway\, New Richmond\, WI
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | USA Nationals Qualifying & Heats | https://americandirtmedia.github.io/?event=270806-aea2
+URL:https://americandirtmedia.github.io/?event=270806-aea2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270807-82d8@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+STATUS:CONFIRMED
+SUMMARY:40th Annual USA Nationals — Finale — Cedar Lake Speedway
+LOCATION:Cedar Lake Speedway\, New Richmond\, WI
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | 100-Lap Crown Jewel Championship | https://americandirtmedia.github.io/?event=270807-82d8
+URL:https://americandirtmedia.github.io/?event=270807-82d8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270827-dcc7@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+STATUS:CONFIRMED
+SUMMARY:WoO Late Models at Belle-Clair — Night 1 — Belle-Clair Fairgrounds
+LOCATION:Belle-Clair Fairgrounds\, Belleville\, IL
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | First WoO Late Model visit since 2013 | https://americandirtmedia.github.io/?event=270827-dcc7
+URL:https://americandirtmedia.github.io/?event=270827-dcc7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270828-0a5d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+STATUS:CONFIRMED
+SUMMARY:WoO Late Models at Belle-Clair — Night 2 — Belle-Clair Fairgrounds
+LOCATION:Belle-Clair Fairgrounds\, Belleville\, IL
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | Belleville Saturday Finale | https://americandirtmedia.github.io/?event=270828-0a5d
+URL:https://americandirtmedia.github.io/?event=270828-0a5d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270902-b004@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+STATUS:CONFIRMED
+SUMMARY:48th Annual Gopher 50 — Night 1 — Deer Creek Speedway
+LOCATION:Deer Creek Speedway\, Spring Valley\, MN
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | Labor Day Weekend Opener | https://americandirtmedia.github.io/?event=270902-b004
+URL:https://americandirtmedia.github.io/?event=270902-b004
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270903-4263@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+STATUS:CONFIRMED
+SUMMARY:48th Annual Gopher 50 — Night 2 — Deer Creek Speedway
+LOCATION:Deer Creek Speedway\, Spring Valley\, MN
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | Gopher 50 Prelim Night 2 | https://americandirtmedia.github.io/?event=270903-4263
+URL:https://americandirtmedia.github.io/?event=270903-4263
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270904-f00e@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+STATUS:CONFIRMED
+SUMMARY:48th Annual Gopher 50 — Finale — Deer Creek Speedway
+LOCATION:Deer Creek Speedway\, Spring Valley\, MN
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | $40\,000-to-win Crown Jewel | https://americandirtmedia.github.io/?event=270904-f00e
+URL:https://americandirtmedia.github.io/?event=270904-f00e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270924-0c40@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+STATUS:CONFIRMED
+SUMMARY:King of the Arch — Night 1 — I-55 Raceway Park
+LOCATION:I-55 Raceway Park\, Pevely\, MO
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | w/ Xtreme Outlaw Midgets | https://americandirtmedia.github.io/?event=270924-0c40
+URL:https://americandirtmedia.github.io/?event=270924-0c40
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270925-18b2@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+STATUS:CONFIRMED
+SUMMARY:King of the Arch — Night 2 — I-55 Raceway Park
+LOCATION:I-55 Raceway Park\, Pevely\, MO
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | w/ Xtreme Outlaw Midgets | https://americandirtmedia.github.io/?event=270925-18b2
+URL:https://americandirtmedia.github.io/?event=270925-18b2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270926-312f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+STATUS:CONFIRMED
+SUMMARY:WoO Late Models at Jacksonville — Jacksonville Speedway
+LOCATION:Jacksonville Speedway\, Jacksonville\, IL
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | First visit since 2022 • bullring finale | https://americandirtmedia.github.io/?event=270926-312f
+URL:https://americandirtmedia.github.io/?event=270926-312f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271103-7719@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+STATUS:CONFIRMED
+SUMMARY:20th World of Outlaws World Finals — Late Model Qual — The Dirt Track at Charlotte
+LOCATION:The Dirt Track at Charlotte\, Concord\, NC
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | World Finals Qualifying Night | https://americandirtmedia.github.io/?event=271103-7719
+URL:https://americandirtmedia.github.io/?event=271103-7719
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271104-4df2@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+STATUS:CONFIRMED
+SUMMARY:20th World of Outlaws World Finals — Late Models Night 2 — The Dirt Track at Charlotte
+LOCATION:The Dirt Track at Charlotte\, Concord\, NC
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | World Finals Feature #1 | https://americandirtmedia.github.io/?event=271104-4df2
+URL:https://americandirtmedia.github.io/?event=271104-4df2
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271105-27a0@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+STATUS:CONFIRMED
+SUMMARY:20th World of Outlaws World Finals — Late Models Night 3 — The Dirt Track at Charlotte
+LOCATION:The Dirt Track at Charlotte\, Concord\, NC
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | World Finals Feature #2 | https://americandirtmedia.github.io/?event=271105-27a0
+URL:https://americandirtmedia.github.io/?event=271105-27a0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271106-138e@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+STATUS:CONFIRMED
+SUMMARY:20th World of Outlaws World Finals — Late Models Finale — The Dirt Track at Charlotte
+LOCATION:The Dirt Track at Charlotte\, Concord\, NC
+DESCRIPTION:World of Outlaws Late Models (Late Models) | Watch: DIRTVision | WoO Late Model Championship Finale | https://americandirtmedia.github.io/?event=271106-138e
+URL:https://americandirtmedia.github.io/?event=271106-138e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

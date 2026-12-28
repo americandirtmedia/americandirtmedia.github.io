@@ -1,0 +1,1018 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//American Dirt//2027 Race Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Lucas Oil Late Models 2027
+X-WR-CALDESC:Lucas Oil Late Model Dirt Series
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ad-270225-b5ef@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270226
+STATUS:CONFIRMED
+SUMMARY:Wieland Winter Nationals — Night 1 — All-Tech Raceway
+LOCATION:All-Tech Raceway\, Lake City\, FL
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $10\,000-to-win • $49k purse | https://americandirtmedia.github.io/?event=270225-b5ef
+URL:https://americandirtmedia.github.io/?event=270225-b5ef
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270226-5d50@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+STATUS:CONFIRMED
+SUMMARY:Wieland Winter Nationals — Night 2 — All-Tech Raceway
+LOCATION:All-Tech Raceway\, Lake City\, FL
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $12\,000-to-win • $53k purse | https://americandirtmedia.github.io/?event=270226-5d50
+URL:https://americandirtmedia.github.io/?event=270226-5d50
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270227-c323@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+STATUS:CONFIRMED
+SUMMARY:Wieland Winter Nationals — Night 3 — All-Tech Raceway
+LOCATION:All-Tech Raceway\, Lake City\, FL
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $15\,000-to-win • $63k purse | https://americandirtmedia.github.io/?event=270227-c323
+URL:https://americandirtmedia.github.io/?event=270227-c323
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270302-3c96@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270303
+STATUS:CONFIRMED
+SUMMARY:Wieland Winter Nationals at Ocala — Night 1 — Ocala Speedway
+LOCATION:Ocala Speedway\, Ocala\, FL
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $7\,000-to-win • Non-Points Opener | https://americandirtmedia.github.io/?event=270302-3c96
+URL:https://americandirtmedia.github.io/?event=270302-3c96
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270303-029f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+STATUS:CONFIRMED
+SUMMARY:Wieland Winter Nationals at Ocala — Night 2 — Ocala Speedway
+LOCATION:Ocala Speedway\, Ocala\, FL
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $7\,000-to-win • Non-Points | https://americandirtmedia.github.io/?event=270303-029f
+URL:https://americandirtmedia.github.io/?event=270303-029f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270304-e03d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+STATUS:CONFIRMED
+SUMMARY:Wieland Winter Nationals at Ocala — Night 3 — Ocala Speedway
+LOCATION:Ocala Speedway\, Ocala\, FL
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $10\,000-to-win • $49k purse | https://americandirtmedia.github.io/?event=270304-e03d
+URL:https://americandirtmedia.github.io/?event=270304-e03d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270305-d39a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270306
+STATUS:CONFIRMED
+SUMMARY:Wieland Winter Nationals at Ocala — Night 4 — Ocala Speedway
+LOCATION:Ocala Speedway\, Ocala\, FL
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $12\,000-to-win • $53k purse | https://americandirtmedia.github.io/?event=270305-d39a
+URL:https://americandirtmedia.github.io/?event=270305-d39a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270306-ae15@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+STATUS:CONFIRMED
+SUMMARY:Wieland Winter Nationals at Ocala — Finale — Ocala Speedway
+LOCATION:Ocala Speedway\, Ocala\, FL
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $25\,000-to-win • $83k purse | https://americandirtmedia.github.io/?event=270306-ae15
+URL:https://americandirtmedia.github.io/?event=270306-ae15
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270310-c3a5@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+STATUS:CONFIRMED
+SUMMARY:Super Bowl of Racing — Night 1 — Golden Isles Speedway
+LOCATION:Golden Isles Speedway\, Brunswick\, GA
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $7\,000-to-win • Non-Points | https://americandirtmedia.github.io/?event=270310-c3a5
+URL:https://americandirtmedia.github.io/?event=270310-c3a5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270311-b57c@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+STATUS:CONFIRMED
+SUMMARY:Super Bowl of Racing — Night 2 — Golden Isles Speedway
+LOCATION:Golden Isles Speedway\, Brunswick\, GA
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $10\,000-to-win • $49k purse | https://americandirtmedia.github.io/?event=270311-b57c
+URL:https://americandirtmedia.github.io/?event=270311-b57c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270312-244a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270312
+DTEND;VALUE=DATE:20270313
+STATUS:CONFIRMED
+SUMMARY:Super Bowl of Racing — Night 3 — Golden Isles Speedway
+LOCATION:Golden Isles Speedway\, Brunswick\, GA
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $12\,000-to-win • $53k purse | https://americandirtmedia.github.io/?event=270312-244a
+URL:https://americandirtmedia.github.io/?event=270312-244a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270313-e82c@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+STATUS:CONFIRMED
+SUMMARY:Super Bowl of Racing — Finale — Golden Isles Speedway
+LOCATION:Golden Isles Speedway\, Brunswick\, GA
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $25\,000-to-win • $83k purse | https://americandirtmedia.github.io/?event=270313-e82c
+URL:https://americandirtmedia.github.io/?event=270313-e82c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270402-d53f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+STATUS:CONFIRMED
+SUMMARY:Queen City Clash — Night 1 — Whynot Motorsports Park
+LOCATION:Whynot Motorsports Park\, Meridian\, MS
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | Mississippi 2-night opener | https://americandirtmedia.github.io/?event=270402-d53f
+URL:https://americandirtmedia.github.io/?event=270402-d53f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270403-c1d8@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+STATUS:CONFIRMED
+SUMMARY:Queen City Clash — Night 2 — Whynot Motorsports Park
+LOCATION:Whynot Motorsports Park\, Meridian\, MS
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | Queen City Clash Finale | https://americandirtmedia.github.io/?event=270403-c1d8
+URL:https://americandirtmedia.github.io/?event=270403-c1d8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270416-cebf@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+STATUS:CONFIRMED
+SUMMARY:The Melvin L. Joseph Memorial — Georgetown Speedway
+LOCATION:Georgetown Speedway\, Georgetown\, DE
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | Mid-Atlantic Late Model classic | https://americandirtmedia.github.io/?event=270416-cebf
+URL:https://americandirtmedia.github.io/?event=270416-cebf
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270417-f4ae@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+STATUS:CONFIRMED
+SUMMARY:Superior Homes York County Nationals — BAPS Motor Speedway
+LOCATION:BAPS Motor Speedway\, York Haven\, PA
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | Pennsylvania Late Model showcase | https://americandirtmedia.github.io/?event=270417-f4ae
+URL:https://americandirtmedia.github.io/?event=270417-f4ae
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270418-1f4d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+STATUS:CONFIRMED
+SUMMARY:Sand Hill Clash — Selinsgrove Speedway
+LOCATION:Selinsgrove Speedway\, Selinsgrove\, PA
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | Half-mile Sunday finale | https://americandirtmedia.github.io/?event=270418-1f4d
+URL:https://americandirtmedia.github.io/?event=270418-1f4d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270423-8979@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270424
+STATUS:CONFIRMED
+SUMMARY:Crossroads Clash — Belle-Clair Fairgrounds
+LOCATION:Belle-Clair Fairgrounds\, Belleville\, IL
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | First St. Louis area visit in 5 years | https://americandirtmedia.github.io/?event=270423-8979
+URL:https://americandirtmedia.github.io/?event=270423-8979
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270424-33fc@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+STATUS:CONFIRMED
+SUMMARY:Mid-America Classic — Belle-Clair Fairgrounds
+LOCATION:Belle-Clair Fairgrounds\, Belleville\, IL
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | Belle-Clair Saturday Finale | https://americandirtmedia.github.io/?event=270424-33fc
+URL:https://americandirtmedia.github.io/?event=270424-33fc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270430-15f6@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270501
+STATUS:CONFIRMED
+SUMMARY:Bullring Brawl — Kokomo Speedway
+LOCATION:Kokomo Speedway\, Kokomo\, IN
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | Indiana bullring Friday night | https://americandirtmedia.github.io/?event=270430-15f6
+URL:https://americandirtmedia.github.io/?event=270430-15f6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270501-0e19@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+STATUS:CONFIRMED
+SUMMARY:41st Annual Ralph Latham Memorial — Florence Speedway
+LOCATION:Florence Speedway\, Union\, KY
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | Historic Kentucky Late Model classic | https://americandirtmedia.github.io/?event=270501-0e19
+URL:https://americandirtmedia.github.io/?event=270501-0e19
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270507-5068@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+STATUS:CONFIRMED
+SUMMARY:Farmer City 74 — Farmer City Raceway
+LOCATION:Farmer City Raceway\, Farmer City\, IL
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | 74-lap Illinois bullring showdown | https://americandirtmedia.github.io/?event=270507-5068
+URL:https://americandirtmedia.github.io/?event=270507-5068
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270508-7382@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+STATUS:CONFIRMED
+SUMMARY:FALS Spring Shootout — Fairbury Speedway
+LOCATION:Fairbury Speedway\, Fairbury\, IL
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | Saturday night at FALS | https://americandirtmedia.github.io/?event=270508-7382
+URL:https://americandirtmedia.github.io/?event=270508-7382
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270513-08a7@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+STATUS:CONFIRMED
+SUMMARY:Malvern Bank High Bank Heist — Night 1 — Eagle Raceway
+LOCATION:Eagle Raceway\, Eagle\, NE
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | 3-night Nebraska showcase | https://americandirtmedia.github.io/?event=270513-08a7
+URL:https://americandirtmedia.github.io/?event=270513-08a7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270514-d44d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270515
+STATUS:CONFIRMED
+SUMMARY:Malvern Bank High Bank Heist — Night 2 — Eagle Raceway
+LOCATION:Eagle Raceway\, Eagle\, NE
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | High Bank Heist Night 2 | https://americandirtmedia.github.io/?event=270514-d44d
+URL:https://americandirtmedia.github.io/?event=270514-d44d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270515-cde0@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+STATUS:CONFIRMED
+SUMMARY:Malvern Bank High Bank Heist — Finale — Eagle Raceway
+LOCATION:Eagle Raceway\, Eagle\, NE
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | High Bank Heist Championship Night | https://americandirtmedia.github.io/?event=270515-cde0
+URL:https://americandirtmedia.github.io/?event=270515-cde0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270520-3619@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+STATUS:CONFIRMED
+SUMMARY:River's Edge 40 — Lakeside Speedway
+LOCATION:Lakeside Speedway\, Kansas City\, KS
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $12\,000-to-win • $53k purse | https://americandirtmedia.github.io/?event=270520-3619
+URL:https://americandirtmedia.github.io/?event=270520-3619
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270521-aa25@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270521
+DTEND;VALUE=DATE:20270522
+STATUS:CONFIRMED
+SUMMARY:Terry Deatherage Memorial — 81 Speedway
+LOCATION:81 Speedway\, Park City\, KS
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $15\,000-to-win • $64k purse | https://americandirtmedia.github.io/?event=270521-aa25
+URL:https://americandirtmedia.github.io/?event=270521-aa25
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270522-833c@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+STATUS:CONFIRMED
+SUMMARY:Havoc on the Highbanks — Salina Highbanks Speedway
+LOCATION:Salina Highbanks Speedway\, Salina\, OK
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $25\,000-to-win • $83k purse | https://americandirtmedia.github.io/?event=270522-833c
+URL:https://americandirtmedia.github.io/?event=270522-833c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270527-172d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270528
+STATUS:CONFIRMED
+SUMMARY:14th Annual Cowboy Classic — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | Show-Me 100 Week Night 1 | https://americandirtmedia.github.io/?event=270527-172d
+URL:https://americandirtmedia.github.io/?event=270527-172d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270528-526b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270528
+DTEND;VALUE=DATE:20270529
+STATUS:CONFIRMED
+SUMMARY:The Tribute to Don and Billie Gibson — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | Show-Me 100 Week Night 2 | https://americandirtmedia.github.io/?event=270528-526b
+URL:https://americandirtmedia.github.io/?event=270528-526b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270529-6449@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+STATUS:CONFIRMED
+SUMMARY:35th Annual Show-Me 100 — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | 100-Lap Memorial Day Crown Jewel | https://americandirtmedia.github.io/?event=270529-6449
+URL:https://americandirtmedia.github.io/?event=270529-6449
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270618-5ec5@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+STATUS:CONFIRMED
+SUMMARY:Mountain Moonshine Classic — Night 1 — Smoky Mountain Speedway
+LOCATION:Smoky Mountain Speedway\, Maryville\, TN
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $10\,000-to-win • $49k purse | https://americandirtmedia.github.io/?event=270618-5ec5
+URL:https://americandirtmedia.github.io/?event=270618-5ec5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270619-73c3@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+STATUS:CONFIRMED
+SUMMARY:Mountain Moonshine Classic — Finale — Smoky Mountain Speedway
+LOCATION:Smoky Mountain Speedway\, Maryville\, TN
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $30\,000-to-win • $100k purse | https://americandirtmedia.github.io/?event=270619-73c3
+URL:https://americandirtmedia.github.io/?event=270619-73c3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270625-7615@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+STATUS:CONFIRMED
+SUMMARY:21st Annual Firecracker 100 — Prelim Night — Lernerville Speedway
+LOCATION:Lernerville Speedway\, Sarver\, PA
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | Twin $5\,000-to-win prelims | https://americandirtmedia.github.io/?event=270625-7615
+URL:https://americandirtmedia.github.io/?event=270625-7615
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270626-e3c7@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+STATUS:CONFIRMED
+SUMMARY:21st Annual Firecracker 100 — Finale — Lernerville Speedway
+LOCATION:Lernerville Speedway\, Sarver\, PA
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | 100-Lap Firecracker Finale | https://americandirtmedia.github.io/?event=270626-e3c7
+URL:https://americandirtmedia.github.io/?event=270626-e3c7
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270702-1967@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270702
+DTEND;VALUE=DATE:20270703
+STATUS:CONFIRMED
+SUMMARY:Freedom 251 (Lucas Oil Late Models) — Mansfield Speedway
+LOCATION:Mansfield Speedway\, Mansfield\, OH
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $25\,000-to-win • w/ High Limit 410s | https://americandirtmedia.github.io/?event=270702-1967
+URL:https://americandirtmedia.github.io/?event=270702-1967
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270703-b9ff@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+STATUS:CONFIRMED
+SUMMARY:Freedom 50 — Muskingum County Speedway
+LOCATION:Muskingum County Speedway\, Zanesville\, OH
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $25\,000-to-win • $83k purse | https://americandirtmedia.github.io/?event=270703-b9ff
+URL:https://americandirtmedia.github.io/?event=270703-b9ff
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270708-c5bd@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+STATUS:CONFIRMED
+SUMMARY:34 Throwdown — 34 Raceway
+LOCATION:34 Raceway\, West Burlington\, IA
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $15\,000-to-win • $64k purse | https://americandirtmedia.github.io/?event=270708-c5bd
+URL:https://americandirtmedia.github.io/?event=270708-c5bd
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270709-90f8@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270710
+STATUS:CONFIRMED
+SUMMARY:Salute to Forrest — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $15\,000-to-win • $64k purse | https://americandirtmedia.github.io/?event=270709-90f8
+URL:https://americandirtmedia.github.io/?event=270709-90f8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270710-cf4a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+STATUS:CONFIRMED
+SUMMARY:21st Annual CMH Diamond Nationals — Lucas Oil Speedway
+LOCATION:Lucas Oil Speedway\, Wheatland\, MO
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $25\,000-to-win • $83k purse | https://americandirtmedia.github.io/?event=270710-cf4a
+URL:https://americandirtmedia.github.io/?event=270710-cf4a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270715-7d27@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270716
+STATUS:CONFIRMED
+SUMMARY:Minnesota Mayhem — Deer Creek Speedway
+LOCATION:Deer Creek Speedway\, Spring Valley\, MN
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $12\,000-to-win • $53k purse | https://americandirtmedia.github.io/?event=270715-7d27
+URL:https://americandirtmedia.github.io/?event=270715-7d27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270716-faf1@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270716
+DTEND;VALUE=DATE:20270717
+STATUS:CONFIRMED
+SUMMARY:North Star Nationals — Night 1 — I-94 emr Speedway
+LOCATION:I-94 emr Speedway\, Fergus Falls\, MN
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $25\,000-to-win • $132k purse | https://americandirtmedia.github.io/?event=270716-faf1
+URL:https://americandirtmedia.github.io/?event=270716-faf1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270717-5d53@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+STATUS:CONFIRMED
+SUMMARY:North Star Nationals — Night 2 — North Central Speedway
+LOCATION:North Central Speedway\, Brainerd\, MN
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $25\,000-to-win • $132k purse | https://americandirtmedia.github.io/?event=270717-5d53
+URL:https://americandirtmedia.github.io/?event=270717-5d53
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270718-7973@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+STATUS:CONFIRMED
+SUMMARY:North Star Nationals — Night 3 — Granite City Motor Park
+LOCATION:Granite City Motor Park\, Sauk Rapids\, MN
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $25\,000-to-win • $132k purse | https://americandirtmedia.github.io/?event=270718-7973
+URL:https://americandirtmedia.github.io/?event=270718-7973
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270723-134a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270724
+STATUS:CONFIRMED
+SUMMARY:17th Annual Silver Dollar Nationals — Prelim — Shelby County Speedway
+LOCATION:Shelby County Speedway\, Harlan\, IA
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | Twin $5\,000-to-win prelims | https://americandirtmedia.github.io/?event=270723-134a
+URL:https://americandirtmedia.github.io/?event=270723-134a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270724-5e93@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+STATUS:CONFIRMED
+SUMMARY:17th Annual Silver Dollar Nationals — Finale — Shelby County Speedway
+LOCATION:Shelby County Speedway\, Harlan\, IA
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $53\,000-to-win • $222k purse | https://americandirtmedia.github.io/?event=270724-5e93
+URL:https://americandirtmedia.github.io/?event=270724-5e93
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270812-3e8b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+STATUS:CONFIRMED
+SUMMARY:45th Annual Sunoco North/South 100 — Night 1 — Florence Speedway
+LOCATION:Florence Speedway\, Union\, KY
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | Twin $6\,000-to-win prelims | https://americandirtmedia.github.io/?event=270812-3e8b
+URL:https://americandirtmedia.github.io/?event=270812-3e8b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270813-15e8@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+STATUS:CONFIRMED
+SUMMARY:45th Annual Sunoco North/South 100 — Night 2 — Florence Speedway
+LOCATION:Florence Speedway\, Union\, KY
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | Twin $6\,000-to-win prelims | https://americandirtmedia.github.io/?event=270813-15e8
+URL:https://americandirtmedia.github.io/?event=270813-15e8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270814-ad5d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+STATUS:CONFIRMED
+SUMMARY:45th Annual Sunoco North/South 100 — Finale — Florence Speedway
+LOCATION:Florence Speedway\, Union\, KY
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $75\,000-to-win • $213k purse | https://americandirtmedia.github.io/?event=270814-ad5d
+URL:https://americandirtmedia.github.io/?event=270814-ad5d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270827-7396@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+STATUS:CONFIRMED
+SUMMARY:The Rumble by the River — Night 1 — Port Royal Speedway
+LOCATION:Port Royal Speedway\, Port Royal\, PA
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $10\,000-to-win • $49k purse | https://americandirtmedia.github.io/?event=270827-7396
+URL:https://americandirtmedia.github.io/?event=270827-7396
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270828-157c@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+STATUS:CONFIRMED
+SUMMARY:The Rumble by the River — Finale — Port Royal Speedway
+LOCATION:Port Royal Speedway\, Port Royal\, PA
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $50\,000-to-win • $150k purse | https://americandirtmedia.github.io/?event=270828-157c
+URL:https://americandirtmedia.github.io/?event=270828-157c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270916-f2ef@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+STATUS:CONFIRMED
+SUMMARY:22nd Lucas Oil Late Model Knoxville Nationals — Night 1 — Knoxville Raceway
+LOCATION:Knoxville Raceway\, Knoxville\, IA
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $10\,000-to-win • $49k purse | https://americandirtmedia.github.io/?event=270916-f2ef
+URL:https://americandirtmedia.github.io/?event=270916-f2ef
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270917-1f3a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+STATUS:CONFIRMED
+SUMMARY:22nd Lucas Oil Late Model Knoxville Nationals — Night 2 — Knoxville Raceway
+LOCATION:Knoxville Raceway\, Knoxville\, IA
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | Nationals Qualifying Night 2 | https://americandirtmedia.github.io/?event=270917-1f3a
+URL:https://americandirtmedia.github.io/?event=270917-1f3a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270918-e685@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+STATUS:CONFIRMED
+SUMMARY:22nd Lucas Oil Late Model Knoxville Nationals — Finale — Knoxville Raceway
+LOCATION:Knoxville Raceway\, Knoxville\, IA
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | 100-Lap Championship Finale | https://americandirtmedia.github.io/?event=270918-e685
+URL:https://americandirtmedia.github.io/?event=270918-e685
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270924-ba11@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270925
+STATUS:CONFIRMED
+SUMMARY:6th Annual CJ Rayburn Memorial — Brownstown Speedway
+LOCATION:Brownstown Speedway\, Brownstown\, IN
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $10\,000-to-win • $49k purse | https://americandirtmedia.github.io/?event=270924-ba11
+URL:https://americandirtmedia.github.io/?event=270924-ba11
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270925-cfb5@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+STATUS:CONFIRMED
+SUMMARY:48th Annual Jackson 100 — Brownstown Speedway
+LOCATION:Brownstown Speedway\, Brownstown\, IN
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $50\,000-to-win • $150k purse | https://americandirtmedia.github.io/?event=270925-cfb5
+URL:https://americandirtmedia.github.io/?event=270925-cfb5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271001-d434@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+STATUS:CONFIRMED
+SUMMARY:39th Annual Pittsburgher — Night 1 — Pittsburgh's PA Motor Speedway
+LOCATION:Pittsburgh's PA Motor Speedway\, Imperial\, PA
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $10\,000-to-win • $49k purse | https://americandirtmedia.github.io/?event=271001-d434
+URL:https://americandirtmedia.github.io/?event=271001-d434
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271002-82d1@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+STATUS:CONFIRMED
+SUMMARY:39th Annual Pittsburgher — Finale — Pittsburgh's PA Motor Speedway
+LOCATION:Pittsburgh's PA Motor Speedway\, Imperial\, PA
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $50\,000-to-win • $150k purse | https://americandirtmedia.github.io/?event=271002-82d1
+URL:https://americandirtmedia.github.io/?event=271002-82d1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271008-7f73@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+STATUS:CONFIRMED
+SUMMARY:The Clash on the Wabash — Night 1 — Eldora Speedway
+LOCATION:Eldora Speedway\, Rossburg\, OH
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $10\,000-to-win • $49k purse | https://americandirtmedia.github.io/?event=271008-7f73
+URL:https://americandirtmedia.github.io/?event=271008-7f73
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271009-9d6e@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+STATUS:CONFIRMED
+SUMMARY:The Clash on the Wabash — Finale — Eldora Speedway
+LOCATION:Eldora Speedway\, Rossburg\, OH
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | $50\,000-to-win • $150k purse | https://americandirtmedia.github.io/?event=271009-9d6e
+URL:https://americandirtmedia.github.io/?event=271009-9d6e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271015-fb0c@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+STATUS:CONFIRMED
+SUMMARY:Lucas Oil Championship Finale — Night 1 — West Virginia Motor Speedway
+LOCATION:West Virginia Motor Speedway\, Mineral Wells\, WV
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | Season Finale Prelim Night | https://americandirtmedia.github.io/?event=271015-fb0c
+URL:https://americandirtmedia.github.io/?event=271015-fb0c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271016-2e7b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+STATUS:CONFIRMED
+SUMMARY:Lucas Oil Championship Finale — Championship Night — West Virginia Motor Speedway
+LOCATION:West Virginia Motor Speedway\, Mineral Wells\, WV
+DESCRIPTION:Lucas Oil Late Model Dirt Series (Late Models) | Watch: FloRacing | 2027 Lucas Oil Championship Finale | https://americandirtmedia.github.io/?event=271016-2e7b
+URL:https://americandirtmedia.github.io/?event=271016-2e7b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

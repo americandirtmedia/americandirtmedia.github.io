@@ -1,0 +1,186 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//American Dirt//2027 Race Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AMA Pro Motocross 2027
+X-WR-CALDESC:11-Round Outdoor Pro Motocross
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ad-270529-1adc@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+STATUS:CONFIRMED
+SUMMARY:Pro Motocross Rd 1 — Fox Raceway National — Fox Raceway (Pala)
+LOCATION:Fox Raceway (Pala)\, Pala\, CA
+DESCRIPTION:AMA Pro Motocross (Motocross) | Watch: NBC / Peacock | Pro Motocross Opener • 450MX / 250MX | https://americandirtmedia.github.io/?event=270529-1adc
+URL:https://americandirtmedia.github.io/?event=270529-1adc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270605-9d39@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+STATUS:CONFIRMED
+SUMMARY:Pro Motocross Rd 2 — Hangtown Classic — Prairie City SVRA (Hangtown)
+LOCATION:Prairie City SVRA (Hangtown)\, Rancho Cordova\, CA
+DESCRIPTION:AMA Pro Motocross (Motocross) | Watch: Peacock | 450MX / 250MX Outdoor National | https://americandirtmedia.github.io/?event=270605-9d39
+URL:https://americandirtmedia.github.io/?event=270605-9d39
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270612-6ed5@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+STATUS:CONFIRMED
+SUMMARY:Pro Motocross Rd 3 — Thunder Valley National — Thunder Valley Motocross Park
+LOCATION:Thunder Valley Motocross Park\, Lakewood\, CO
+DESCRIPTION:AMA Pro Motocross (Motocross) | Watch: Peacock | High-Altitude • 450MX / 250MX | https://americandirtmedia.github.io/?event=270612-6ed5
+URL:https://americandirtmedia.github.io/?event=270612-6ed5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270619-6245@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+STATUS:CONFIRMED
+SUMMARY:Pro Motocross Rd 4 — High Point National — High Point Raceway
+LOCATION:High Point Raceway\, Mt. Morris\, PA
+DESCRIPTION:AMA Pro Motocross (Motocross) | Watch: Peacock | 450MX / 250MX • Father's Day Weekend | https://americandirtmedia.github.io/?event=270619-6245
+URL:https://americandirtmedia.github.io/?event=270619-6245
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270703-d982@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+STATUS:CONFIRMED
+SUMMARY:Pro Motocross Rd 5 — RedBud National — RedBud MX
+LOCATION:RedBud MX\, Buchanan\, MI
+DESCRIPTION:AMA Pro Motocross (Motocross) | Watch: Peacock | July 4th Classic • 450MX / 250MX | https://americandirtmedia.github.io/?event=270703-d982
+URL:https://americandirtmedia.github.io/?event=270703-d982
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270710-57be@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+STATUS:CONFIRMED
+SUMMARY:Pro Motocross Rd 6 — Southwick National — The Wick 338
+LOCATION:The Wick 338\, Southwick\, MA
+DESCRIPTION:AMA Pro Motocross (Motocross) | Watch: Peacock | Sand Track • 450MX / 250MX | https://americandirtmedia.github.io/?event=270710-57be
+URL:https://americandirtmedia.github.io/?event=270710-57be
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270717-0ecb@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+STATUS:CONFIRMED
+SUMMARY:Pro Motocross Rd 7 — Spring Creek National — Spring Creek MX Park
+LOCATION:Spring Creek MX Park\, Millville\, MN
+DESCRIPTION:AMA Pro Motocross (Motocross) | Watch: Peacock | 450MX / 250MX Outdoor National | https://americandirtmedia.github.io/?event=270717-0ecb
+URL:https://americandirtmedia.github.io/?event=270717-0ecb
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270724-3c95@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+STATUS:CONFIRMED
+SUMMARY:Pro Motocross Rd 8 — Washougal National — Washougal MX Park
+LOCATION:Washougal MX Park\, Washougal\, WA
+DESCRIPTION:AMA Pro Motocross (Motocross) | Watch: Peacock | PNW Classic • 450MX / 250MX | https://americandirtmedia.github.io/?event=270724-3c95
+URL:https://americandirtmedia.github.io/?event=270724-3c95
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270814-f7bc@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+STATUS:CONFIRMED
+SUMMARY:Pro Motocross Rd 9 — Unadilla National — Unadilla MX
+LOCATION:Unadilla MX\, New Berlin\, NY
+DESCRIPTION:AMA Pro Motocross (Motocross) | Watch: NBC / Peacock | 450MX / 250MX Outdoor National | https://americandirtmedia.github.io/?event=270814-f7bc
+URL:https://americandirtmedia.github.io/?event=270814-f7bc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270821-ae03@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+STATUS:CONFIRMED
+SUMMARY:Pro Motocross Rd 10 — Budds Creek National — Budds Creek Motocross Park
+LOCATION:Budds Creek Motocross Park\, Mechanicsville\, MD
+DESCRIPTION:AMA Pro Motocross (Motocross) | Watch: Peacock | 450MX / 250MX Outdoor National | https://americandirtmedia.github.io/?event=270821-ae03
+URL:https://americandirtmedia.github.io/?event=270821-ae03
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270828-5fbc@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+STATUS:CONFIRMED
+SUMMARY:Pro Motocross Rd 11 — Ironman National — Ironman Raceway
+LOCATION:Ironman Raceway\, Crawfordsville\, IN
+DESCRIPTION:AMA Pro Motocross (Motocross) | Watch: Peacock | Pro Motocross Finale • 450MX / 250MX | https://americandirtmedia.github.io/?event=270828-5fbc
+URL:https://americandirtmedia.github.io/?event=270828-5fbc
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

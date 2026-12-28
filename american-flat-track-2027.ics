@@ -1,0 +1,266 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//American Dirt//2027 Race Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:American Flat Track 2027
+X-WR-CALDESC:16-Round Progressive AFT Schedule
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ad-270310-5d71@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270310
+DTEND;VALUE=DATE:20270311
+STATUS:CONFIRMED
+SUMMARY:AFT Rd 1 — DAYTONA Short Track I — Daytona International Speedway
+LOCATION:Daytona International Speedway\, Daytona Beach\, FL
+DESCRIPTION:American Flat Track (AFT) (Flat Track) | Watch: FloRacing / FOX Sports | Bike Week Doubleheader Night 1 | https://americandirtmedia.github.io/?event=270310-5d71
+URL:https://americandirtmedia.github.io/?event=270310-5d71
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270311-c9d8@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270311
+DTEND;VALUE=DATE:20270312
+STATUS:CONFIRMED
+SUMMARY:AFT Rd 2 — DAYTONA Short Track II — Daytona International Speedway
+LOCATION:Daytona International Speedway\, Daytona Beach\, FL
+DESCRIPTION:American Flat Track (AFT) (Flat Track) | Watch: FloRacing / FOX Sports | Bike Week Doubleheader Night 2 | https://americandirtmedia.github.io/?event=270311-c9d8
+URL:https://americandirtmedia.github.io/?event=270311-c9d8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270320-1924@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+STATUS:CONFIRMED
+SUMMARY:AFT Rd 3 — Senoia Short Track — Senoia Raceway
+LOCATION:Senoia Raceway\, Senoia\, GA
+DESCRIPTION:American Flat Track (AFT) (Flat Track) | Watch: FloRacing / FOX Sports | AFT Rd 3 • Georgia Short Track | https://americandirtmedia.github.io/?event=270320-1924
+URL:https://americandirtmedia.github.io/?event=270320-1924
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270403-7d60@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+STATUS:CONFIRMED
+SUMMARY:AFT Rd 4 — Sidewinder Half-Mile — Central Arizona Raceway
+LOCATION:Central Arizona Raceway\, Casa Grande\, AZ
+DESCRIPTION:American Flat Track (AFT) (Flat Track) | Watch: FloRacing / FOX Sports | Arizona Bike Week 30th Anniversary | https://americandirtmedia.github.io/?event=270403-7d60
+URL:https://americandirtmedia.github.io/?event=270403-7d60
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270410-ef0c@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+STATUS:CONFIRMED
+SUMMARY:AFT Rd 5 — Ventura Short Track — Ventura Raceway
+LOCATION:Ventura Raceway\, Ventura\, CA
+DESCRIPTION:American Flat Track (AFT) (Flat Track) | Watch: FloRacing / FOX Sports | AFT Rd 5 • California Coast | https://americandirtmedia.github.io/?event=270410-ef0c
+URL:https://americandirtmedia.github.io/?event=270410-ef0c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270417-7110@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+STATUS:CONFIRMED
+SUMMARY:AFT Rd 6 — Silver Dollar Short Track — Silver Dollar Speedway
+LOCATION:Silver Dollar Speedway\, Chico\, CA
+DESCRIPTION:American Flat Track (AFT) (Flat Track) | Watch: FloRacing / FOX Sports | AFT Rd 6 • 1/4-mile Clay Oval | https://americandirtmedia.github.io/?event=270417-7110
+URL:https://americandirtmedia.github.io/?event=270417-7110
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270501-e03f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+STATUS:CONFIRMED
+SUMMARY:AFT Rd 7 — Talladega Short Track — Talladega Short Track
+LOCATION:Talladega Short Track\, Eastaboga\, AL
+DESCRIPTION:American Flat Track (AFT) (Flat Track) | Watch: FloRacing / FOX Sports | First AMA Grand National at Talladega since 1976 | https://americandirtmedia.github.io/?event=270501-e03f
+URL:https://americandirtmedia.github.io/?event=270501-e03f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270522-0ba4@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+STATUS:CONFIRMED
+SUMMARY:AFT Rd 8 — Belleville Bull Ring Bash — Belle-Clair Fairgrounds
+LOCATION:Belle-Clair Fairgrounds\, Belleville\, IL
+DESCRIPTION:American Flat Track (AFT) (Flat Track) | Watch: FloRacing / FOX Sports | Series Debut at Rebuilt 1/4-mile | https://americandirtmedia.github.io/?event=270522-0ba4
+URL:https://americandirtmedia.github.io/?event=270522-0ba4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270612-8852@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+STATUS:CONFIRMED
+SUMMARY:AFT Rd 9 — Mansfield Half-Mile — Mansfield Speedway
+LOCATION:Mansfield Speedway\, Mansfield\, OH
+DESCRIPTION:American Flat Track (AFT) (Flat Track) | Watch: FloRacing / FOX Sports | Series Debut at Mansfield Speedway | https://americandirtmedia.github.io/?event=270612-8852
+URL:https://americandirtmedia.github.io/?event=270612-8852
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270625-55fe@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+STATUS:CONFIRMED
+SUMMARY:AFT Rd 10 — Lima Half-Mile I — Allen County Fairgrounds
+LOCATION:Allen County Fairgrounds\, Lima\, OH
+DESCRIPTION:American Flat Track (AFT) (Flat Track) | Watch: FloRacing / FOX Sports | Mees Promotions Doubleheader Night 1 | https://americandirtmedia.github.io/?event=270625-55fe
+URL:https://americandirtmedia.github.io/?event=270625-55fe
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270626-9137@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+STATUS:CONFIRMED
+SUMMARY:AFT Rd 11 — Lima Half-Mile II — Allen County Fairgrounds
+LOCATION:Allen County Fairgrounds\, Lima\, OH
+DESCRIPTION:American Flat Track (AFT) (Flat Track) | Watch: FloRacing / FOX Sports | Mees Promotions Doubleheader Night 2 | https://americandirtmedia.github.io/?event=270626-9137
+URL:https://americandirtmedia.github.io/?event=270626-9137
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270710-db5b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+STATUS:CONFIRMED
+SUMMARY:AFT Rd 12 — Williams Grove Half-Mile — Williams Grove Speedway
+LOCATION:Williams Grove Speedway\, Mechanicsburg\, PA
+DESCRIPTION:American Flat Track (AFT) (Flat Track) | Watch: FloRacing / FOX Sports | Gettysburg Bike Week Half-Mile | https://americandirtmedia.github.io/?event=270710-db5b
+URL:https://americandirtmedia.github.io/?event=270710-db5b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270821-0410@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+STATUS:CONFIRMED
+SUMMARY:AFT Rd 13 — Peoria TT — Peoria Motorcycle Club
+LOCATION:Peoria Motorcycle Club\, Peoria\, IL
+DESCRIPTION:American Flat Track (AFT) (Flat Track) | Watch: FloRacing / FOX Sports | Historic TT Jump Track Classic | https://americandirtmedia.github.io/?event=270821-0410
+URL:https://americandirtmedia.github.io/?event=270821-0410
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270904-5549@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+STATUS:CONFIRMED
+SUMMARY:AFT Rd 14 — Springfield Mile I — Illinois State Fairgrounds
+LOCATION:Illinois State Fairgrounds\, Springfield\, IL
+DESCRIPTION:American Flat Track (AFT) (Flat Track) | Watch: FloRacing / FOX Sports | Labor Day Doubleheader Mile I | https://americandirtmedia.github.io/?event=270904-5549
+URL:https://americandirtmedia.github.io/?event=270904-5549
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270905-00ac@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+STATUS:CONFIRMED
+SUMMARY:AFT Rd 15 — Springfield Mile II — Illinois State Fairgrounds
+LOCATION:Illinois State Fairgrounds\, Springfield\, IL
+DESCRIPTION:American Flat Track (AFT) (Flat Track) | Watch: FloRacing / FOX Sports | Labor Day Doubleheader Mile II | https://americandirtmedia.github.io/?event=270905-00ac
+URL:https://americandirtmedia.github.io/?event=270905-00ac
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270911-883f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+STATUS:CONFIRMED
+SUMMARY:AFT Rd 16 — Georgetown Half-Mile — Georgetown Speedway
+LOCATION:Georgetown Speedway\, Georgetown\, DE
+DESCRIPTION:American Flat Track (AFT) (Flat Track) | Watch: FloRacing / FOX Sports | AFT Championship Finale | https://americandirtmedia.github.io/?event=270911-883f
+URL:https://americandirtmedia.github.io/?event=270911-883f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

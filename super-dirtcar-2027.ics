@@ -1,0 +1,458 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//American Dirt//2027 Race Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Super DIRTcar Series 2027
+X-WR-CALDESC:Big Block Modified Tour
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ad-270216-555e@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+STATUS:CONFIRMED
+SUMMARY:56th DIRTcar Nationals — Super DIRTcar Night 1 — Volusia Speedway Park
+LOCATION:Volusia Speedway Park\, Barberville\, FL
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | Big Block Modifieds Big Gator Opener | https://americandirtmedia.github.io/?event=270216-555e
+URL:https://americandirtmedia.github.io/?event=270216-555e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270217-b63b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+STATUS:CONFIRMED
+SUMMARY:56th DIRTcar Nationals — Super DIRTcar Night 2 — Volusia Speedway Park
+LOCATION:Volusia Speedway Park\, Barberville\, FL
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | Big Block Modifieds Night 2 | https://americandirtmedia.github.io/?event=270217-b63b
+URL:https://americandirtmedia.github.io/?event=270217-b63b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270218-9879@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+STATUS:CONFIRMED
+SUMMARY:56th DIRTcar Nationals — Super DIRTcar Night 3 — Volusia Speedway Park
+LOCATION:Volusia Speedway Park\, Barberville\, FL
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | Big Block Modifieds Night 3 | https://americandirtmedia.github.io/?event=270218-9879
+URL:https://americandirtmedia.github.io/?event=270218-9879
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270219-6101@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270219
+DTEND;VALUE=DATE:20270220
+STATUS:CONFIRMED
+SUMMARY:56th DIRTcar Nationals — Super DIRTcar Night 4 — Volusia Speedway Park
+LOCATION:Volusia Speedway Park\, Barberville\, FL
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | Big Block Modifieds Night 4 | https://americandirtmedia.github.io/?event=270219-6101
+URL:https://americandirtmedia.github.io/?event=270219-6101
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270220-08f3@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+STATUS:CONFIRMED
+SUMMARY:56th DIRTcar Nationals — Super DIRTcar Big Gator Finale — Volusia Speedway Park
+LOCATION:Volusia Speedway Park\, Barberville\, FL
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | Big Block Modified Big Gator Finale | https://americandirtmedia.github.io/?event=270220-08f3
+URL:https://americandirtmedia.github.io/?event=270220-08f3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270327-0c8c@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+STATUS:CONFIRMED
+SUMMARY:Delaware Diamond (Super DIRTcar Big Blocks) — Georgetown Speedway
+LOCATION:Georgetown Speedway\, Georgetown\, DE
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | w/ MASS 305 Sprints | https://americandirtmedia.github.io/?event=270327-0c8c
+URL:https://americandirtmedia.github.io/?event=270327-0c8c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270417-f177@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+STATUS:CONFIRMED
+SUMMARY:Thunder in the Thousand Islands — Can-Am Speedway
+LOCATION:Can-Am Speedway\, LaFargeville\, NY
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | New York Big Block opener | https://americandirtmedia.github.io/?event=270417-f177
+URL:https://americandirtmedia.github.io/?event=270417-f177
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270530-015e@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+STATUS:CONFIRMED
+SUMMARY:Heroes Remembered — Weedsport Speedway
+LOCATION:Weedsport Speedway\, Weedsport\, NY
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | Memorial Day Weekend Big Blocks | https://americandirtmedia.github.io/?event=270530-015e
+URL:https://americandirtmedia.github.io/?event=270530-015e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270531-3f82@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+STATUS:CONFIRMED
+SUMMARY:Natural 77 — Thunder Mountain Speedway
+LOCATION:Thunder Mountain Speedway\, Center Lisle\, NY
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | Memorial Day Monday 77-lapper | https://americandirtmedia.github.io/?event=270531-3f82
+URL:https://americandirtmedia.github.io/?event=270531-3f82
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270622-613f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270623
+STATUS:CONFIRMED
+SUMMARY:Steel Valley 75 — Sharon Speedway
+LOCATION:Sharon Speedway\, Hartford\, OH
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | Ohio Big Block showcase | https://americandirtmedia.github.io/?event=270622-613f
+URL:https://americandirtmedia.github.io/?event=270622-613f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270623-928f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270624
+STATUS:CONFIRMED
+SUMMARY:Summer Nationals (Big Block Modifieds) — Ransomville Speedway
+LOCATION:Ransomville Speedway\, Ransomville\, NY
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | Western New York Big Blocks | https://americandirtmedia.github.io/?event=270623-928f
+URL:https://americandirtmedia.github.io/?event=270623-928f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270701-837d@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+STATUS:CONFIRMED
+SUMMARY:Stars and Stripes Spectacular — Land of Legends Raceway
+LOCATION:Land of Legends Raceway\, Canandaigua\, NY
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | 4th of July Week Finger Lakes | https://americandirtmedia.github.io/?event=270701-837d
+URL:https://americandirtmedia.github.io/?event=270701-837d
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270707-5de3@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270708
+STATUS:CONFIRMED
+SUMMARY:Summer Shootout at Mohawk — Mohawk International Raceway
+LOCATION:Mohawk International Raceway\, Akwesasne\, NY
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | St. Lawrence River swing | https://americandirtmedia.github.io/?event=270707-5de3
+URL:https://americandirtmedia.github.io/?event=270707-5de3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270721-6718@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270721
+DTEND;VALUE=DATE:20270722
+STATUS:CONFIRMED
+SUMMARY:Thunder in the Adirondacks — Airborne Park Speedway
+LOCATION:Airborne Park Speedway\, Plattsburgh\, NY
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | Adirondacks swing Night 1 | https://americandirtmedia.github.io/?event=270721-6718
+URL:https://americandirtmedia.github.io/?event=270721-6718
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270722-50dd@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+STATUS:CONFIRMED
+SUMMARY:Green Mountain Battle at the Bowl — Devil's Bowl Speedway
+LOCATION:Devil's Bowl Speedway\, West Haven\, VT
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | First Vermont visit since 1984 | https://americandirtmedia.github.io/?event=270722-50dd
+URL:https://americandirtmedia.github.io/?event=270722-50dd
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270815-fc1a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+STATUS:CONFIRMED
+SUMMARY:SummerFAST Hall of Fame 100 — Weedsport Speedway
+LOCATION:Weedsport Speedway\, Weedsport\, NY
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | SummerFAST Night 1 of 4 | https://americandirtmedia.github.io/?event=270815-fc1a
+URL:https://americandirtmedia.github.io/?event=270815-fc1a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270816-e392@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+STATUS:CONFIRMED
+SUMMARY:SummerFAST — Night 2 — Brewerton Speedway
+LOCATION:Brewerton Speedway\, Brewerton\, NY
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | SummerFAST Night 2 of 4 | https://americandirtmedia.github.io/?event=270816-e392
+URL:https://americandirtmedia.github.io/?event=270816-e392
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270817-2e65@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+STATUS:CONFIRMED
+SUMMARY:SummerFAST — Night 3 — Land of Legends Raceway
+LOCATION:Land of Legends Raceway\, Canandaigua\, NY
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | SummerFAST Night 3 of 4 | https://americandirtmedia.github.io/?event=270817-2e65
+URL:https://americandirtmedia.github.io/?event=270817-2e65
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270818-e043@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270818
+DTEND;VALUE=DATE:20270819
+STATUS:CONFIRMED
+SUMMARY:SummerFAST — Championship Finale — Utica-Rome Speedway
+LOCATION:Utica-Rome Speedway\, Vernon\, NY
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | SummerFAST Night 4 of 4 | https://americandirtmedia.github.io/?event=270818-e043
+URL:https://americandirtmedia.github.io/?event=270818-e043
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270905-73cd@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+STATUS:CONFIRMED
+SUMMARY:Cavalcade 100 — Weedsport Speedway
+LOCATION:Weedsport Speedway\, Weedsport\, NY
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | Labor Day Sunday 100-lapper | https://americandirtmedia.github.io/?event=270905-73cd
+URL:https://americandirtmedia.github.io/?event=270905-73cd
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270911-d655@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+STATUS:CONFIRMED
+SUMMARY:4th Annual R.D. Hutchinson Memorial — Can-Am Speedway
+LOCATION:Can-Am Speedway\, LaFargeville\, NY
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | September Big Block classic | https://americandirtmedia.github.io/?event=270911-d655
+URL:https://americandirtmedia.github.io/?event=270911-d655
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270925-1e52@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+STATUS:CONFIRMED
+SUMMARY:Mr. DIRT Track USA — Lebanon Valley Speedway
+LOCATION:Lebanon Valley Speedway\, West Lebanon\, NY
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | High-banked half-mile crown jewel | https://americandirtmedia.github.io/?event=270925-1e52
+URL:https://americandirtmedia.github.io/?event=270925-1e52
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271007-7bbe@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+STATUS:CONFIRMED
+SUMMARY:Super DIRT Week 55 — Qualifying Night — Oswego Speedway
+LOCATION:Oswego Speedway\, Oswego\, NY
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | Racing's Biggest Party Qualifying | https://americandirtmedia.github.io/?event=271007-7bbe
+URL:https://americandirtmedia.github.io/?event=271007-7bbe
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271009-c90a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+STATUS:CONFIRMED
+SUMMARY:Super DIRT Week 55 — Billy Whittaker Cars 200 — Oswego Speedway
+LOCATION:Oswego Speedway\, Oswego\, NY
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | 200-Lap Big Block Crown Jewel | https://americandirtmedia.github.io/?event=271009-c90a
+URL:https://americandirtmedia.github.io/?event=271009-c90a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271103-f712@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271103
+DTEND;VALUE=DATE:20271104
+STATUS:CONFIRMED
+SUMMARY:20th World of Outlaws World Finals — Super DIRTcar Qual — The Dirt Track at Charlotte
+LOCATION:The Dirt Track at Charlotte\, Concord\, NC
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | Big Block Qualifying Night | https://americandirtmedia.github.io/?event=271103-f712
+URL:https://americandirtmedia.github.io/?event=271103-f712
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271104-3ba4@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+STATUS:CONFIRMED
+SUMMARY:20th World of Outlaws World Finals — Super DIRTcar Night 2 — The Dirt Track at Charlotte
+LOCATION:The Dirt Track at Charlotte\, Concord\, NC
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | Big Block Feature #1 | https://americandirtmedia.github.io/?event=271104-3ba4
+URL:https://americandirtmedia.github.io/?event=271104-3ba4
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271105-65f8@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+STATUS:CONFIRMED
+SUMMARY:20th World of Outlaws World Finals — Super DIRTcar Night 3 — The Dirt Track at Charlotte
+LOCATION:The Dirt Track at Charlotte\, Concord\, NC
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | Big Block Feature #2 | https://americandirtmedia.github.io/?event=271105-65f8
+URL:https://americandirtmedia.github.io/?event=271105-65f8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-271106-1b5b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+STATUS:CONFIRMED
+SUMMARY:20th World of Outlaws World Finals — Super DIRTcar Finale — The Dirt Track at Charlotte
+LOCATION:The Dirt Track at Charlotte\, Concord\, NC
+DESCRIPTION:Super DIRTcar Series (Dirt Modifieds) | Watch: DIRTVision | Big Block Championship Finale | https://americandirtmedia.github.io/?event=271106-1b5b
+URL:https://americandirtmedia.github.io/?event=271106-1b5b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

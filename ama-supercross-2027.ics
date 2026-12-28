@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//American Dirt//2027 Race Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:AMA Supercross 2027
+X-WR-CALDESC:17-Round Monster Energy AMA Supercross
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ad-270109-405f@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+STATUS:CONFIRMED
+SUMMARY:AMA Supercross Rd 1 — Anaheim 1 — Angel Stadium
+LOCATION:Angel Stadium\, Anaheim\, CA
+DESCRIPTION:Monster Energy AMA Supercross (Motocross) | Watch: Peacock / NBCSN | Season Opener • 450SX / 250SX West / KTM Jr | https://americandirtmedia.github.io/?event=270109-405f
+URL:https://americandirtmedia.github.io/?event=270109-405f
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270116-6e84@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+STATUS:CONFIRMED
+SUMMARY:AMA Supercross Rd 2 — San Diego — Snapdragon Stadium
+LOCATION:Snapdragon Stadium\, San Diego\, CA
+DESCRIPTION:Monster Energy AMA Supercross (Motocross) | Watch: Peacock / NBCSN | 450SX / 250SX West / KTM Jr | https://americandirtmedia.github.io/?event=270116-6e84
+URL:https://americandirtmedia.github.io/?event=270116-6e84
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270123-55b5@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+STATUS:CONFIRMED
+SUMMARY:AMA Supercross Rd 3 — Anaheim 2 (Triple Crown) — Angel Stadium
+LOCATION:Angel Stadium\, Anaheim\, CA
+DESCRIPTION:Monster Energy AMA Supercross (Motocross) | Watch: Peacock | Triple Crown • 450SX / 250SX West / KTM Jr | https://americandirtmedia.github.io/?event=270123-55b5
+URL:https://americandirtmedia.github.io/?event=270123-55b5
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270130-3330@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+STATUS:CONFIRMED
+SUMMARY:AMA Supercross Rd 4 — San Antonio — Alamodome
+LOCATION:Alamodome\, San Antonio\, TX
+DESCRIPTION:Monster Energy AMA Supercross (Motocross) | Watch: Peacock | 450SX / 250SX West / KTM Jr | https://americandirtmedia.github.io/?event=270130-3330
+URL:https://americandirtmedia.github.io/?event=270130-3330
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270206-325b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+STATUS:CONFIRMED
+SUMMARY:AMA Supercross Rd 5 — Tampa — Raymond James Stadium
+LOCATION:Raymond James Stadium\, Tampa\, FL
+DESCRIPTION:Monster Energy AMA Supercross (Motocross) | Watch: Peacock / NBCSN | 250SX East Opener • 450SX / 250SX East | https://americandirtmedia.github.io/?event=270206-325b
+URL:https://americandirtmedia.github.io/?event=270206-325b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270213-2408@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+STATUS:CONFIRMED
+SUMMARY:AMA Supercross Rd 6 — Glendale (E/W Showdown) — State Farm Stadium
+LOCATION:State Farm Stadium\, Glendale\, AZ
+DESCRIPTION:Monster Energy AMA Supercross (Motocross) | Watch: Peacock / NBCSN | East/West Showdown • 450SX / St. Jude Race | https://americandirtmedia.github.io/?event=270213-2408
+URL:https://americandirtmedia.github.io/?event=270213-2408
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270220-7328@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+STATUS:CONFIRMED
+SUMMARY:AMA Supercross Rd 7 — Detroit — Ford Field
+LOCATION:Ford Field\, Detroit\, MI
+DESCRIPTION:Monster Energy AMA Supercross (Motocross) | Watch: Peacock / NBCSN | 450SX / 250SX East • NBC encore Sun | https://americandirtmedia.github.io/?event=270220-7328
+URL:https://americandirtmedia.github.io/?event=270220-7328
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270227-c40b@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+STATUS:CONFIRMED
+SUMMARY:AMA Supercross Rd 8 — Arlington (Triple Crown) — AT&T Stadium
+LOCATION:AT&T Stadium\, Arlington\, TX
+DESCRIPTION:Monster Energy AMA Supercross (Motocross) | Watch: Peacock | Triple Crown • 450SX / 250SX West / KTM Jr | https://americandirtmedia.github.io/?event=270227-c40b
+URL:https://americandirtmedia.github.io/?event=270227-c40b
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270306-35d1@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+STATUS:CONFIRMED
+SUMMARY:AMA Supercross Rd 9 — Daytona Supercross — Daytona International Speedway
+LOCATION:Daytona International Speedway\, Daytona Beach\, FL
+DESCRIPTION:Monster Energy AMA Supercross (Motocross) | Watch: Peacock | Iconic Daytona SX • 450SX / 250SX East | https://americandirtmedia.github.io/?event=270306-35d1
+URL:https://americandirtmedia.github.io/?event=270306-35d1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270313-d89c@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+STATUS:CONFIRMED
+SUMMARY:AMA Supercross Rd 10 — Indianapolis — Lucas Oil Stadium
+LOCATION:Lucas Oil Stadium\, Indianapolis\, IN
+DESCRIPTION:Monster Energy AMA Supercross (Motocross) | Watch: Peacock / NBCSN | 450SX / 250SX East / KTM Jr | https://americandirtmedia.github.io/?event=270313-d89c
+URL:https://americandirtmedia.github.io/?event=270313-d89c
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270320-20f8@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+STATUS:CONFIRMED
+SUMMARY:AMA Supercross Rd 11 — Seattle — Lumen Field
+LOCATION:Lumen Field\, Seattle\, WA
+DESCRIPTION:Monster Energy AMA Supercross (Motocross) | Watch: Peacock / NBCSN | Military Appreciation • 450SX / 250SX West | https://americandirtmedia.github.io/?event=270320-20f8
+URL:https://americandirtmedia.github.io/?event=270320-20f8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270403-c079@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+STATUS:CONFIRMED
+SUMMARY:AMA Supercross Rd 12 — Foxborough (Triple Crown) — Gillette Stadium
+LOCATION:Gillette Stadium\, Foxborough\, MA
+DESCRIPTION:Monster Energy AMA Supercross (Motocross) | Watch: Peacock / NBCSN | Triple Crown • 450SX / 250SX East | https://americandirtmedia.github.io/?event=270403-c079
+URL:https://americandirtmedia.github.io/?event=270403-c079
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270410-0052@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+STATUS:CONFIRMED
+SUMMARY:AMA Supercross Rd 13 — Baltimore — M&T Bank Stadium
+LOCATION:M&T Bank Stadium\, Baltimore\, MD
+DESCRIPTION:Monster Energy AMA Supercross (Motocross) | Watch: NBC / Peacock | 3 PM ET Live • 450SX / 250SX East | https://americandirtmedia.github.io/?event=270410-0052
+URL:https://americandirtmedia.github.io/?event=270410-0052
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270417-f8a1@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+STATUS:CONFIRMED
+SUMMARY:AMA Supercross Rd 14 — East Rutherford — MetLife Stadium
+LOCATION:MetLife Stadium\, East Rutherford\, NJ
+DESCRIPTION:Monster Energy AMA Supercross (Motocross) | Watch: NBC / Peacock | 450SX / 250SX East • NBC encore Sun | https://americandirtmedia.github.io/?event=270417-f8a1
+URL:https://americandirtmedia.github.io/?event=270417-f8a1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270424-09e0@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+STATUS:CONFIRMED
+SUMMARY:AMA Supercross Rd 15 — Pittsburgh (E/W Showdown) — Acrisure Stadium
+LOCATION:Acrisure Stadium\, Pittsburgh\, PA
+DESCRIPTION:Monster Energy AMA Supercross (Motocross) | Watch: Peacock / NBCSN | East/West Showdown • 450SX | https://americandirtmedia.github.io/?event=270424-09e0
+URL:https://americandirtmedia.github.io/?event=270424-09e0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270508-f7c9@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+STATUS:CONFIRMED
+SUMMARY:AMA Supercross Rd 16 — Denver — Empower Field at Mile High
+LOCATION:Empower Field at Mile High\, Denver\, CO
+DESCRIPTION:Monster Energy AMA Supercross (Motocross) | Watch: Peacock / NBCSN | 450SX / 250SX West • NBC encore Sun | https://americandirtmedia.github.io/?event=270508-f7c9
+URL:https://americandirtmedia.github.io/?event=270508-f7c9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270515-e2d1@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+STATUS:CONFIRMED
+SUMMARY:AMA Supercross Rd 17 — Salt Lake City Finale (E/W) — Rice-Eccles Stadium
+LOCATION:Rice-Eccles Stadium\, Salt Lake City\, UT
+DESCRIPTION:Monster Energy AMA Supercross (Motocross) | Watch: Peacock / NBCSN | Supercross Championship Finale • E/W Showdown | https://americandirtmedia.github.io/?event=270515-e2d1
+URL:https://americandirtmedia.github.io/?event=270515-e2d1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

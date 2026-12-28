@@ -1,0 +1,282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//American Dirt//2027 Race Finder//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:ATVMX Nationals 2027
+X-WR-CALDESC:AMA ATV Motocross National Championship
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+BEGIN:VEVENT
+UID:ad-270309-119a@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+STATUS:CONFIRMED
+SUMMARY:ATVMX Rd 1 — Daytona International Speedway — Daytona International Speedway
+LOCATION:Daytona International Speedway\, Daytona Beach\, FL
+DESCRIPTION:ATVMX National Championship (ATV Racing) | Watch: FloRacing | AMA Pro Only • Daytona ATV Supercross | https://americandirtmedia.github.io/?event=270309-119a
+URL:https://americandirtmedia.github.io/?event=270309-119a
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270320-bf80@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+STATUS:CONFIRMED
+SUMMARY:ATVMX Rd 2 — Decker Training Facility — Day 1 — Decker Training Facility / County Line MX
+LOCATION:Decker Training Facility / County Line MX\, Fountain\, FL
+DESCRIPTION:ATVMX National Championship (ATV Racing) | Pro\, Amateur\, Vet & Youth ATV classes | https://americandirtmedia.github.io/?event=270320-bf80
+URL:https://americandirtmedia.github.io/?event=270320-bf80
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270321-0a85@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+STATUS:CONFIRMED
+SUMMARY:ATVMX Rd 2 — Decker Training Facility — Day 2 — Decker Training Facility / County Line MX
+LOCATION:Decker Training Facility / County Line MX\, Fountain\, FL
+DESCRIPTION:ATVMX National Championship (ATV Racing) | Pro\, Amateur\, Vet & Youth ATV classes | https://americandirtmedia.github.io/?event=270321-0a85
+URL:https://americandirtmedia.github.io/?event=270321-0a85
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270403-7b5e@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+STATUS:CONFIRMED
+SUMMARY:ATVMX Rd 3 — Echeconnee MX — Day 1 — Echeconnee MX
+LOCATION:Echeconnee MX\, Lizella\, GA
+DESCRIPTION:ATVMX National Championship (ATV Racing) | ATVMX National • Pro & Amateur ATV | https://americandirtmedia.github.io/?event=270403-7b5e
+URL:https://americandirtmedia.github.io/?event=270403-7b5e
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270404-fbd8@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+STATUS:CONFIRMED
+SUMMARY:ATVMX Rd 3 — Echeconnee MX — Day 2 — Echeconnee MX
+LOCATION:Echeconnee MX\, Lizella\, GA
+DESCRIPTION:ATVMX National Championship (ATV Racing) | ATVMX National • Pro & Amateur ATV | https://americandirtmedia.github.io/?event=270404-fbd8
+URL:https://americandirtmedia.github.io/?event=270404-fbd8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270417-d592@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+STATUS:CONFIRMED
+SUMMARY:ATVMX Rd 4 — Muddy Creek Raceway — Day 1 — Muddy Creek Raceway
+LOCATION:Muddy Creek Raceway\, Blountville\, TN
+DESCRIPTION:ATVMX National Championship (ATV Racing) | ATVMX National • Pro & Amateur ATV | https://americandirtmedia.github.io/?event=270417-d592
+URL:https://americandirtmedia.github.io/?event=270417-d592
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270418-2c32@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+STATUS:CONFIRMED
+SUMMARY:ATVMX Rd 4 — Muddy Creek Raceway — Day 2 — Muddy Creek Raceway
+LOCATION:Muddy Creek Raceway\, Blountville\, TN
+DESCRIPTION:ATVMX National Championship (ATV Racing) | ATVMX National • Pro & Amateur ATV | https://americandirtmedia.github.io/?event=270418-2c32
+URL:https://americandirtmedia.github.io/?event=270418-2c32
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270508-b5c3@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+STATUS:CONFIRMED
+SUMMARY:ATVMX Rd 5 — Ironman Raceway — Day 1 — Ironman Raceway
+LOCATION:Ironman Raceway\, Crawfordsville\, IN
+DESCRIPTION:ATVMX National Championship (ATV Racing) | ATVMX National • Pro\, Amateur\, Vet & Youth ATV | https://americandirtmedia.github.io/?event=270508-b5c3
+URL:https://americandirtmedia.github.io/?event=270508-b5c3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270509-9b30@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+STATUS:CONFIRMED
+SUMMARY:ATVMX Rd 5 — Ironman Raceway — Day 2 — Ironman Raceway
+LOCATION:Ironman Raceway\, Crawfordsville\, IN
+DESCRIPTION:ATVMX National Championship (ATV Racing) | ATVMX National • Pro\, Amateur\, Vet & Youth ATV | https://americandirtmedia.github.io/?event=270509-9b30
+URL:https://americandirtmedia.github.io/?event=270509-9b30
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270529-2faa@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+STATUS:CONFIRMED
+SUMMARY:ATVMX Rd 6 — Sunset Ridge MX — Day 1 — Sunset Ridge MX
+LOCATION:Sunset Ridge MX\, Walnut\, IL
+DESCRIPTION:ATVMX National Championship (ATV Racing) | Rd 5 Amateur / Rd 6 AMA Pro Racing ATV | https://americandirtmedia.github.io/?event=270529-2faa
+URL:https://americandirtmedia.github.io/?event=270529-2faa
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270530-b117@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+STATUS:CONFIRMED
+SUMMARY:ATVMX Rd 6 — Sunset Ridge MX — Day 2 — Sunset Ridge MX
+LOCATION:Sunset Ridge MX\, Walnut\, IL
+DESCRIPTION:ATVMX National Championship (ATV Racing) | Rd 5 Amateur / Rd 6 AMA Pro Racing ATV | https://americandirtmedia.github.io/?event=270530-b117
+URL:https://americandirtmedia.github.io/?event=270530-b117
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270619-d1ab@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+STATUS:CONFIRMED
+SUMMARY:ATVMX Rd 7 — Budds Creek Motocross Park — Day 1 — Budds Creek Motocross Park
+LOCATION:Budds Creek Motocross Park\, Mechanicsville\, MD
+DESCRIPTION:ATVMX National Championship (ATV Racing) | ATVMX National • Pro & Amateur ATV | https://americandirtmedia.github.io/?event=270619-d1ab
+URL:https://americandirtmedia.github.io/?event=270619-d1ab
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270620-0d27@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+STATUS:CONFIRMED
+SUMMARY:ATVMX Rd 7 — Budds Creek Motocross Park — Day 2 — Budds Creek Motocross Park
+LOCATION:Budds Creek Motocross Park\, Mechanicsville\, MD
+DESCRIPTION:ATVMX National Championship (ATV Racing) | ATVMX National • Pro & Amateur ATV | https://americandirtmedia.github.io/?event=270620-0d27
+URL:https://americandirtmedia.github.io/?event=270620-0d27
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270710-0b37@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+STATUS:CONFIRMED
+SUMMARY:ATVMX Rd 8 — Pleasure Valley Raceway — Day 1 — Pleasure Valley Raceway
+LOCATION:Pleasure Valley Raceway\, Seward\, PA
+DESCRIPTION:ATVMX National Championship (ATV Racing) | Jeremiah Jones Summer Pro ATV National | https://americandirtmedia.github.io/?event=270710-0b37
+URL:https://americandirtmedia.github.io/?event=270710-0b37
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270711-7795@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270711
+DTEND;VALUE=DATE:20270712
+STATUS:CONFIRMED
+SUMMARY:ATVMX Rd 8 — Pleasure Valley Raceway — Day 2 — Pleasure Valley Raceway
+LOCATION:Pleasure Valley Raceway\, Seward\, PA
+DESCRIPTION:ATVMX National Championship (ATV Racing) | Jeremiah Jones Summer Pro ATV National | https://americandirtmedia.github.io/?event=270711-7795
+URL:https://americandirtmedia.github.io/?event=270711-7795
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270724-5eef@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+STATUS:CONFIRMED
+SUMMARY:ATVMX Rd 9 — Briarcliff MX — Day 1 — Briarcliff MX
+LOCATION:Briarcliff MX\, Nashport\, OH
+DESCRIPTION:ATVMX National Championship (ATV Racing) | ATVMX Season Finale • Pro & Amateur ATV | https://americandirtmedia.github.io/?event=270724-5eef
+URL:https://americandirtmedia.github.io/?event=270724-5eef
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ad-270725-0980@americandirtmedia.github.io
+DTSTAMP:20261227T224446Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+STATUS:CONFIRMED
+SUMMARY:ATVMX Rd 9 — Briarcliff MX — Day 2 — Briarcliff MX
+LOCATION:Briarcliff MX\, Nashport\, OH
+DESCRIPTION:ATVMX National Championship (ATV Racing) | ATVMX Season Finale • Pro & Amateur ATV | https://americandirtmedia.github.io/?event=270725-0980
+URL:https://americandirtmedia.github.io/?event=270725-0980
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Race Day Tomorrow!
+TRIGGER:-P1D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
