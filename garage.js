@@ -1,5 +1,5 @@
 /*! © 2026-2027 American Dirt™ (American Dirt Media). All Rights Reserved. */
-/* ===== TEAM GARAGE PRO v30: PROFILES, PIT VIEW, CALCULATORS, PHOTOS, PARTS, CSV IMPORT/EXPORT & CLOUD HOOK ===== */
+/* ===== TEAM GARAGE PRO v28: PROFILES, PIT VIEW, CALCULATORS, PHOTOS, PARTS, CSV IMPORT/EXPORT & CLOUD HOOK ===== */
 
 const SF_FIELDS=[
   "track","date","event","car","class","session","cond","temp",
@@ -194,21 +194,19 @@ function updateGarageBadge(){
   const b=$("nav-garage-badge");
   if(b){b.textContent=String(teamLogs.length);b.classList.toggle("show",teamLogs.length>0);}
 }
-function isCoilClass(cls){return /Late Model|Modified|Micro|SxS|UTV|Motocross|Supercross|ATV|Quad|Flat Track/i.test(cls||"");}
+function isCoilClass(cls){return /Late Model|Modified|Micro|SxS|UTV|Motocross|Supercross|ATV|Quad/i.test(cls||"");}
 function syncSetupClassLabels(cls){
   const isMx=/Motocross|Supercross/i.test(cls||"");
   const isSxs=/SxS|UTV/i.test(cls||"");
   const isAtv=/ATV|Quad/i.test(cls||"");
-  const isFt=/Flat Track/i.test(cls||"");
   const isCoil=isCoilClass(cls);
   const bl=$("sf-bar-lbl"),hl=$("sf-ht-lbl"),al=$("sf-aero-lbl");
-  if(bl)bl.textContent=(isMx||isFt)?"Fork / Clicks":(isAtv?"Shock / Spring":(isCoil?"Spring Rate":"Torsion Bar"));
+  if(bl)bl.textContent=isMx?"Fork / Clicks":(isAtv?"Shock / Spring":(isCoil?"Spring Rate":"Torsion Bar"));
   if(hl)hl.textContent=isMx?"Sag / Ht (mm)":(isCoil?"Ride Ht (in)":"Block / Ht (in)");
-  if(al)al.textContent=isMx?"Map / Gearing":(isFt?"Sprocket / Rake":(isSxs?"Clutch / Turbo":(isAtv?"Sprocket / Jet":(/Non-Wing|Midget|Silver Crown/i.test(cls)?"Nose / Aero Note":(isCoil?"Spoiler / Nose / Aero":"Wing / Slider")))));
+  if(al)al.textContent=isMx?"Map / Gearing":(isSxs?"Clutch / Turbo":(isAtv?"Sprocket / Jet":(/Non-Wing|Midget|Silver Crown/i.test(cls)?"Nose / Aero Note":(isCoil?"Spoiler / Nose / Aero":"Wing / Slider"))));
 }
 function mapRaceDiscToGarageClass(disc,series){
   const d=String(disc||""),s=String(series||"");
-  if(d.includes("Flat Track"))return "Flat Track";
   if(d.includes("SxS / UTV"))return "SxS / UTV";
   if(d.includes("Motocross"))return "Motocross / Supercross";
   if(d.includes("ATV Racing"))return "ATV / Quad";
@@ -408,7 +406,7 @@ function renderSetupSheetCanvas(logId,theme){
   const bg=isPrint?"#ffffff":"#07090f",card=isPrint?"#f8fafc":"#0e131d",bd=isPrint?"#cbd5e1":"rgba(148,163,184,0.28)",tx=isPrint?"#0b1120":"#f8fafc",mu=isPrint?"#475569":"#8fa0b8",ac=isPrint?"#b45309":"#fbbf24",tl=isPrint?"#0f766e":"#5eead4";
   ctx.fillStyle=bg;ctx.fillRect(0,0,W,H);
   ctx.fillStyle="#dc2626";ctx.fillRect(0,0,W*0.26,12);ctx.fillStyle="#f5b700";ctx.fillRect(W*0.26,0,W*0.28,12);ctx.fillStyle="#3b82f6";ctx.fillRect(W*0.54,0,W*0.24,12);ctx.fillStyle="#14b8a6";ctx.fillRect(W*0.78,0,W*0.22,12);
-  ctx.fillStyle=tl;ctx.font=`800 20px ${DF}`;const _cbLine=(typeof cardBrand==="object"&&cardBrand&&(cardBrand.num||cardBrand.team))?`${[cardBrand.num,cardBrand.team].filter(Boolean).join(" ").toUpperCase()}  •  SETUP SHEET`:"AMERICAN DIRT™  •  TEAM GARAGE SETUP SHEET";ctx.fillText(fitText(ctx,_cbLine,800),48,54);
+  ctx.fillStyle=tl;ctx.font=`800 20px ${DF}`;ctx.fillText("AMERICAN DIRT™  •  TEAM GARAGE SETUP SHEET",48,54);
   ctx.fillStyle=tx;ctx.font=`800 italic 48px ${DF}`;ctx.fillText(fitText(ctx,ml.track.toUpperCase(),820),48,108);
   ctx.fillStyle=mu;ctx.font=`600 20px ${BF}`;ctx.fillText(fitText(ctx,`${ml.date} • ${ml.class||""}${ml.car?" • "+ml.car:""}${ml.session?" • "+ml.session:""}`,820),48,140);
   // Finish pill top-right
@@ -469,7 +467,7 @@ function renderSetupSheetCanvas(logId,theme){
   const fy=H-134;
   roundRect(ctx,48,fy,W-96,98,12);ctx.fillStyle=isPrint?"#f1f5f9":"#0e131d";ctx.fill();ctx.strokeStyle=ac;ctx.lineWidth=2;ctx.stroke();
   ctx.fillStyle=tx;ctx.font=`800 26px ${DF}`;ctx.fillText("AMERICAN DIRT™ • TEAM GARAGE PRO",70,fy+42);
-  ctx.fillStyle=mu;ctx.font=`600 18px ${BF}`;const _scTag=(typeof cardBrand==="object"&&cardBrand&&cardBrand.tag)?`${cardBrand.tag}  •  ${dom}`:`Scan for 2027 Race Schedule & Garage • ${dom}`;ctx.fillText(fitText(ctx,_scTag,760),70,fy+74);
+  ctx.fillStyle=mu;ctx.font=`600 18px ${BF}`;ctx.fillText(`Scan for 2027 U.S. Dirt Track Schedule & Garage • ${dom}`,70,fy+74);
   try{drawQrOnCanvas(ctx,getLiveSiteUrl()||CONFIG.siteUrl,W-48-84-8,fy+7,84);}catch(e){}
   __lastSetupCardUrl=cv.toDataURL("image/png");
   __lastSetupCardFile=`setup-${(ml.track||"track").toLowerCase().replace(/[^a-z0-9]+/g,"-")}-${ml.date||"log"}.png`;
@@ -686,7 +684,7 @@ async function parseSupabaseAuthHash(){
 function renderCloudSheet(){
   const body=$("cloud-body");const cfg=CONFIG.cloudSync||{};
   if(!cfg.enabled||!cfg.url||!cfg.anonKey){
-    body.innerHTML=`<div class="sf-section"><div class="section-lbl">Local-Only Mode Active</div><p style="font-size:13px;color:var(--text-2);line-height:1.55;">All setups, profiles, photos &amp; parts counters are currently stored privately on this device ($0, zero login).<br><br>To enable multi-device crew sync with <strong>Supabase</strong>, run <code>supabase/schema.sql</code> from your v30 ZIP and set <code>CONFIG.cloudSync = { enabled: true, provider: "supabase", url, anonKey }</code> inside <code>app.js</code>.</p></div>`;
+    body.innerHTML=`<div class="sf-section"><div class="section-lbl">Local-Only Mode Active</div><p style="font-size:13px;color:var(--text-2);line-height:1.55;">All setups, profiles, photos &amp; parts counters are currently stored privately on this device ($0, zero login).<br><br>To enable multi-device crew sync with <strong>Supabase</strong>, run <code>supabase/schema.sql</code> from your v28 ZIP and set <code>CONFIG.cloudSync = { enabled: true, provider: "supabase", url, anonKey }</code> inside <code>app.js</code>.</p></div>`;
     return;
   }
   const tok=localStorage.getItem("sprint2027_cloud_token")||"";
@@ -973,7 +971,7 @@ $("vs-dup-btn").addEventListener("click",()=>{const it=teamLogs.find(l=>l.id===a
 $("vs-print-btn").addEventListener("click",()=>window.print());
 $("vs-del-btn").addEventListener("click",()=>{if(activeViewLogId)deleteSetupLogWithUndo(activeViewLogId);});
 $("vs-share-btn").addEventListener("click",()=>{const it=teamLogs.find(l=>l.id===activeViewLogId);if(!it)return;const txt=formatSetupSummaryText(it);trackEvent("/event/share-setup",it.track,{gaEvent:"share_setup",track_name:it.track});if(navigator.share)navigator.share({title:`${it.track} Setup (${it.date})`,text:txt}).catch(()=>{});else copyTextSafe(txt,"Setup sheet copied — ready to text/paste!");});
-$("vs-png-btn").addEventListener("click",()=>{if(!activeViewLogId)return;if(typeof syncCardBrandInputs==="function")syncCardBrandInputs();renderSetupSheetCanvas(activeViewLogId,__setupCardTheme);openSheet("setup-card-sheet");});
+$("vs-png-btn").addEventListener("click",()=>{if(!activeViewLogId)return;renderSetupSheetCanvas(activeViewLogId,__setupCardTheme);openSheet("setup-card-sheet");});
 $("sc-theme-dark").addEventListener("click",()=>{__setupCardTheme="dark";$("sc-theme-dark").classList.add("active");$("sc-theme-print").classList.remove("active");renderSetupSheetCanvas(activeViewLogId,"dark");});
 $("sc-theme-print").addEventListener("click",()=>{__setupCardTheme="print";$("sc-theme-print").classList.add("active");$("sc-theme-dark").classList.remove("active");renderSetupSheetCanvas(activeViewLogId,"print");});
 $("sc-share-btn").addEventListener("click",async()=>{if(!__lastSetupCardUrl)return;try{const blob=await(await fetch(__lastSetupCardUrl)).blob();const file=new File([blob],__lastSetupCardFile,{type:"image/png"});if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:"Team Garage Setup Sheet"});return;}}catch(err){if(err&&err.name==="AbortError")return;}copyTextSafe("Setup PNG ready — tap Download PNG to save/share!","Download PNG to share!");});
@@ -1008,7 +1006,7 @@ $("setup-form").addEventListener("submit",async(e)=>{
   garageDefaults={...garageDefaults,carLabel:entry.car||garageDefaults.carLabel,carClass:entry.class||garageDefaults.carClass};
   saveGarageDefaults();saveTeamLogs();
   trackEvent("/event/log-setup",track,{gaEvent:"log_setup",track_name:track,car_class:entry.class||"",action:existingId?"edit":"create"});
-  closeSheet("setup-sheet");updateGarageBadge();if(typeof checkInstallNudge==="function")checkInstallNudge();
+  closeSheet("setup-sheet");updateGarageBadge();
   if(currentTab==="garage")renderGarageTab();
   if(currentTab==="tracks")renderTracksTab();
   if($("detail-sheet").classList.contains("open")&&activeDetailTrack===track)renderDetailGarageSection(track);
