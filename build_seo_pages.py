@@ -7,7 +7,7 @@ import collections, html, json, math, os, re, urllib.parse
 
 SITE = "https://americandirtmedia.github.io/"
 OG_IMG = SITE + "og-banner-1200x630.png"
-UPDATED = "2026-12-27"
+UPDATED = "2027-01-02"
 
 STATE_NAMES = {
     "AL":"Alabama","AZ":"Arizona","AR":"Arkansas","CA":"California","CO":"Colorado",
@@ -19,7 +19,7 @@ STATE_NAMES = {
     "NY":"New York","OH":"Ohio","OK":"Oklahoma","ON":"Ontario (Canada)","OR":"Oregon",
     "PA":"Pennsylvania","SC":"South Carolina","SD":"South Dakota","TN":"Tennessee",
     "TX":"Texas","UT":"Utah","VA":"Virginia","VT":"Vermont","WA":"Washington",
-    "WI":"Wisconsin","WV":"West Virginia","WY":"Wyoming","BC":"Baja California (Mexico)",
+    "WI":"Wisconsin","WV":"West Virginia","WY":"Wyoming","BAJA":"Baja California (Mexico)","BC":"British Columbia (Canada)",
 }
 
 def slugify(s):
@@ -155,6 +155,8 @@ def render_table(rows, rel_root, track_slugs):
 def main():
     base_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     data = json.load(open(os.path.join(base_dir, "races.json"), "r", encoding="utf-8"))
+    global UPDATED
+    UPDATED = data.get("updated") or UPDATED
     races = data["races"]
     tc = data["trackCoords"]
     ti = data.get("trackInfo", {})

@@ -43,6 +43,7 @@
   --c-sxs:#f43f5e;
   --c-mx:#4ade80;
   --c-atv:#818cf8;
+  --c-ft:#fb923c;
   --selected-bg:linear-gradient(135deg,#0d2420 0%,#0e131d 68%);
   --hero-bg:linear-gradient(145deg,#131b2c 0%,#0c111b 100%);
   --cd-bg:linear-gradient(115deg,rgba(220,38,38,0.22) 0%,#0e131d 46%,rgba(245,183,0,0.14) 100%);
@@ -672,3 +673,42 @@ html[data-theme="light"] .t-fox{color:#0369a1}
 html[data-theme="light"] .t-gncc{color:#15803d}
 .t-raceon{background:rgba(244,63,94,0.18);color:#fda4af}
 html[data-theme="light"] .t-raceon{color:#be123c}
+/* ===== V29: FLAT TRACK & ENDURO POLISH ===== */
+html[data-theme="light"]{--c-ft:#c2410c}
+.rcard.d-ft{--dcol:var(--c-ft)}
+.qchip.active-ft{background:rgba(251,146,60,0.18);border-color:#fb923c;color:#fed7aa}
+html[data-theme="light"] .qchip.active-ft{color:#9a3412;border-color:#c2410c}
+
+/* ===== V30: GROWTH, PASSPORT, BRANDING & WEBCAL STYLES ===== */
+.hub-eyebrow-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:2px}
+.hub-upd-pill{appearance:none;background:rgba(16,185,129,0.16);border:1px solid rgba(16,185,129,0.45);color:var(--green-text);font-family:var(--font-display);font-size:10.5px;font-weight:800;letter-spacing:0.06em;text-transform:uppercase;padding:2px 8px;border-radius:999px;cursor:pointer;white-space:nowrap}
+.hub-upd-pill:hover{border-color:var(--green)}
+.hub-wknd-strip{margin-bottom:11px;padding-top:2px}
+.hub-wknd-hdr{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:6px;font-family:var(--font-display);font-size:12px;font-weight:800;letter-spacing:0.07em;text-transform:uppercase;color:var(--muted)}
+.hub-link-btn{background:none;border:none;color:var(--gold-text);font-family:var(--font-display);font-size:12px;font-weight:800;letter-spacing:0.05em;text-transform:uppercase;cursor:pointer}
+.hub-wknd-cards{display:grid;grid-template-columns:1fr;gap:6px}
+@media (min-width:640px){.hub-wknd-cards{grid-template-columns:repeat(3,1fr);gap:8px}}
+.hub-mini-ev{appearance:none;text-align:left;font-family:inherit;background:var(--stub-bg);border:1px solid var(--border);border-left:3px solid var(--gold);border-radius:10px;padding:8px 10px;cursor:pointer;display:flex;flex-direction:column;gap:2px;min-width:0;transition:border-color 0.14s,background 0.14s}
+.hub-mini-ev:hover{border-color:var(--gold);background:var(--surface-hover)}
+.hub-mini-ev strong{font-family:var(--font-display);font-size:15px;font-weight:800;color:var(--text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.1}
+.hub-mini-ev span{font-size:11px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hub-mini-ev .hme-top{display:flex;justify-content:space-between;gap:6px;font-size:10px;font-weight:800;color:var(--gold-text);text-transform:uppercase;letter-spacing:0.04em}
+@media (min-width:820px){.hub-tools-grid{grid-template-columns:repeat(5,1fr)}}
+.install-nudge{display:none;background:linear-gradient(115deg,rgba(245,183,0,0.16),rgba(14,19,29,0.95));border:1px solid rgba(245,183,0,0.55);border-radius:12px;padding:10px 12px;margin-bottom:10px;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;box-shadow:var(--card-shadow)}
+html[data-theme="light"] .install-nudge{background:linear-gradient(115deg,rgba(234,179,8,0.16),#ffffff)}
+.install-nudge strong{display:block;font-family:var(--font-display);font-size:15px;font-weight:800;text-transform:uppercase;color:var(--gold-text)}
+.install-nudge span{font-size:11.5px;color:var(--text-2)}
+.ds-cta-row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:2px}
+.t-att{background:rgba(16,185,129,0.2);color:var(--green-text);border:1px solid rgba(16,185,129,0.48)}
+.pp-badges{display:flex;flex-wrap:wrap;gap:6px}
+.pp-badge{display:inline-flex;align-items:center;gap:5px;padding:4px 9px;border-radius:999px;font-size:11px;font-weight:800;border:1px solid var(--border);background:var(--stub-bg);color:var(--muted)}
+.pp-badge.earned{border-color:var(--gold);background:var(--gold-dim);color:var(--gold-text)}
+.brand-custom{background:var(--stub-bg);border:1px solid var(--border);border-radius:10px;padding:8px 11px;margin-bottom:10px;text-align:left}
+.brand-custom summary{cursor:pointer;font-family:var(--font-display);font-size:12.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:var(--gold-text);user-select:none}
+.brand-custom label{display:block;font-family:var(--font-display);font-size:10.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:var(--muted);margin-bottom:3px}
+.brand-custom input{padding:7px 9px;font-size:12.5px}
+.calsub-row{background:var(--stub-bg);border:1px solid var(--border);border-radius:11px;padding:9px 11px;display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.calsub-btns{display:flex;gap:5px;flex-shrink:0}
+/* ===== V31: LIVE TODAY BADGE & POLISH ===== */
+.t-today{background:#dc2626;color:#ffffff;border:1px solid #f87171;box-shadow:0 0 8px rgba(220,38,38,0.45)}
+.rcard.is-today{border-color:rgba(245,183,0,0.68)}

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Google Sheet / Excel -> validated races.json builder for American Dirt™ v30.
+Google Sheet / Excel -> validated races.json builder for American Dirt™ v31.
 
 Usage:
   1. Export your Google Sheet as CSV (File -> Download -> Comma Separated Values).
@@ -124,7 +124,7 @@ def main():
     out_races.sort(key=lambda x: x[0])
     payload = {
         "copyright": base.get("copyright", "© 2026-2027 American Dirt™ (American Dirt Media). All Rights Reserved."),
-        "version": 30,
+        "version": 31,
         "updated": args.updated,
         "changelog": args.changelog or base.get("changelog", ""),
         "schema": [
